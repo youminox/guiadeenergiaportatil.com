@@ -4,144 +4,122 @@
   "path": "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-anker-solix/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como calibrar el bms y porcentaje pantalla de tu estacion anker solix",
   "title": "Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Anker SOLIX)",
-  "seoTitle": "Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Anker SOLIX) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Anker SOLIX): Cuidado electroquímico y BMS aplicado en modelos anker solix. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Anker SOLIX): Cuidado electroquímico y BMS aplicado en modelos anker solix (Conservación de hasta 10 años y miles de ciclos útiles).",
-  "quickAnswer": "Respecto a Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Anker SOLIX), la clave práctica es Conservación de hasta 10 años y miles de ciclos útiles (Cuidado electroquímico y BMS aplicado en modelos anker solix). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Anker SOLIX) | guiadeenergiaportatil.com",
+  "metaDescription": "Cómo calibrar el BMS de tu Anker SOLIX C1000 cuando salta del 30 % al 0 %. Ajustes de app Anker, desactivación de UltraFast y ciclo de balanceo LiFePO4.",
+  "excerpt": "¿Tu Anker SOLIX C1000 salta del 30 % al 0 %? Aprende a desactivar UltraFast Charging en la app Anker, descargar al corte real y recalibrar el BMS paso a paso.",
+  "quickAnswer": "Para corregir el salto del 30 % al 0 % en modelos Anker SOLIX como la C1000, actualiza el firmware en la app, desactiva UltraFast Charging, descarga hasta el apagado con 250 W–450 W y recarga al 100 % por pared AC dejándola 1 hora extra conectada.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Side-profile studio view highlighting pure sine wave AC outlets, USB-C PD 100W and 12V DC ports: portable LiFePO4 power station and foldable solar setup demonstrating como calibrar el bms y porcentaje pantalla de tu estacion anker solix highlighting como calibrar el bms y porcentaje pantalla de tu estacion anker solix, on a minimalist home office desk powering a fiber Wi-Fi router and open laptop, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Diagonal isometric product-in-use composition in modern home setting: realistic scene illustrating 'Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Anker SOLIX)' (como calibrar el bms y porcentaje pantalla de tu estacion anker solix) for guiadeenergiaportatil.com, featuring equipment in terracotta copper accent with matte slate body, beside a neat storage shelf in a sunlit modern room, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Anker SOLIX)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Anker SOLIX)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Cuidado electroquímico y BMS aplicado en modelos anker solix** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conservación de hasta 10 años y miles de ciclos útiles**)."
+      "text": "La **Anker SOLIX C1000** (**1056Wh / 1800W**, 2400W SurgePad) destaca por su diseño unibody robusto, su conmutación UPS inferior a **10 ms** y su carga UltraFast AC en **58 minutos**. Sin embargo, si se mantiene conectada de forma continua como respaldo o se somete a descargas parciales frecuentes por USB-C, el medidor digital puede desfasarse y caer del **30 % al 0 %** inesperadamente. Conoce la base técnica de estas celdas en nuestro hub de [baterías LiFePO4, ciclos y vida útil](/baterias-lifepo4-ciclos-y-vida-util/)."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Anker SOLIX)"
-    },
-    {
-      "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Cuidado electroquímico y BMS aplicado en modelos anker solix**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conservación de hasta 10 años y miles de ciclos útiles",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Factores específicos que desajustan el BMS en Anker SOLIX"
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Anker SOLIX)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Función en App Anker",
+        "Configuración diaria frecuente",
+        "Configuración para calibrar",
+        "Efecto en el BMS"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "UltraFast Charging (Carga ultrarrápida)",
+          "Activado (58 min)",
+          "Desactivado temporalmente (carga estándar)",
+          "Evita sobrecalentamiento al llegar al 100 %"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Límites de SoC personalizados / Modo respaldo",
+          "Reserva activa (ej. 20 %–80 %)",
+          "Desactivados (0 % – 100 %)",
+          "Permite registrar ambos extremos de voltaje"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Firmware BMS / Sistema",
+          "Versión de fábrica",
+          "Última versión disponible",
+          "Incluye mejoras en el cálculo de capacidad restante"
         ]
-      ]
+      ],
+      "caption": "Parámetros clave de la aplicación Anker antes de calibrar una SOLIX C1000"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Anker SOLIX)"
+      "text": "Guía paso a paso para recalibrar tu Anker SOLIX LiFePO4"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Actualiza el firmware y desactiva UltraFast Charging",
+          "text": "Abre la app de Anker, comprueba si existe una actualización de firmware pendiente para tu SOLIX y desactiva temporalmente la carga **UltraFast** para usar la potencia AC estándar."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Cuidado electroquímico y BMS aplicado en modelos anker solix, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conservación de hasta 10 años y miles de ciclos útiles)."
+          "name": "Descarga la estación de forma continua hasta el 0 % real",
+          "text": "Conecta un aparato de consumo constante entre **250 W y 450 W** (sin activar SurgePad ni picos altos) hasta que la pantalla marque **0 %** y el equipo se apague por sí mismo."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Reposa 30 minutos y recarga al 100 % sin cortes",
+          "text": "Enchufa la SOLIX C1000 a la toma de pared y deja que complete la carga hasta el **100 %** de forma ininterrumpida. Mantén el cable conectado **60 minutos extra** cuando la entrada baje a **0 W**."
+        },
+        {
+          "name": "Verifica la autonomía real en la siguiente salida o prueba",
+          "text": "Una vez completado el balanceo, vuelve a activar **UltraFast Charging** solo si necesitas recargas de emergencia rápidas y comprueba la estabilidad de la lectura en el tramo por debajo del **30 %**."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "type": "callout",
+      "variant": "tip",
+      "text": "Si tienes instalada la batería de expansión apilable en tu Anker SOLIX, realiza la calibración con ambos módulos conectados de forma firme una vez que hayas comprobado que el firmware de la unidad principal está actualizado; así el controlador igualará los voltajes de todo el conjunto.",
+      "title": "Calibración conjunta cuando usas batería de expansión Anker"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "h2",
+      "text": "Mantenimiento posterior según tu perfil de uso con Anker SOLIX"
+    },
+    {
+      "type": "p",
+      "text": "Si utilizas tu Anker SOLIX principalmente con paneles solares XT60 de hasta **600 W**, recuerda combinar la calibración periódica con los consejos de [calibración del BMS en uso diario con ciclo solar](/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-uso-diario-ciclo-solar/). En cambio, si la guardas durante medio año entre temporadas de acampada, asegúrate de seguir la guía sobre [a qué porcentaje guardar tu estación portátil en almacenamiento semestral](/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-almacenamiento-6-meses/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Revisa la disponibilidad actual, garantía de 5 años y especificaciones de la Anker SOLIX C1000 en las tarjetas de Amazon integradas, o consulta al Asesor IA para calcular tus consumos."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Anker SOLIX)?",
-      "a": "El parámetro clave de referencia es Conservación de hasta 10 años y miles de ciclos útiles, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Es mejor desactivar UltraFast Charging al calibrar la Anker SOLIX C1000?",
+      "a": "Sí, desactivar UltraFast Charging durante la calibración evita picos de temperatura al final de la carga y permite que el circuito de balanceo ajuste con precisión el voltaje de todas las celdas al llegar al 100 %."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Cada cuántos meses conviene calibrar una Anker SOLIX?",
+      "a": "Para un equipo usado en fines de semana o en modo UPS, basta con repetir este ciclo completo de 0 % a 100 % cada 3 a 6 meses para mantener la lectura fiable."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Hacer un ciclo completo al 0 % afecta la garantía de 5 años de Anker?",
+      "a": "No. La garantía de 5 años del fabricante cubre defectos de celdas o electrónica; la calibración mediante ciclos completos de carga y descarga es parte del mantenimiento normal recomendado para cualquier batería LiFePO4."
     }
   ],
   "related": [
-    "/baterias-lifepo4-ciclos-y-vida-util/",
-    "/baterias-lifepo4-ciclos-y-vida-util/por-que-mi-estacion-de-1024wh-entrega-860wh-reales-medidor-clima-calido-verano/",
-    "/baterias-lifepo4-ciclos-y-vida-util/por-que-mi-estacion-de-1024wh-entrega-860wh-reales-medidor-jackery-v2-plus/",
-    "/baterias-lifepo4-ciclos-y-vida-util/por-que-mi-estacion-de-1024wh-entrega-860wh-reales-medidor-ecoflow-delta-river/"
+    "/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-almacenamiento-6-meses/",
+    "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-uso-diario-ciclo-solar/",
+    "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-jackery-v2-plus/",
+    "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-almacenamiento-6-meses/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-anker-solix.webp"
 }

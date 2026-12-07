@@ -4,144 +4,120 @@
   "path": "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-carga-vehiculo/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "error overload sobrecarga como reiniciar y evitarlo carga vehiculo",
   "title": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga en Vehículo)",
-  "seoTitle": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga en Vehículo) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga en Vehículo): Diagnóstico técnico paso a paso durante carga en vehículo. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga en Vehículo): Diagnóstico técnico paso a paso durante carga en vehículo (Recuperación rápida y operación segura sin riesgos).",
-  "quickAnswer": "Respecto a Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga en Vehículo), la clave práctica es Recuperación rápida y operación segura sin riesgos (Diagnóstico técnico paso a paso durante carga en vehículo). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
-  "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
+  "seoTitle": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga en Vehículo) | guiadeenergiaportatil.com",
+  "metaDescription": "Error Overload al cargar la estación en el vehículo: causas en tomas de 12V, cómo resetear el BMS en ruta y ajustes para evitar caídas de tensión.",
+  "excerpt": "Descubre por qué salta el aviso Overload al cargar tu estación en el mechero 12V del auto, cómo reiniciar el sistema en ruta y qué ajustes evitan caídas de tensión.",
+  "quickAnswer": "El error **Overload** durante la carga en vehículo suele deberse a picos de tensión al arrancar el motor, falso contacto en la toma de **12V (8A–10A)** o sobrecarga del inversor al usar **pass-through**. Para resetearlo, desconecta el cable del auto, apaga las salidas, mantén pulsado el botón de encendido **10 segundos** y reduce el amperaje de carga desde la app antes de reconectar.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Eye-level realistic camping and residential backup action photograph: portable LiFePO4 power station and foldable solar setup demonstrating error overload sobrecarga como reiniciar y evitarlo carga vehiculo highlighting error overload sobrecarga como reiniciar y evitarlo carga vehiculo, in a cozy family living room next to a floor lamp and charging cables, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga en Vehículo)' (error overload sobrecarga como reiniciar y evitarlo carga vehiculo) for guiadeenergiaportatil.com, featuring equipment in warm sand beige with matte black hardware, in a well-organized domestic utility area with natural plants nearby, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga en Vehículo)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga en Vehículo)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Diagnóstico técnico paso a paso durante carga en vehículo** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Recuperación rápida y operación segura sin riesgos**)."
+      "text": "En ruta, enchufar la estación al mechero de **12V** del auto mientras mantienes una nevera portátil o un inversor activo puede provocar que la pantalla se congele con el aviso **Overload**. Este bloqueo protege tanto la toma auxiliar del vehículo como el circuito elevador **DC-DC** interno de la batería; puedes revisar otras protecciones similares en el [hub de mantenimiento y seguridad eléctrica](/mantenimiento-errores-y-seguridad-electrica/)."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga en Vehículo)"
+      "text": "Qué provoca la sobrecarga al recargar desde el vehículo"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Diagnóstico técnico paso a paso durante carga en vehículo**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
+      "text": "La toma de mechero estándar de un automóvil entrega **12V** limitados a **8A o 10A** (entre **96W y 120W** reales). Cuando una estación intenta extraer más corriente de la que el alternador o un cable fino pueden sostener sin caída de tensión, o cuando la batería del auto sufre picos al arrancar el motor, el **BMS** detecta inestabilidad y dispara el código de sobrecarga. También ocurre si activas una carga **AC** pesada mediante pass-through mientras cargas en ruta, un escenario distinto al de [sobrecarga durante la carga solar](/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-carga-solar/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Escenario en vehículo",
+        "Consumo esperado en 12V/24V",
+        "Riesgo eléctrico principal",
+        "Solución técnica recomendada"
+      ],
+      "rows": [
+        [
+          "Toma mechero 12V estándar",
+          "96W – 120W (8A–10A)",
+          "Sobrecalentamiento de clavija y caída de voltaje",
+          "Limitar la corriente de carga DC a 8A desde la app o menú"
+        ],
+        [
+          "Camión o autocaravana 24V",
+          "192W – 240W (8A–10A)",
+          "Picos inductivos al encender accesorios pesados",
+          "Desconectar la estación durante el arranque del motor"
+        ],
+        [
+          "Uso simultáneo de nevera AC",
+          "Carga 100W + pico de compresor",
+          "Disparo del inversor por demanda mixta en pass-through",
+          "Conectar la nevera al puerto 12V regulado de la estación"
+        ],
+        [
+          "Cargador de alternador dedicado",
+          "400W – 800W directos a batería",
+          "Fusible disparado si se usa calibre AWG insuficiente",
+          "Emplear cableado oficial con fusible cerca del borne positivo"
+        ]
+      ],
+      "caption": "Comportamiento típico de carga vehicular y riesgos de sobrecarga en ruta"
+    },
+    {
+      "type": "h2",
+      "text": "Procedimiento seguro para reiniciar la estación en ruta"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Detén el vehículo en un lugar seguro o apaga primero cualquier dispositivo conectado a las salidas AC y USB-C de la estación.",
+        "Retira el conector de **12V** de la toma del auto y revisa si la punta metálica está excesivamente caliente o con marcas de chispa, señal de mal contacto en el mechero.",
+        "Pulsa el botón principal durante **10 segundos** para forzar el apagado del sistema, deja reposar el equipo **3 minutos** y vuelve a encenderlo sin cables conectados.",
+        "Antes de reconectar al auto, baja el límite de carga vehicular a **6A o 8A** si tu modelo (como **EcoFlow DELTA 2** o **Anker SOLIX C1000**) permite configurarlo en la aplicación."
+      ]
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Dato clave verificado: Recuperación rápida y operación segura sin riesgos",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "Nunca dejes la estación enchufada a la toma de **12V** mientras giras la llave para encender el motor. El pico de caída y rebote de tensión del alternador en el arranque es una de las causas más frecuentes de bloqueo en el módulo de entrada DC. Si usas equipos Anker, consulta además la guía específica de [sobrecarga en Anker SOLIX](/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-anker-solix/).",
+      "title": "Desconecta antes de dar arranque al motor"
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Cómo evitar caídas de tensión y disparos repetidos en viajes largos"
     },
     {
-      "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga en Vehículo)",
-      "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
-      ],
-      "rows": [
-        [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
-        ],
-        [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
-        ],
-        [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga en Vehículo)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Diagnóstico técnico paso a paso durante carga en vehículo, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Recuperación rápida y operación segura sin riesgos)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "p",
+      "text": "Utiliza siempre el cable **12V a XT60** o **DC8020** original del fabricante, evitando extensores genéricos de calibre delgado que multiplican la resistencia eléctrica. Si viajas por carreteras de tierra y notas que el ventilador gira sin descanso junto al aviso térmico, conviene revisar cómo limpiar las rejillas en [mantenimiento de ventiladores en EcoFlow DELTA y RIVER](/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-ecoflow-delta-river/). Para recargar una **Jackery Explorer 1000 v2** o **BLUETTI AC180** más rápido en ruta, evalúa un cargador DC-DC directo a batería con protección por fusible."
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Planeas un viaje largo en auto o camper? Consulta al Asesor IA del sitio para calcular tiempos de recarga o revisa la disponibilidad actual de estaciones y cables en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga en Vehículo)?",
-      "a": "El parámetro clave de referencia es Recuperación rápida y operación segura sin riesgos, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Cargar la estación en el auto puede quemar el fusible del mechero?",
+      "a": "Sí. Muchos fusibles de toma de mechero están calibrados a 10A o 15A; si el cable hace falso contacto o la estación pide el máximo de corriente continua, el conector se calienta y puede fundir el fusible del vehículo o disparar la protección de la estación."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Cuánto tarda en llenarse una estación de 1 kWh desde el encendedor de 12V?",
+      "a": "Alrededor de 8 a 10 horas en una estación de 1024Wh a 1152Wh, ya que una toma estándar de 12V entrega unos 100W reales. Por eso es recomendable aprovechar trayectos largos o combinarla con paneles solares al acampar."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Conviene bajar el amperaje de carga de 10A a 8A desde la aplicación?",
+      "a": "Sí, reduce notablemente la exigencia sobre el cableado del vehículo y evita reinicios por baja tensión, aunque alargará ligeramente el tiempo de carga en comparación con el ajuste de 10A."
     }
   ],
   "related": [
-    "/mantenimiento-errores-y-seguridad-electrica/",
-    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-bajo-consumo-router/",
-    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-alta-temperatura/",
-    "/mantenimiento-errores-y-seguridad-electrica/error-baja-o-alta-temperatura-bloqueo-termico-en-carga-ecoflow-delta-river/"
+    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-anker-solix/",
+    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-carga-solar/",
+    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-ecoflow-delta-river/",
+    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-anker-solix/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/error-overload-sobrecarga-como-reiniciar-y-evitarlo-carga-vehiculo.webp"
 }

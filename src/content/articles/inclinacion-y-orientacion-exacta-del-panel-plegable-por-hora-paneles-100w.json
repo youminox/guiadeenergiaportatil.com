@@ -4,144 +4,110 @@
   "path": "/compatibilidad-solar-mppt-y-carga/inclinacion-y-orientacion-exacta-del-panel-plegable-por-hora-paneles-100w/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "inclinacion y orientacion exacta del panel plegable por hora paneles 100w",
   "title": "Cómo Inclinar y Orientar tu Panel Solar Plegable para Ganar +25 % de Carga (con Paneles de 100W)",
-  "seoTitle": "Cómo Inclinar y Orientar tu Panel Solar Plegable para Ganar +25 % de Carga (con Paneles de 100W) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cómo Inclinar y Orientar tu Panel Solar Plegable para Ganar +25 % de Carga (con Paneles de 100W): Análisis MPPT aplicado con paneles de 100w. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cómo Inclinar y Orientar tu Panel Solar Plegable para Ganar +25 % de Carga (con Paneles de 100W): Análisis MPPT aplicado con paneles de 100w (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Cómo Inclinar y Orientar tu Panel Solar Plegable para Ganar +25 % de Carga (con Paneles de 100W), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado con paneles de 100w). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
-  "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-220w-bifacial-solar",
-    "ecoflow-delta-2",
-    "cable-solar-mc4-xt60i"
-  ],
+  "seoTitle": "Cómo Inclinar y Orientar tu Panel Solar Plegable para Ganar +25 % de Carga (con Paneles de 100W) | guiadeenergiaportatil.com",
+  "metaDescription": "Cómo inclinar y orientar un panel solar plegable de 100W por hora para pasar de 55W a 85W reales y sumar +25 % de carga diaria en campamento.",
+  "excerpt": "Saca hasta 85W reales a tu panel plegable de 100W ajustando su inclinación a 60° en la mañana, 25° al mediodía y 55° en la tarde con trucos simples cuando las patas son fijas.",
+  "quickAnswer": "Un panel plegable de 100W gana entre +25 % y +30 % de energía diaria cuando se inclina a 60° hacia el este por la mañana, se baja a 25° al mediodía y se vuelve a levantar a 55° hacia el oeste por la tarde, logrando 450Wh–530Wh diarios.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Three-quarter editorial product angle on an outdoor timber table (50mm lens): portable LiFePO4 power station and foldable solar setup demonstrating inclinacion y orientacion exacta del panel plegable por hora paneles 100w highlighting inclinacion y orientacion exacta del panel plegable por hora paneles 100w, on a sunny wooden mountain cabin porch facing afternoon sun, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Three-quarter 50mm studio-natural close-up shot: realistic scene illustrating 'Cómo Inclinar y Orientar tu Panel Solar Plegable para Ganar +25 % de Carga (con Paneles de 100W)' (inclinacion y orientacion exacta del panel plegable por hora paneles 100w) for guiadeenergiaportatil.com, featuring equipment in deep navy blue with satin metallic trim, on a clean stone countertop with neatly arranged accessories, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Inclinar y Orientar tu Panel Solar Plegable para Ganar +25 % de Carga (con Paneles de 100W)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cómo Inclinar y Orientar tu Panel Solar Plegable para Ganar +25 % de Carga (con Paneles de 100W)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado con paneles de 100w** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "Un panel plegable de **100W** cabe en cualquier maletero, pesa alrededor de **4 a 4.8 kg** y suele entregarse con dos patas de tela que apenas permiten un ángulo fijo cercano a **45°**. El problema surge al mediodía en verano o a primera hora de la mañana: ese único ángulo fijo desperdicia hasta **30 %** de la radiación, reduciendo una entrega potencial de **82W** a apenas **55W** reales."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cómo Inclinar y Orientar tu Panel Solar Plegable para Ganar +25 % de Carga (con Paneles de 100W)"
+      "text": "Por qué cada watt cuenta en módulos de 100W"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado con paneles de 100w**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Con solo **100W** nominales, una diferencia de **20W** por mala inclinación equivale a perder **140Wh** en una jornada de siete horas, energía suficiente para mantener encendido un router Wi-Fi durante un día entero o cargar una laptop dos veces. Ajustar la inclinación desde **60°** en la mañana hasta **25°** al mediodía compensa la baja superficie de silicio y acerca la salida real a **75W–85W** durante la mayor parte del día. Si más adelante sumas un segundo módulo, revisa [qué ocurre al mezclar paneles en estaciones de 50V–60V](/compatibilidad-solar-mppt-y-carga/como-combinar-paneles-de-distinta-potencia-o-marca-sin-perdidas-estaciones-limite-50v-60v/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cómo Inclinar y Orientar tu Panel Solar Plegable para Ganar +25 % de Carga (con Paneles de 100W)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Franja del día",
+        "Ángulo óptimo",
+        "Truco de apoyo sin patas regulables",
+        "Potencia real típica (100W)"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "08:00 – 10:30",
+          "55° – 65°",
+          "Apoyar contra nevera portátil o mochila",
+          "58W – 72W"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "10:30 – 14:30",
+          "20° – 30°",
+          "Recoger patas y calzar con piedra o leño bajo",
+          "74W – 86W"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "14:30 – 17:30",
+          "50° – 60°",
+          "Extender patas al máximo y girar al oeste",
+          "55W – 70W"
         ]
-      ]
+      ],
+      "caption": "Tabla de inclinación y cosecha horaria para un panel plegable de 100W"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cómo Inclinar y Orientar tu Panel Solar Plegable para Ganar +25 % de Carga (con Paneles de 100W)"
+      "text": "Lista rápida para exprimir un panel de 100W en ruta"
     },
     {
-      "type": "steps",
+      "type": "ol",
       "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado con paneles de 100w, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
+        "**Usa la prueba del lápiz o botella:** Colócalo perpendicular al panel; cuando la sombra desaparece debajo del objeto, estás en el ángulo exacto de máxima captación.",
+        "**Evita el capó del coche al mediodía:** Aunque ofrece una buena pendiente, el calor del metal eleva la temperatura de las celdas y resta hasta **12 %** de potencia.",
+        "**Mantén la estación a la sombra:** Alarga el cable MC4 o XT60 para dejar la batería bajo el vehículo mientras el panel de **100W** persigue el sol.",
+        "**Revisa la inclinación si conectas dos de 100W:** Para evitar desequilibrios entre módulos distintos, consulta [cómo combinar paneles de 200W–220W sin pérdidas](/compatibilidad-solar-mppt-y-carga/como-combinar-paneles-de-distinta-potencia-o-marca-sin-perdidas-paneles-200w/)."
       ]
+    },
+    {
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "Muchos paneles de **100W** tienen cuatro pliegues flexibles que se curvan si el apoyo es irregular. Asegúrate de que los cuatro cuerpos queden planos entre sí; un solo pliegue hundido **10°** respecto a los demás reduce la corriente de toda la unidad. Si buscas escalar potencia, compara también [el rendimiento bifacial en paneles de 350W–400W](/compatibilidad-solar-mppt-y-carga/como-funciona-panel-bifacial-en-arena-concreto-y-cesped-paneles-400w/).",
+      "title": "Cuidado con la flexión en paneles de 4 cuerpos"
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "text": "Cuánta autonomía ganas al día con buen seguimiento"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Un panel de **100W** bien inclinado pasa de generar **330Wh** en el suelo plano a superar **480Wh–530Wh** en una jornada despejada, suficiente para cubrir una refrigeradora portátil de 12V o recargar por completo una estación de 500Wh. Explora más guías en el [hub de compatibilidad solar MPPT y carga](/compatibilidad-solar-mppt-y-carga/) y consulta disponibilidad y modelos de 100W en las tarjetas de Amazon de esta página o con el Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cómo Inclinar y Orientar tu Panel Solar Plegable para Ganar +25 % de Carga (con Paneles de 100W)?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Por qué mi panel de 100W nunca marca 100W exactos en la pantalla?",
+      "a": "Incluso con inclinación perfecta y cielo despejado, las pérdidas térmicas y de ángulo atmosférico sitúan la entrega real de un panel de 100W entre 75W y 86W al mediodía, lo cual es completamente normal."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Cómo logro 25° si las patas de mi panel de 100W son fijas a 45°?",
+      "a": "Recoge las patas por completo y coloca un objeto bajo de unos 12 a 18 cm (como una botella tumbada o un bloque de madera) debajo del borde superior para lograr unos 25° estables al mediodía."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Cuántos watt-hora diarios produce un panel de 100W bien orientado?",
+      "a": "Con tres ajustes diarios en verano o primavera puedes acumular entre 450Wh y 530Wh diarios, frente a los 320Wh habituales cuando se deja tumbado todo el día."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-balcon-departamento/",
-    "/compatibilidad-solar-mppt-y-carga/carga-simultanea-pass-through-solar-mientras-usas-la-estacion-estaciones-limite-28v/",
-    "/compatibilidad-solar-mppt-y-carga/carga-simultanea-pass-through-solar-mientras-usas-la-estacion-estaciones-limite-50v-60v/"
+    "/compatibilidad-solar-mppt-y-carga/como-funciona-panel-bifacial-en-arena-concreto-y-cesped-paneles-400w/",
+    "/compatibilidad-solar-mppt-y-carga/como-funciona-panel-bifacial-en-arena-concreto-y-cesped-camper-y-techo/",
+    "/compatibilidad-solar-mppt-y-carga/como-combinar-paneles-de-distinta-potencia-o-marca-sin-perdidas-estaciones-limite-50v-60v/",
+    "/compatibilidad-solar-mppt-y-carga/como-combinar-paneles-de-distinta-potencia-o-marca-sin-perdidas-paneles-200w/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/inclinacion-y-orientacion-exacta-del-panel-plegable-por-hora-paneles-100w.webp"
 }

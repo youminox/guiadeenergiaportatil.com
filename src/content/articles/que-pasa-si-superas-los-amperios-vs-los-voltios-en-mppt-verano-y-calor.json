@@ -3,145 +3,120 @@
   "pillar": "compatibilidad-solar-mppt-y-carga",
   "path": "/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-verano-y-calor/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "que pasa si superas los amperios vs los voltios en mppt verano y calor",
   "title": "Qué Pasa si Superas los Amperios (Clip) vs los Voltios (Daño) en el MPPT (en Verano a +35 °C)",
-  "seoTitle": "Qué Pasa si Superas los Amperios (Clip) vs los Voltios (Daño) en el MPPT (en Verano a +35 °C) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Qué Pasa si Superas los Amperios (Clip) vs los Voltios (Daño) en el MPPT (en Verano a +35 °C): Análisis MPPT aplicado en verano a +35 °c. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Qué Pasa si Superas los Amperios (Clip) vs los Voltios (Daño) en el MPPT (en Verano a +35 °C): Análisis MPPT aplicado en verano a +35 °c (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Qué Pasa si Superas los Amperios (Clip) vs los Voltios (Daño) en el MPPT (en Verano a +35 °C), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado en verano a +35 °c). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
-  "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-220w-bifacial-solar",
-    "ecoflow-delta-2",
-    "cable-solar-mc4-xt60i"
-  ],
+  "seoTitle": "Qué Pasa si Superas los Amperios (Clip) vs los Voltios (Daño) en el MPPT (en Verano a +35 °C) | guiadeenergiaportatil.com",
+  "metaDescription": "Descubre qué pasa con los amperios (clipping) y los voltios en tu MPPT cuando hace +35 °C en verano y cómo evitar caídas por debajo de 12V.",
+  "excerpt": "Explicamos cómo el calor de +35 °C reduce el voltaje del panel evitando sobrevoltajes, mantiene casi intactos los amperios y puede provocar cortes si bajas de 12V.",
+  "quickAnswer": "A **+35 °C**, los paneles solares alcanzan **65 °C** y pierden entre un **14 % y 18 %** de **voltaje**, alejando casi por completo el riesgo de sobrevoltaje en el MPPT. Sin embargo, los **amperios** se mantienen altos (pudiendo seguir provocando *clipping* seguro), y el verdadero problema pasa a ser que el voltaje caiga por debajo del piso mínimo de **11V–12V** de la estación.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Over-the-shoulder lifestyle photograph connecting a portable fridge or Wi-Fi router: portable LiFePO4 power station and foldable solar setup demonstrating que pasa si superas los amperios vs los voltios en mppt verano y calor highlighting que pasa si superas los amperios vs los voltios en mppt verano y calor, in a modern kitchen beside a household refrigerator and espresso setup, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Over-the-shoulder hands-on demonstration perspective in natural light: realistic scene illustrating 'Qué Pasa si Superas los Amperios (Clip) vs los Voltios (Daño) en el MPPT (en Verano a +35 °C)' (que pasa si superas los amperios vs los voltios en mppt verano y calor) for guiadeenergiaportatil.com, featuring equipment in arctic white with warm stone-gray details, beside a neat storage shelf in a sunlit modern room, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Qué Pasa si Superas los Amperios (Clip) vs los Voltios (Daño) en el MPPT (en Verano a +35 °C)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Qué Pasa si Superas los Amperios (Clip) vs los Voltios (Daño) en el MPPT (en Verano a +35 °C)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado en verano a +35 °c** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "En pleno verano, con **+35 °C** a la sombra, la superficie oscura de un panel solar bajo radiación directa alcanza fácilmente entre **60 °C y 70 °C**. Lejos de generar más energía, ese calor extremo derrumba el **voltaje** de operación del panel y modifica por completo las probabilidades de sufrir *clipping* de amperios o cortes en el controlador **MPPT**."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Qué Pasa si Superas los Amperios (Clip) vs los Voltios (Daño) en el MPPT (en Verano a +35 °C)"
+      "text": "Por qué el calor de verano reduce el voltaje y aleja el riesgo de sobrevoltaje"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado en verano a +35 °c**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
+      "text": "Mientras el frío eleva el **Voc**, el calor lo comprime. Por cada grado centígrado que la celda supera los **25 °C**, el voltaje cae alrededor de un **0.35 % a 0.45 %**. Si tu panel alcanza **65 °C** (**40 °C** por encima del estándar), su voltaje bajará entre un **14 % y 18 %**. Así, un panel de **24V Voc** desciende a ~**20V Voc**, y su **Vmp** de **19V** cae a ~**15.8V**, alejando cualquier peligro de sobrevoltaje en estaciones de **28V** o **60V**. Si buscas compensar esa pérdida térmica en instalaciones urbanas, revisa nuestra guía de [orientación en balcón de departamento](/compatibilidad-solar-mppt-y-carga/inclinacion-y-orientacion-exacta-del-panel-plegable-por-hora-balcon-departamento/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Parámetro del panel 200W",
+        "En laboratorio (25 °C)",
+        "Verano +35 °C (celda 65 °C)",
+        "Impacto en el MPPT"
+      ],
+      "rows": [
+        [
+          "Voltaje en circuito abierto (Voc)",
+          "24.0V",
+          "~20.2V (-16 %)",
+          "Menor riesgo de superar 28V o 60V"
+        ],
+        [
+          "Voltaje máxima potencia (Vmp)",
+          "19.5V",
+          "~16.4V (-16 %)",
+          "Cerca del piso de 11V–12V si hay cable largo"
+        ],
+        [
+          "Corriente máxima (Imp)",
+          "10.3A",
+          "~10.5A (+2 %)",
+          "El calor casi no altera amperios; clipping igual"
+        ],
+        [
+          "Potencia real entregada",
+          "~200W",
+          "~172W (-14 %)",
+          "Pérdida térmica normal, no es falla del MPPT"
+        ]
+      ],
+      "caption": "Comportamiento térmico de un panel de 200W a 25 °C vs. verano a +35 °C (celda a 65 °C)"
+    },
+    {
+      "type": "h2",
+      "text": "El clipping en verano y el peligro oculto de caer bajo el piso mínimo de 11V–12V"
+    },
+    {
+      "type": "p",
+      "text": "Con el calor, la corriente (**amperios**) sube ligeramente (~**0.05 %/°C**), pero la caída de voltaje reduce los vatios totales. En estaciones de **10A** como la **BLUETTI AC180**, un panel de **11A** seguirá haciendo un *clipping* leve a **10A**, entregando unos **164W** en lugar de **180W**. El problema real aparece con paneles de bajo voltaje (**17V–18V Vmp**) conectados con cables largos y delgados (**14 AWG**): entre la caída térmica y la resistencia del cable, el voltaje que llega al puerto puede bajar de **12V**, haciendo que el **MPPT** de la **DELTA 2**, **AC180** o **EB3A** se reinicie constantemente. Para evitarlo, revisa las guías de [paneles de 350W–400W](/compatibilidad-solar-mppt-y-carga/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-paneles-400w/) y de [estaciones de 145V–150V](/compatibilidad-solar-mppt-y-carga/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-estaciones-limite-150v/)."
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "En verano, ventilar la parte trasera del panel (separarlo 5–10 cm del suelo o techo) reduce la temperatura de la celda en 10 °C y recupera hasta un 5 % de voltaje Vmp perdido.",
+      "title": "Ventilación trasera para recuperar voltaje"
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
-    },
-    {
-      "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Qué Pasa si Superas los Amperios (Clip) vs los Voltios (Daño) en el MPPT (en Verano a +35 °C)",
-      "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
-      ],
-      "rows": [
-        [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
-        ],
-        [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
-        ],
-        [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Qué Pasa si Superas los Amperios (Clip) vs los Voltios (Daño) en el MPPT (en Verano a +35 °C)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado en verano a +35 °c, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Ajustes prácticos para cargar al sol con más de +35 °C"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "**Prefiere serie en estaciones de 60V y 150V:** Subir el voltaje a **35V–45V** evita que el calor y la caída del cable hagan descender la entrada por debajo de los **11V–12V** mínimos de arranque del MPPT.",
+        "**Usa cables gruesos de 10 AWG o 12 AWG:** Reducen la pérdida de voltaje antes de llegar a la estación cuando los amperios se mantienen altos bajo el sol estival.",
+        "**Mantén la estación a la sombra:** Aunque el panel esté al sol, la **DELTA 2**, **AC180** o **Jackery 1000 v2** pueden limitar la carga si su batería interna supera los **45 °C**; conoce más en nuestra guía de [instalación fija en camper](/compatibilidad-solar-mppt-y-carga/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-camper-y-techo/)."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Consulta cables de extensión solar de 10 AWG y estaciones portátiles LiFePO4 en las tarjetas de Amazon integradas, o pregunta al Asesor IA cómo optimizar tu carga bajo calor extremo."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Qué Pasa si Superas los Amperios (Clip) vs los Voltios (Daño) en el MPPT (en Verano a +35 °C)?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿El MPPT sigue haciendo clipping de amperios en verano a +35 °C?",
+      "a": "Sí, la corriente prácticamente no disminuye con el calor (incluso sube un 1 %–2 %), por lo que una estación de 10A seguirá haciendo clipping si el panel entrega 11A. Lo que baja son los vatios totales porque cae el voltaje Vmp."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Por qué mi estación portátil deja de cargar al mediodía cuando hace mucho calor?",
+      "a": "Si el voltaje bajo carga cae por debajo de 11V–12V debido al calor extremo y cables largos, el controlador MPPT interpreta que es de noche o que el panel es insuficiente y detiene la carga intermitentemente."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Conviene conectar dos paneles en serie en verano?",
+      "a": "Ayuda en dos sentidos: mantiene el voltaje lejos del piso mínimo de 12V cuando el panel se calienta a 65 °C, y reduce las pérdidas por calentamiento en el cableado. Solo verifica no superar el Voc máximo si luego acampas en zonas frías."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-paneles-100w/",
-    "/compatibilidad-solar-mppt-y-carga/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-paneles-200w/",
-    "/compatibilidad-solar-mppt-y-carga/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-paneles-400w/"
+    "/compatibilidad-solar-mppt-y-carga/inclinacion-y-orientacion-exacta-del-panel-plegable-por-hora-balcon-departamento/",
+    "/compatibilidad-solar-mppt-y-carga/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-estaciones-limite-150v/",
+    "/compatibilidad-solar-mppt-y-carga/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-paneles-400w/",
+    "/compatibilidad-solar-mppt-y-carga/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-camper-y-techo/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-verano-y-calor.webp"
 }

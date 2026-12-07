@@ -3,168 +3,129 @@
   "pillar": "compatibilidad-solar-mppt-y-carga",
   "path": "/compatibilidad-solar-mppt-y-carga/",
   "isPillar": true,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "compatibilidad solar mppt voltaje voc serie vs paralelo estaciones portatiles",
   "title": "Compatibilidad Solar MPPT, Cálculo de Voltaje Voc, Serie vs Paralelo y Carga",
-  "seoTitle": "Compatibilidad Solar MPPT, Cálculo de Voltaje Voc, Serie vs Paralelo y Carga | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía completa sobre ingeniería práctica para combinar cualquier panel solar con estaciones Jackery, EcoFlow o BLUETTI sin dañar el controlador MPPT, calculando subida de Voc en frío, sombra parcial y carga simultánea. Compara Jackery, EcoFlow y BLUETTI por Wh, W, peso, recarga y precio en Amazon EE. UU.",
-  "excerpt": "Explora nuestras 130 guías sobre ingeniería práctica para combinar cualquier panel solar con estaciones Jackery, EcoFlow o BLUETTI sin dañar el controlador MPPT, calculando subida de Voc en frío, sombra parcial y carga simultánea con calculadora de horas y paneles compatibles.",
-  "quickAnswer": "En esta sección reunimos 130 guías técnicas sobre ingeniería práctica para combinar cualquier panel solar con estaciones Jackery, EcoFlow o BLUETTI sin dañar el controlador MPPT, calculando subida de Voc en frío, sombra parcial y carga simultánea. Comparamos Jackery, EcoFlow y BLUETTI por capacidad Wh, potencia W, peso, tiempo de recarga y precio en Amazon EE. UU., incluyendo compatibilidad de paneles solares plegables y cables.",
-  "readingMinutes": 8,
-  "amazonProducts": [
-    "ecoflow-220w-bifacial-solar",
-    "ecoflow-delta-2",
-    "cable-solar-mc4-xt60i"
-  ],
+  "seoTitle": "Compatibilidad Solar MPPT, Cálculo de Voltaje Voc, Serie vs Paralelo y Carga | guiadeenergiaportatil.com",
+  "metaDescription": "Compatibilidad solar MPPT en estaciones portátiles: cálculo de voltaje Voc, conexión en serie vs paralelo y protección contra sobretensión.",
+  "excerpt": "Guía técnica de compatibilidad solar MPPT: cómo calcular el voltaje Voc, evitar daños en el controlador y elegir conexión en serie o paralelo.",
+  "quickAnswer": "En carga solar **MPPT**, superar los amperios solo recorta potencia sin peligro, pero superar el voltaje máximo (**Voc**) daña el controlador. En estaciones con tope de **60V** (**DELTA 2**, **AC180**, **Jackery**), mantén la suma **Voc** en serie por debajo de **52V** o conecta en **paralelo**.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Three-quarter editorial product angle on an outdoor timber table (50mm lens): outdoor field setup of two foldable solar panels wired with MC4 Y-connectors feeding a portable power station under crisp daylight highlighting compatibilidad solar mppt y carga, on a sunny wooden mountain cabin porch facing afternoon sun, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Compatibilidad Solar MPPT, Cálculo de Voltaje Voc, Serie vs Paralelo y Carga' (compatibilidad solar mppt voltaje voc serie vs paralelo estaciones portatiles) for guiadeenergiaportatil.com, featuring equipment in matte charcoal black with brushed aluminum accents, in a bright family home interior with clean architectural lines, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Compatibilidad Solar MPPT, Cálculo de Voltaje Voc, Serie vs Paralelo y Carga"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Bienvenido al hub especializado de **Compatibilidad Solar MPPT, Cálculo de Voltaje Voc, Serie vs Paralelo y Carga** en **GuiaDeEnergiaPortatil.com**. Aquí reunimos **130 guías técnicas y comparativas** sobre **ingeniería práctica para combinar cualquier panel solar con estaciones Jackery, EcoFlow o BLUETTI sin dañar el controlador MPPT, calculando subida de Voc en frío, sombra parcial y carga simultánea**, organizadas sin canibalización para ayudarte a calcular horas reales y comprar con total seguridad en **Amazon Estados Unidos (`amazon.com`)** o **Amazon España (`amazon.es`)**."
-    },
-    {
-      "type": "p",
-      "text": "Tanto si quieres calcular tus necesidades en nuestra **[Calculadora de Autonomía en Horas](/calculadora-de-autonomia/)**, comparar **[Jackery vs EcoFlow vs BLUETTI](/comparativas-jackery-ecoflow-bluetti/jackery-vs-ecoflow-vs-bluetti-cual-elegir/)**, revisar la **[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/)** o confirmar los **[mejores paneles solares plegables](/paneles-solares-plegables/mejores-paneles-solares-plegables-jackery-ecoflow-bluetti/)**, cada guía detalla Wh útiles, potencia, peso, recarga y conectores compatibles."
+      "text": "El controlador **MPPT** integrado en tu estación es el cerebro que exprime la máxima potencia de tus paneles solares, pero tiene una frontera infranqueable: el voltaje máximo de entrada en circuito abierto (**Voc**). Superar los amperios permitidos simplemente recorta el excedente sin consecuencias; superar los voltios máximos —aunque sea por un margen pequeño en una mañana fría— puede dañar permanentemente la placa de carga."
     },
     {
       "type": "h2",
-      "text": "Qué evaluamos en Compatibilidad Solar MPPT, Cálculo de Voltaje Voc, Serie vs Paralelo y Carga"
+      "text": "Voltios (Voc) vs Amperios (A): qué pasa cuando superas cada límite"
     },
     {
       "type": "p",
-      "text": "En cada una de las **130 guías** de esta categoría respondemos cinco preguntas esenciales antes de comprar: **1) Capacidad real en Wh y ciclos LiFePO4**; **2) Potencia continua y pico de arranque (W)**; **3) Peso real (kg/lb) y minutos de recarga AC/solar**; **4) Horas reales alimentando router, laptop o refrigeradora portátil**; y **5) Paneles solares plegables y cables compatibles (`XT60i`, `DC8020`, `MC4`)**."
+      "text": "Cuando conectas paneles cuya corriente supera los amperios de la estación (por ejemplo **16A** en una entrada de **15A**), el **MPPT** realiza un recorte seguro (*clipping*) y solo toma los **15A** que tolera. En cambio, el voltaje es empujado hacia la estación sin control: si tu equipo tiene límite de **28V** (como muchas unidades compactas de **300Wh**) y le inyectas **42V**, el riesgo de avería es inmediato. Profundizamos en esta mecánica en [qué pasa si superas los amperios vs los voltios en MPPT de límite 28V](/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-estaciones-limite-28v/)."
     },
     {
       "type": "table",
-      "caption": "Guías destacadas en Compatibilidad Solar MPPT, Cálculo de Voltaje Voc, Serie vs Paralelo y Carga",
       "headers": [
-        "Guía / Análisis Especializado",
-        "Enlace Directo"
+        "Estación portátil",
+        "Rango de voltaje MPPT",
+        "Corriente máx. / Potencia solar",
+        "Configuración típica de paneles"
       ],
       "rows": [
         [
-          "Cómo Calcular el Voltaje Voc de Paneles Solares para No Quemar el Controlador MPPT",
-          "[Ver guía completa](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)"
+          "EcoFlow DELTA 2",
+          "11V – 60V DC",
+          "15A / 500W máx.",
+          "2x 200W en serie (~44V) o paralelo"
         ],
         [
-          "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de Límite 28V (EB3A / Anker C300))",
-          "[Ver guía completa](/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-estaciones-limite-28v/)"
+          "EcoFlow DELTA 3 Plus",
+          "11V – 60V (x2 puertos XT60i)",
+          "15A x2 / 1000W total",
+          "2 paneles por puerto (independientes)"
         ],
         [
-          "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery))",
-          "[Ver guía completa](/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-estaciones-limite-50v-60v/)"
+          "Jackery Explorer 1000 v2",
+          "16V – 60V DC (dual)",
+          "10.5A x2 / 400W máx.",
+          "2x 200W independientes en cada entrada"
         ],
         [
-          "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de 145V–150V (AC200L / DELTA Pro))",
-          "[Ver guía completa](/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-estaciones-limite-150v/)"
-        ],
-        [
-          "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (con Paneles de 100W)",
-          "[Ver guía completa](/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-paneles-100w/)"
-        ],
-        [
-          "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (con Paneles de 200W–220W)",
-          "[Ver guía completa](/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-paneles-200w/)"
-        ],
-        [
-          "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (con Paneles de 350W–400W)",
-          "[Ver guía completa](/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-paneles-400w/)"
-        ],
-        [
-          "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Invierno y Días Nublados)",
-          "[Ver guía completa](/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-invierno-y-nubes/)"
-        ],
-        [
-          "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Verano a +35 °C)",
-          "[Ver guía completa](/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-verano-y-calor/)"
-        ],
-        [
-          "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Instalación Fija de Camper)",
-          "[Ver guía completa](/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-camper-y-techo/)"
-        ],
-        [
-          "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Balcón de Departamento)",
-          "[Ver guía completa](/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-balcon-departamento/)"
-        ],
-        [
-          "Conectar Dos Paneles Solares en Serie vs en Paralelo: Cómo Cambian Voltios y Amperios (en Estaciones de Límite 28V (EB3A / Anker C300))",
-          "[Ver guía completa](/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-estaciones-limite-28v/)"
-        ],
-        [
-          "Conectar Dos Paneles Solares en Serie vs en Paralelo: Cómo Cambian Voltios y Amperios (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery))",
-          "[Ver guía completa](/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-estaciones-limite-50v-60v/)"
-        ],
-        [
-          "Conectar Dos Paneles Solares en Serie vs en Paralelo: Cómo Cambian Voltios y Amperios (en Estaciones de 145V–150V (AC200L / DELTA Pro))",
-          "[Ver guía completa](/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-estaciones-limite-150v/)"
-        ],
-        [
-          "Conectar Dos Paneles Solares en Serie vs en Paralelo: Cómo Cambian Voltios y Amperios (con Paneles de 100W)",
-          "[Ver guía completa](/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-paneles-100w/)"
-        ],
-        [
-          "Conectar Dos Paneles Solares en Serie vs en Paralelo: Cómo Cambian Voltios y Amperios (con Paneles de 200W–220W)",
-          "[Ver guía completa](/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-paneles-200w/)"
+          "BLUETTI AC180",
+          "12V – 60V DC",
+          "10A / 500W máx.",
+          "Paneles de 24V–48V Voc sin pasar de 60V"
         ]
+      ],
+      "caption": "Límites de entrada solar MPPT en estaciones de referencia del catálogo"
+    },
+    {
+      "type": "h2",
+      "text": "Conexión de paneles en serie vs paralelo según voltaje y temperatura"
+    },
+    {
+      "type": "p",
+      "text": "En **serie** (positivo de un panel al negativo del siguiente) los voltios se suman y los amperios se mantienen; en **paralelo** (con divisores en **Y** uniendo positivos y negativos) el voltaje se mantiene y los amperios se suman. Para estaciones con tope de **50V a 60V** como **DELTA 2**, **AC180** o **Jackery**, revisa cuándo conviene cada topología en [conexión en serie vs paralelo en estaciones de 50V–60V](/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-estaciones-limite-50v-60v/) y con [paneles de 200W–220W](/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-paneles-200w/). También debes considerar el clima, ya que el calor reduce el voltaje y potencia real, como analizamos en [serie vs paralelo en verano a +35 °C](/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-verano-y-calor/)."
+    },
+    {
+      "type": "h2",
+      "text": "Checklist de 3 pasos antes de conectar tus paneles solares"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Suma el Voc total si conectas en serie",
+          "text": "Multiplica el **Voc** de la etiqueta trasera por el número de paneles y deja al menos un **15 %** de margen libre debajo del tope de la estación para días fríos."
+        },
+        {
+          "name": "Verifica si el paralelo te conviene por sombras parciales",
+          "text": "Si un árbol proyecta sombra sobre un panel en serie, cae toda la cadena; en paralelo, el panel al sol sigue produciendo energía."
+        },
+        {
+          "name": "Usa el conector correcto para desbloquear todo el amperaje",
+          "text": "Recuerda que en puertos **EcoFlow XT60i** el tercer pin es indispensable para pasar de **8A** a **15A** de admisión solar."
+        }
       ]
     },
     {
       "type": "callout",
-      "variant": "etiqueta",
-      "title": "Regla Práctica antes de Elegir Estación y Panel Solar",
-      "text": "Recuerda dos leyes físicas clave: 1) Los Watts (W) determinan qué aparatos encienden y los Wh determinan cuántas horas duran encendidos; 2) Al elegir un panel solar plegable para camping o apagones, su voltaje en circuito abierto (Voc) jamás debe superar el límite MPPT de tu estación."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo elegir tu equipo en 3 pasos rápidos"
-    },
-    {
-      "type": "ol",
-      "items": [
-        "**Simula tus aparatos en la [Calculadora de Autonomía](/calculadora-de-autonomia/):** suma tu router (~15W), laptop (~55W) o refrigeradora portátil 12V (~18Wh/h ciclada) para conocer la capacidad mínima recomendada.",
-        "**Elige según escenario (camping ligero vs corte de luz en casa):** para mochila y viajes cortos brillan **[Jackery Explorer 300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)** (3.75 kg) o **[EcoFlow RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)** (512Wh); para casa y neveras destacan **[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/)**, **[Jackery 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/)** y **[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/)**.",
-        "**Completa tu kit con panel solar plegable y cable compatible:** conecta paneles mediante **[MC4 a XT60i de 15A](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)** en EcoFlow o **DC8020** en Jackery para aprovechar el 100 % de la carga solar."
-      ]
+      "variant": "tip",
+      "text": "Nunca te acerques al límite de 60V Voc sumando paneles en serie (por ejemplo, tres paneles de 22V Voc suman 66V y dañan la entrada MPPT aunque el día parezca nublado).",
+      "title": "Margen de seguridad en días fríos"
     },
     {
       "type": "cta",
-      "text": "¿Quieres que calculemos exactamente qué estación, panel solar y cable necesitas para tu camping o cortes de luz? Pregunta gratis al Asesor de Energía IA."
+      "text": "Consulta nuestras guías detalladas de cálculo Voc y cableado solar, y verifica compatibilidad de paneles y estaciones disponibles en las tarjetas de Amazon o con nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué marcas principales comparamos en Compatibilidad Solar MPPT, Cálculo de Voltaje Voc, Serie vs Paralelo y Carga?",
-      "a": "Evaluamos las líneas líderes disponibles en Amazon Estados Unidos: Jackery (Explorer Plus y v2 LiFePO4), EcoFlow (RIVER 2/3 y DELTA 2/3/Pro), BLUETTI (EB3A, AC70, AC180 y AC200L) y Anker SOLIX, además de paneles plegables compatibles y cables."
+      "q": "¿Qué es el Voc de un panel solar y por qué es el dato más crítico?",
+      "a": "El voltaje en circuito abierto (Voc) es el voltaje máximo que genera el panel sin carga conectada. Nunca debe superar el límite superior del MPPT de tu estación, especialmente en mañanas frías donde el Voc sube por encima de la etiqueta nominal."
     },
     {
-      "q": "¿Puedo usar un panel solar plegable de otra marca con Jackery, EcoFlow o BLUETTI?",
-      "a": "Sí, siempre que el voltaje en circuito abierto (Voc) del panel sea menor al máximo soportado por el controlador MPPT de tu estación y utilices el adaptador correcto (MC4 a XT60i en EcoFlow o MC4 a DC7909/DC8020 en Jackery)."
+      "q": "¿Es mejor conectar dos paneles de 200W en serie o en paralelo?",
+      "a": "En la mayoría de estaciones de 1 kWh (límite 60V), dos paneles de 200W con 22V–24V Voc funcionan bien tanto en serie (~46V) como en paralelo (~23V). El paralelo tolera mejor sombras parciales, mientras que la serie reduce pérdidas en cables largos."
     },
     {
-      "q": "¿Cuántas horas dura una estación de 1000Wh con router, laptop y refrigeradora portátil?",
-      "a": "Alimentando los tres equipos de forma continua (~88 W promedio) rinde alrededor de 9.5 a 11 horas; si desconectas la laptop tras su jornada laboral, el router + refrigeradora portátil 12V superan las 40 horas seguidas."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Best Sellers in Outdoor Generators & Portable Power",
-      "url": "https://www.amazon.com/Best-Sellers-Patio-Lawn-Garden-Outdoor-Generators/zgbs/lawn-garden/552408"
-    },
-    {
-      "label": "Jackery, EcoFlow & BLUETTI Official Technical Datasheets",
-      "url": "https://guiadeenergiaportatil.com/politica-editorial/"
+      "q": "¿Se quema la estación si mis paneles tienen más amperios de los que soporta el MPPT?",
+      "a": "No ocurre ningún daño: el controlador MPPT simplemente limita la entrada a su amperaje máximo (clipping) y descarta el resto de la corriente sin sobrecalentarse."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/",
-    "/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-estaciones-limite-28v/",
-    "/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-estaciones-limite-50v-60v/",
-    "/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-estaciones-limite-150v/"
+    "/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-estaciones-limite-50v-60v/",
+    "/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-paneles-200w/",
+    "/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-verano-y-calor/",
+    "/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-estaciones-limite-28v/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": "/img/ambiente/cat-compatibilidad-solar-mppt-y-carga.webp"
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/compatibilidad-solar-mppt-y-carga.webp"
 }

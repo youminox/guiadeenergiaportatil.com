@@ -3,145 +3,120 @@
   "pillar": "potencia-pico-xboost-y-electrodomesticos",
   "path": "/potencia-pico-xboost-y-electrodomesticos/diferencia-potencia-continua-vs-pico-arranque-surge-motores-compresores/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "diferencia potencia continua vs pico arranque surge motores compresores",
   "title": "Potencia Continua (W) vs Pico de Arranque (Surge): Qué Aguanta tu Inversor (con Motores y Compresores)",
-  "seoTitle": "Potencia Continua (W) vs Pico de Arranque (Surge): Qué Aguanta tu Inversor (con Motores y Compresores) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Potencia Continua (W) vs Pico de Arranque (Surge): Qué Aguanta tu Inversor (con Motores y Compresores): Comportamiento de potencia y arranque con motores y compresores. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Potencia Continua (W) vs Pico de Arranque (Surge): Qué Aguanta tu Inversor (con Motores y Compresores): Comportamiento de potencia y arranque con motores y compresores (Operación sin disparos de sobrecarga Overload).",
-  "quickAnswer": "Respecto a Potencia Continua (W) vs Pico de Arranque (Surge): Qué Aguanta tu Inversor (con Motores y Compresores), la clave práctica es Operación sin disparos de sobrecarga Overload (Comportamiento de potencia y arranque con motores y compresores). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Potencia Continua (W) vs Pico de Arranque (Surge): Qué Aguanta tu Inversor (con Motores y Compresores) | guiadeenergiaportatil.com",
+  "metaDescription": "Potencia continua vs pico de arranque en motores y compresores: cómo calcular la corriente LRA y qué inversor evita apagones al encender neveras o bombas.",
+  "excerpt": "Por qué los motores y compresores exigen de 3 a 7 veces más potencia al arrancar y qué inversor necesitas para vencer la corriente de rotor bloqueado (LRA).",
+  "quickAnswer": "Los motores y compresores son cargas inductivas que demandan de 3 a 7 veces su potencia continua durante los primeros milisegundos de arranque (corriente LRA). Para evitar cortes del inversor, dimensiona según el pico surge real con voltaje completo de 120V y desactiva los modos reductores de voltaje.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Side-profile studio view highlighting pure sine wave AC outlets, USB-C PD 100W and 12V DC ports: portable LiFePO4 power station and foldable solar setup demonstrating diferencia potencia continua vs pico arranque surge motores compresores highlighting diferencia potencia continua vs pico arranque surge motores compresores, on alpine granite rocks during a hiking basecamp setup, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Potencia Continua (W) vs Pico de Arranque (Surge): Qué Aguanta tu Inversor (con Motores y Compresores)' (diferencia potencia continua vs pico arranque surge motores compresores) for guiadeenergiaportatil.com, featuring equipment in arctic white with warm stone-gray details, in a clean modern garage or studio corner with slate flooring, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Potencia Continua (W) vs Pico de Arranque (Surge): Qué Aguanta tu Inversor (con Motores y Compresores)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Potencia Continua (W) vs Pico de Arranque (Surge): Qué Aguanta tu Inversor (con Motores y Compresores)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Comportamiento de potencia y arranque con motores y compresores** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Operación sin disparos de sobrecarga Overload**)."
+      "text": "Una refrigeradora doméstica puede mostrar apenas **150W** en su medidor mientras enfría, pero al instante siguiente hacer que tu estación portátil pite y apague el puerto AC. Ese comportamiento no es un fallo de la batería: es la física de las **cargas inductivas** presentes en motores eléctricos y compresores herméticos."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Potencia Continua (W) vs Pico de Arranque (Surge): Qué Aguanta tu Inversor (con Motores y Compresores)"
+      "text": "Por qué un motor pide de 3 a 7 veces más potencia al arrancar"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Comportamiento de potencia y arranque con motores y compresores**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Operación sin disparos de sobrecarga Overload",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Cuando un motor de inducción o un compresor tradicional está detenido, no genera fuerza contraelectromotriz que limite la entrada de corriente. Durante los primeros **100 a 800 milisegundos** tras recibir energía, sus bobinas absorben lo que se conoce como **corriente de rotor bloqueado (LRA)**, disparando la demanda entre **3 y 7 veces** por encima de su potencia continua nominal. En cambio, una vez que el rotor alcanza su velocidad de giro, el consumo cae drásticamente al valor de marcha. Si comparas equipos nuevos frente a antiguos, entenderás por qué una [nevera inverter frente a un compresor tradicional](/potencia-pico-xboost-y-electrodomesticos/como-arrancar-refrigeradora-inverter-vs-convencional-en-apagon-inversor-300w/) cambia por completo el tamaño de inversor necesario."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Potencia Continua (W) vs Pico de Arranque (Surge): Qué Aguanta tu Inversor (con Motores y Compresores)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Tipo de motor / compresor",
+        "Potencia continua típica",
+        "Factor de arranque (Surge)",
+        "Inversor mínimo recomendado"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Compresor DC 12V (nevera portátil)",
+          "45W – 60W",
+          "1.5x – 2x (90W–120W)",
+          "300W – 600W"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Nevera doméstica Inverter AC",
+          "80W – 140W",
+          "1.5x – 2.5x (200W–350W)",
+          "600W – 1000W"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Nevera doméstica compresor tradicional AC",
+          "140W – 220W",
+          "5x – 7x (1100W–1500W)",
+          "1500W – 1800W (ej. DELTA 2 / AC180)"
+        ],
+        [
+          "Compresor de aire 1.5 HP / Bomba de agua 1/2 HP",
+          "800W – 1100W",
+          "3.5x – 5x (3000W–4500W)",
+          "2000W – 3600W nativos"
         ]
+      ],
+      "caption": "Multiplicadores reales de arranque en motores y compresores domésticos"
+    },
+    {
+      "type": "h2",
+      "text": "Errores fatales al conectar motores a inversores portátiles"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Activar modos de reducción de voltaje:** funciones como X-Boost o Power Lifting bajan la tensión AC para resistencias, pero hacen que un motor pida aún más amperaje al arrancar, sobrecalentando el bobinado o bloqueando el rotor. Desactívalos siempre para motores.",
+        "**Reiniciar el compresor de inmediato:** si una nevera se apaga por sobrecarga o corte, espera **5 minutos** antes de volver a enchufarla; intentar arrancar con alta presión residual en el circuito frigorífico duplica el pico necesario.",
+        "**Subestimar herramientas con carga mecánica:** una sierra o taladro arranca en vacío con un pico moderado, pero si se atasca en madera húmeda vuelve a exigir corriente de rotor bloqueado; revisa la lista de [motores prohibidos en estaciones pequeñas](/potencia-pico-xboost-y-electrodomesticos/que-electrodomesticos-nunca-conectar-a-estacion-300w-o-600w-motores-compresores/)."
       ]
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Potencia Continua (W) vs Pico de Arranque (Surge): Qué Aguanta tu Inversor (con Motores y Compresores)"
+      "text": "Qué inversor elegir según tu carga inductiva"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Comportamiento de potencia y arranque con motores y compresores, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Operación sin disparos de sobrecarga Overload)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
+      "type": "p",
+      "text": "Para compresores domésticos exigentes, necesitas inversores con pico surge rápido y alta corriente instantánea, como los **1800W continuos** de la **EcoFlow DELTA 2**, **BLUETTI AC180** o **Anker SOLIX C1000**, o los **1500W (3000W pico)** de la **Jackery Explorer 1000 v2**. Si deseas profundizar en escenarios específicos de neveras durante apagones, revisa nuestra guía de [arranque en inversores de 1500W](/potencia-pico-xboost-y-electrodomesticos/como-arrancar-refrigeradora-inverter-vs-convencional-en-apagon-inversor-1500w/)."
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "Si la placa de tu motor o compresor indica el valor LRA (Locked Rotor Amps), multiplícalo por 120V para conocer el pico exacto en voltiamperios que enfrentará tu estación portátil en el primer segundo. Ese dato es mucho más preciso que cualquier estimación genérica.",
+      "title": "El secreto está en las siglas LRA de la placa técnica"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿No sabes si tu refrigeradora o bomba de agua arrancará con tu estación actual? Consulta a nuestro Asesor IA con los amperios o el modelo del motor, o revisa disponibilidad de equipos de 1500W–2000W en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Potencia Continua (W) vs Pico de Arranque (Surge): Qué Aguanta tu Inversor (con Motores y Compresores)?",
-      "a": "El parámetro clave de referencia es Operación sin disparos de sobrecarga Overload, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Una nevera inverter elimina el problema del pico de arranque?",
+      "a": "Sí. Los compresores inverter arrancan de forma progresiva mediante un variador de frecuencia electrónico, reduciendo el pico inicial a apenas 1.5x o 2x. Esto permite usarlos incluso en estaciones de 600W–1000W sin sufrir cortes al encender."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Por qué un motor de 200W puede necesitar un inversor de 1500W para arrancar?",
+      "a": "Porque durante el arranque, el motor está completamente inmóvil y se comporta casi como un cortocircuito momentáneo hasta que el campo magnético logra hacerlo girar. Una vez en movimiento, la propia rotación genera una fuerza opuesta que estabiliza el consumo."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Puedo usar EcoFlow X-Boost o BLUETTI Power Lifting para arrancar un compresor?",
+      "a": "En general no funciona. Esos dispositivos requieren que el motor alcance velocidad nominal en milisegundos; si el voltaje cae por el algoritmo X-Boost o Power Lifting, el motor puede zumbar sin girar, disparar su térmico interno o dañar el compresor."
     }
   ],
   "related": [
-    "/potencia-pico-xboost-y-electrodomesticos/",
-    "/potencia-pico-xboost-y-electrodomesticos/uso-de-herramientas-electricas-sierra-taladro-en-estacion-portatil-inversor-1500w/",
-    "/potencia-pico-xboost-y-electrodomesticos/uso-de-herramientas-electricas-sierra-taladro-en-estacion-portatil-inversor-1800w/",
-    "/potencia-pico-xboost-y-electrodomesticos/uso-de-herramientas-electricas-sierra-taladro-en-estacion-portatil-inversor-2400w/"
+    "/potencia-pico-xboost-y-electrodomesticos/que-electrodomesticos-nunca-conectar-a-estacion-300w-o-600w-inversor-1800w/",
+    "/potencia-pico-xboost-y-electrodomesticos/que-electrodomesticos-nunca-conectar-a-estacion-300w-o-600w-motores-compresores/",
+    "/potencia-pico-xboost-y-electrodomesticos/como-arrancar-refrigeradora-inverter-vs-convencional-en-apagon-inversor-300w/",
+    "/potencia-pico-xboost-y-electrodomesticos/como-arrancar-refrigeradora-inverter-vs-convencional-en-apagon-inversor-1500w/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/diferencia-potencia-continua-vs-pico-arranque-surge-motores-compresores.webp"
 }

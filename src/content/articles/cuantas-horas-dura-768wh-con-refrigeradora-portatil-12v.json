@@ -4,144 +4,120 @@
   "path": "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-768wh-con-refrigeradora-portatil-12v/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cuantas horas dura 768wh refrigeradora portatil 12v",
   "title": "¿Cuántas Horas Dura una Estación de 768Wh Alimentando una Refrigeradora Portátil de 12V (18Wh/h ciclado)?",
-  "seoTitle": "¿Cuántas Horas Dura una Estación de 768Wh Alimentando una Refrigeradora Portátil de 12V (18Wh/h ciclado)? | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre ¿Cuántas Horas Dura una Estación de 768Wh Alimentando una Refrigeradora Portátil de 12V (18Wh/h ciclado)?: Fórmula con pérdidas de inversor AC (85 %) frente a salida directa USB-C/12V (91 %) para una Refrigeradora Portátil de 12V. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre ¿Cuántas Horas Dura una Estación de 768Wh Alimentando una Refrigeradora Portátil de 12V (18Wh/h ciclado)?: Fórmula con pérdidas de inversor AC (85 %) frente a salida directa USB-C/12V (91 %) para una Refrigeradora Portátil de 12V (Cálculo exacto de autonomía y recomendación de recarga solar para una Refrigeradora Portátil de 12V).",
-  "quickAnswer": "Respecto a ¿Cuántas Horas Dura una Estación de 768Wh Alimentando una Refrigeradora Portátil de 12V (18Wh/h ciclado)?, la clave práctica es Cálculo exacto de autonomía y recomendación de recarga solar para una Refrigeradora Portátil de 12V (Fórmula con pérdidas de inversor AC (85 %) frente a salida directa USB-C/12V (91 %) para una Refrigeradora Portátil de 12V). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "¿Cuántas Horas Dura una Estación de 768Wh Alimentando una Refrigeradora Portátil de 12V (18Wh/h ciclado)? | guiadeenergiaportatil.com",
+  "metaDescription": "Descubre cuántas horas dura una estación de 768Wh con una refrigeradora portátil 12V (18Wh/h), diferencias entre DC y AC y cómo alargar la carga.",
+  "excerpt": "Calculamos las horas reales de una estación de 768Wh alimentando una refrigeradora portátil 12V de 18Wh/h por puerto DC, errores al usar el inversor AC y trucos para extender la autonomía.",
+  "quickAnswer": "Una estación de 768Wh conectada por salida directa de 12V DC alimenta una refrigeradora portátil de 18Wh/h durante 36 a 40 horas reales (aproximadamente 691Wh útiles tras ~10 % de pérdida del regulador). Si usas erróneamente el adaptador AC, el consumo en vacío del inversor recorta la autonomía a unas 20–24 horas.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "refrigeradora-portatil-12v-compresor",
-    "ecoflow-delta-2",
-    "ecoflow-220w-bifacial-solar"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Wide editorial interior view of an apartment living space powered silently during a blackout: portable LiFePO4 power station and foldable solar setup demonstrating cuantas horas dura 768wh refrigeradora portatil 12v highlighting cuantas horas dura 768wh con refrigeradora portatil 12v, at a pine forest campsite beside an open dome tent, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Wide environmental domestic interior shot on 24mm lens: realistic scene illustrating '¿Cuántas Horas Dura una Estación de 768Wh Alimentando una Refrigeradora Portátil de 12V (18Wh/h ciclado)?' (cuantas horas dura 768wh refrigeradora portatil 12v) for guiadeenergiaportatil.com, featuring equipment in sleek titanium silver with carbon-gray texture, in a clean modern garage or studio corner with slate flooring, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "¿Cuántas Horas Dura una Estación de 768Wh Alimentando una Refrigeradora Portátil de 12V (18Wh/h ciclado)?"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **¿Cuántas Horas Dura una Estación de 768Wh Alimentando una Refrigeradora Portátil de 12V (18Wh/h ciclado)?** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Fórmula con pérdidas de inversor AC (85 %) frente a salida directa USB-C/12V (91 %) para una Refrigeradora Portátil de 12V** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Cálculo exacto de autonomía y recomendación de recarga solar para una Refrigeradora Portátil de 12V**)."
+      "text": "Si planeas una escapada de fin de semana largo en camioneta o camper, una estación de **768Wh** es el punto medio donde el peso sigue siendo manejable (alrededor de **7.5 a 8.5 kg**) pero la reserva energética ya permite enfriar alimentos sin depender del alternador del vehículo. Conectada por el puerto regulado de **12V DC** a una refrigeradora portátil de compresor con consumo ciclado de **18Wh/h**, obtendrás entre **36 y 40 horas** reales de funcionamiento continuo antes de alcanzar el corte por bajo voltaje del BMS."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: ¿Cuántas Horas Dura una Estación de 768Wh Alimentando una Refrigeradora Portátil de 12V (18Wh/h ciclado)?"
+      "text": "Rendimiento por salida 12V DC frente al adaptador de pared AC"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Fórmula con pérdidas de inversor AC (85 %) frente a salida directa USB-C/12V (91 %) para una Refrigeradora Portátil de 12V**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
+      "text": "El error más costoso en camping es enchufar el ladrillo AC de la nevera portátil en la toma de **110V/220V** de la estación. Al encender el inversor, la estación consume entre **12W y 20W** en vacío de forma constante incluso mientras el compresor está apagado, reduciendo la eficiencia global a cerca del **80 %** y bajando la autonomía a apenas **20–24 horas**. En cambio, usando el cable directo de **12V/10A** con el inversor AC apagado, la eficiencia sube al **90 %** (**~691Wh útiles**), lo que te da prácticamente dos días completos de refrigeración. Para comparar otros escenarios de consumo exigente, revisa nuestra [guía de freidora de aire con 768Wh](/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-768wh-con-freidora-aire-air-fryer-compacta/) o el [hub de autonomía y cálculo de horas](/autonomia-consumo-y-calculo-de-horas/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Escenario de uso exterior",
+        "Consumo promedio real",
+        "Puerto recomendado",
+        "Horas reales estimadas"
+      ],
+      "rows": [
+        [
+          "Modo Eco a 4 °C (clima templado 22 °C)",
+          "18Wh/h (ciclado)",
+          "12V DC (inversor AC apagado)",
+          "38 a 40 horas"
+        ],
+        [
+          "Modo Max a 2 °C (verano 34 °C en vehículo)",
+          "26Wh/h (ciclado alto)",
+          "12V DC (inversor AC apagado)",
+          "26 a 28 horas"
+        ],
+        [
+          "Congelador a -12 °C (apertura frecuente)",
+          "34Wh/h",
+          "12V DC (inversor AC apagado)",
+          "19 a 21 horas"
+        ],
+        [
+          "Conexión errónea por adaptador AC",
+          "18Wh/h + 15W inversor",
+          "Toma AC (no recomendado)",
+          "20 a 22 horas"
+        ]
+      ],
+      "caption": "Autonomía estimada de una estación de 768Wh con refrigeradora portátil 12V (compresor ciclado)"
+    },
+    {
+      "type": "h2",
+      "text": "Factores térmicos que alteran el ciclado de 18Wh/h"
+    },
+    {
+      "type": "p",
+      "text": "El dato de **18Wh/h** asume un compresor de **45W** trabajando al **40 % de ciclo** en un ambiente de **22 °C a 25 °C** con la tapa cerrada la mayor parte del día. Si dejas la nevera portátil dentro de un auto cerrado al sol donde la cabina supera los **40 °C**, el aislamiento de poliuretano cede calor más rápido y el compresor puede operar al **65 %–75 %**, recortando la duración a unas **24 horas**. También influye si cargas bebidas a temperatura ambiente: enfriar 24 latas desde **28 °C hasta 4 °C** consume un pico inicial extra de **90Wh a 120Wh** durante las primeras tres horas. Puedes profundizar en el comportamiento de estos compresores en nuestra [guía general de refrigeradora portátil 12V](/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-refrigeradora-portatil-12v-estacion-energia/)."
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Dato clave verificado: Cálculo exacto de autonomía y recomendación de recarga solar para una Refrigeradora Portátil de 12V",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "Activa el modo de protección de batería en nivel Low (L) en el panel de tu nevera portátil. Si lo dejas en High (H), la nevera cortará prematuramente a los ~11.8V para proteger una batería de auto de plomo-ácido, desaprovechando parte de la descarga estable de una estación LiFePO4 de 768Wh.",
+      "title": "Ajuste clave en el panel de la refrigeradora"
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
-    },
-    {
-      "type": "table",
-      "caption": "Guía técnica comparativa aplicada a ¿Cuántas Horas Dura una Estación de 768Wh Alimentando una Refrigeradora Portátil de 12V (18Wh/h ciclado)?",
-      "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
-      ],
-      "rows": [
-        [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
-        ],
-        [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
-        ],
-        [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: ¿Cuántas Horas Dura una Estación de 768Wh Alimentando una Refrigeradora Portátil de 12V (18Wh/h ciclado)?"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Fórmula con pérdidas de inversor AC (85 %) frente a salida directa USB-C/12V (91 %) para una Refrigeradora Portátil de 12V, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Cálculo exacto de autonomía y recomendación de recarga solar para una Refrigeradora Portátil de 12V)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Cómo estirar los 768Wh hasta el domingo por la tarde"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "Pre-enfría la nevera portátil en casa conectada a la pared al menos **4 horas antes** de salir y carga alimentos ya refrigerados o con un acumulador de hielo en la base.",
+        "Coloca la estación y la nevera a la sombra o bajo una manta térmica reflectante, dejando **10 cm libres** en la rejilla de ventilación del compresor.",
+        "Apaga por completo la salida **AC** y la pantalla de la estación mientras no las uses para evitar drenajes fantasmas de **1W a 3W**.",
+        "Si llevas un panel solar plegable de **100W a 200W**, recarga entre las **10:00 y las 15:00** para reponer los **~430Wh diarios** que gasta la nevera y lograr autonomía indefinida."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Consulta las tarjetas de Amazon integradas en esta página para revisar disponibilidad actual de estaciones LiFePO4 de 768Wh y paneles solares compatibles, o pregúntale a nuestro Asesor IA según tu modelo exacto de nevera."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor ¿Cuántas Horas Dura una Estación de 768Wh Alimentando una Refrigeradora Portátil de 12V (18Wh/h ciclado)??",
-      "a": "El parámetro clave de referencia es Cálculo exacto de autonomía y recomendación de recarga solar para una Refrigeradora Portátil de 12V, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Cuántas horas dura exactamente una estación de 768Wh con una nevera de 12V?",
+      "a": "A 18Wh/h ciclado por salida 12V DC, una estación de 768Wh rinde entre 36 y 40 horas continuas en clima templado. Si hace mucho calor exterior o abres la tapa con frecuencia, el rango práctico baja a unas 26–30 horas."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Puedo conectar la refrigeradora portátil por el enchufe AC de la estación?",
+      "a": "Sí, pero no es lo más eficiente. Usar el adaptador AC obliga a encender el inversor, que consume entre 12W y 20W constantes en vacío aunque el compresor esté detenido, reduciendo la autonomía real casi a la mitad frente al cable directo de 12V DC."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Qué panel solar necesito para que los 768Wh no se agoten en camping?",
+      "a": "Basta un panel solar plegable de 100W a 200W con conector compatible (MC4 a XT60 o DC7909). En un día despejado, un panel de 150W repone unos 550Wh–650Wh, superando los 430Wh diarios que consume la nevera a 18Wh/h."
     }
   ],
   "related": [
-    "/autonomia-consumo-y-calculo-de-horas/",
-    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-1000wh-a-1070wh-con-refrigeradora-portatil-12v/",
-    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-1500wh-a-2000wh-con-refrigeradora-portatil-12v/",
-    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-3000wh-a-3600wh-con-refrigeradora-portatil-12v/"
+    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-3000wh-a-3600wh-con-secadora-de-pelo-viaje/",
+    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-768wh-con-freidora-aire-air-fryer-compacta/",
+    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-3000wh-a-3600wh-con-freidora-aire-air-fryer-compacta/",
+    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-refrigeradora-portatil-12v-estacion-energia/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/cuantas-horas-dura-768wh-con-refrigeradora-portatil-12v.webp"
 }

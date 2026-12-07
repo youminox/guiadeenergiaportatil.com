@@ -4,144 +4,123 @@
   "path": "/cortes-de-luz-y-respaldo-en-casa/que-luces-y-focos-led-consumen-menos-en-cortes-nocturnos-apagon-4-horas/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "que luces y focos led consumen menos en cortes nocturnos apagon 4 horas",
   "title": "Iluminación de Emergencia con 5W: Cuántas Horas Dura en Cualquier Estación (en Cortes Cortos de 4 Horas)",
-  "seoTitle": "Iluminación de Emergencia con 5W: Cuántas Horas Dura en Cualquier Estación (en Cortes Cortos de 4 Horas) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Iluminación de Emergencia con 5W: Cuántas Horas Dura en Cualquier Estación (en Cortes Cortos de 4 Horas): Protocolo técnico práctico para en cortes cortos de 4 horas. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Iluminación de Emergencia con 5W: Cuántas Horas Dura en Cualquier Estación (en Cortes Cortos de 4 Horas): Protocolo técnico práctico para en cortes cortos de 4 horas (Autonomía segura en interiores sin humos ni ruido).",
-  "quickAnswer": "Respecto a Iluminación de Emergencia con 5W: Cuántas Horas Dura en Cualquier Estación (en Cortes Cortos de 4 Horas), la clave práctica es Autonomía segura en interiores sin humos ni ruido (Protocolo técnico práctico para en cortes cortos de 4 horas). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
-  "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
+  "seoTitle": "Iluminación de Emergencia con 5W: Cuántas Horas Dura en Cualquier Estación (en Cortes Cortos de 4 Horas) | guiadeenergiaportatil.com",
+  "metaDescription": "Iluminación de emergencia con LED de 5W en apagones de 4 horas: cálculo real de Wh por USB vs AC y cuánta batería consume en estaciones portátiles.",
+  "excerpt": "Descubre cuántas horas dura un foco LED de 5W en un apagón de 4 horas, por qué debes evitar el inversor AC y qué porcentaje consume en cualquier estación.",
+  "quickAnswer": "Un foco LED de 5W consume apenas 20Wh–22Wh en un apagón de 4 horas si se conecta por puerto USB (5V) o 12V DC, representando menos del 9 % de una estación de 300Wh y cerca del 2.5 % de una EcoFlow DELTA 2 (1024Wh). Si enciendes el inversor AC, el autoconsumo sube el gasto a ~90Wh.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Wide editorial interior view of an apartment living space powered silently during a blackout: portable LiFePO4 power station and foldable solar setup demonstrating que luces y focos led consumen menos en cortes nocturnos apagon 4 horas highlighting que luces y focos led consumen menos en cortes nocturnos apagon 4 horas, on a coastal beach camp table sheltered under a canvas awning, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Iluminación de Emergencia con 5W: Cuántas Horas Dura en Cualquier Estación (en Cortes Cortos de 4 Horas)' (que luces y focos led consumen menos en cortes nocturnos apagon 4 horas) for guiadeenergiaportatil.com, featuring equipment in terracotta copper accent with matte slate body, in a clean modern garage or studio corner with slate flooring, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Iluminación de Emergencia con 5W: Cuántas Horas Dura en Cualquier Estación (en Cortes Cortos de 4 Horas)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Iluminación de Emergencia con 5W: Cuántas Horas Dura en Cualquier Estación (en Cortes Cortos de 4 Horas)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Protocolo técnico práctico para en cortes cortos de 4 horas** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Autonomía segura en interiores sin humos ni ruido**)."
+      "text": "Un apagón nocturno de **4 horas** suele ocurrir justo cuando preparas la cena o terminas tareas en casa. Aunque iluminar con un foco LED de **5W** parece un consumo insignificante —apenas **20Wh** en todo el corte—, encender el enchufe AC de una estación de **1000Wh** para alimentar una lámpara de mesa convencional puede desperdiciar hasta **4 veces más energía** en el propio inversor que en la bombilla."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Iluminación de Emergencia con 5W: Cuántas Horas Dura en Cualquier Estación (en Cortes Cortos de 4 Horas)"
+      "text": "El cálculo real de 5W en 4 horas: puerto DC/USB frente a inversor AC"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Protocolo técnico práctico para en cortes cortos de 4 horas**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
+      "text": "En teoría, un foco de **5W** encendido durante **4 horas** consume exactamente **20Wh**. Sin embargo, si lo conectas mediante una regleta al tomacorriente AC de **110V/120V** de una estación portátil, el inversor interno consume entre **15W y 25W** solo por mantenerse encendido. En **4 horas**, eso suma **60Wh a 100Wh** adicionales, elevando el gasto total a **80Wh–120Wh**. En cambio, si utilizas una tira o lámpara LED de **5W** conectada por **USB-A o USB-C (5V)** o por la toma de **12V DC**, el inversor permanece apagado y el consumo real ronda los **22Wh a 24Wh**, prácticamente el **2 %** de una **EcoFlow DELTA 2** (**1024Wh**) o menos del **5 %** de una estación compacta de **512Wh**. Para dimensionar el resto de tus equipos esenciales, consulta nuestro [hub de cortes de luz y respaldo en casa](/cortes-de-luz-y-respaldo-en-casa/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Estación / Capacidad útil (~85 %)",
+        "Consumo en 4 h vía USB/DC (5W)",
+        "Consumo en 4 h vía AC (inversor activo)",
+        "Porcentaje de batería usado (vía USB)"
+      ],
+      "rows": [
+        [
+          "Estación compacta **300Wh** (~255Wh útiles)",
+          "~22Wh",
+          "~85Wh",
+          "~8.6 %"
+        ],
+        [
+          "Estación intermedia **512Wh** (~435Wh útiles)",
+          "~22Wh",
+          "~90Wh",
+          "~5.0 %"
+        ],
+        [
+          "**EcoFlow DELTA 2** 1024Wh (~870Wh útiles)",
+          "~22Wh",
+          "~95Wh",
+          "~2.5 %"
+        ],
+        [
+          "**BLUETTI AC180** 1152Wh (~980Wh útiles)",
+          "~22Wh",
+          "~100Wh",
+          "~2.2 %"
+        ]
+      ],
+      "caption": "Autonomía y consumo de iluminación LED de 5W en un apagón corto de 4 horas"
+    },
+    {
+      "type": "h2",
+      "text": "Qué tipo de luz LED de 5W rinde mejor en cortes breves de noche"
+    },
+    {
+      "type": "p",
+      "text": "No todas las luces de **5W** alumbran igual: busca modelos con eficiencia superior a **100 lúmenes por vatio** (**500 lúmenes** totales) y temperatura cálida o neutra (**3000K–4000K**) para no fatigar la vista en espacios cerrados. Las barras magnéticas USB con cable de **2 metros** e interruptor integrado permiten colgarse sobre la mesa de la cocina o el escritorio sin deslumbrar. Si necesitas moverte por varias habitaciones, es preferible repartir dos luces USB de **2.5W** en zonas clave que usar un único foco potente que deje el pasillo a oscuras. Si el corte llegara a extenderse más de lo previsto, revisa nuestra guía de [iluminación LED de 5W para apagones de 24 horas](/cortes-de-luz-y-respaldo-en-casa/que-luces-y-focos-led-consumen-menos-en-cortes-nocturnos-apagon-24-horas/)."
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Dato clave verificado: Autonomía segura en interiores sin humos ni ruido",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "Ojo con el apagado automático por baja carga en puertos DC/USB"
+    },
+    {
+      "type": "p",
+      "text": "Algunas estaciones portátiles apagan automáticamente sus salidas USB o 12V tras 2 o 4 horas si detectan un consumo inferior a 5W–10W. Para evitar quedarte a oscuras en mitad de la cena, desactiva el tiempo de espera (Auto-Off) desde la pantalla o aplicación móvil de tu estación, o conecta el router Wi-Fi en el mismo bloque DC para mantener carga constante."
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
-    },
-    {
-      "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Iluminación de Emergencia con 5W: Cuántas Horas Dura en Cualquier Estación (en Cortes Cortos de 4 Horas)",
-      "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
-      ],
-      "rows": [
-        [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
-        ],
-        [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
-        ],
-        [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Iluminación de Emergencia con 5W: Cuántas Horas Dura en Cualquier Estación (en Cortes Cortos de 4 Horas)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Protocolo técnico práctico para en cortes cortos de 4 horas, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Autonomía segura en interiores sin humos ni ruido)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Pasos para montar tu kit de luz de 4 horas sin tocar el inversor"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "**Elige luminarias USB 5V o 12V:** evita bombillas de rosca E27 tradicionales conectadas a inversores AC si solo vas a iluminar.",
+        "**Usa cables extensores USB de buena sección:** un cable de **2 a 3 metros** permite situar la luz en alto y rebotar el haz contra el techo blanco para iluminar toda la sala.",
+        "**Apaga la pantalla de la estación:** aunque parezca menor, mantener encendido el display LCD toda la noche suma **2W–3W** constantes en algunos modelos.",
+        "**Reserva el inversor AC:** déjalo apagado salvo que necesites activar una carga mayor, como explicamos al analizar [cuánta potencia exige un portón o bomba en cortes de 24 horas](/cortes-de-luz-y-respaldo-en-casa/respaldo-porton-electrico-o-bomba-agua-corte-de-luz-apagon-24-horas/)."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Explora estaciones compactas de 300Wh–512Wh y modelos de 1 kWh como EcoFlow DELTA 2 o BLUETTI AC180 en las tarjetas de Amazon de esta página, o pide al Asesor IA que calcule tu kit de luces nocturnas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Iluminación de Emergencia con 5W: Cuántas Horas Dura en Cualquier Estación (en Cortes Cortos de 4 Horas)?",
-      "a": "El parámetro clave de referencia es Autonomía segura en interiores sin humos ni ruido, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Por qué se gasta tanta batería si enchufo un foco LED de 5W en la toma de pared de la estación?",
+      "a": "Porque el inversor interno de 110V/120V consume entre 15W y 25W solo por estar activo. Al usar USB-A, USB-C o 12V DC para un foco LED de 5W, el gasto real en 4 horas baja de ~95Wh a apenas ~22Wh."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Una estación de 300Wh alcanza para iluminar con 5W durante un corte de 4 horas?",
+      "a": "Sí, sobradamente. En una estación de 300Wh (~255Wh útiles), un LED de 5W por puerto USB consume alrededor del 9 % de la batería en 4 horas, dejando más del 90 % disponible para celulares y router."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Cuántos lúmenes da un foco de 5W y qué espacio alcanza a iluminar?",
+      "a": "Un LED de 5W eficiente entrega entre 450 y 550 lúmenes. Colocado en alto o rebotado contra una pared clara, ilumina perfectamente una sala o cocina de 12 a 18 m² para cenar y circular con seguridad."
     }
   ],
   "related": [
-    "/cortes-de-luz-y-respaldo-en-casa/",
-    "/cortes-de-luz-y-respaldo-en-casa/que-luces-y-focos-led-consumen-menos-en-cortes-nocturnos-oficina-remota/",
-    "/cortes-de-luz-y-respaldo-en-casa/que-luces-y-focos-led-consumen-menos-en-cortes-nocturnos-tormentas-huracanes/",
-    "/cortes-de-luz-y-respaldo-en-casa/que-luces-y-focos-led-consumen-menos-en-cortes-nocturnos-zona-cortes-frecuentes/"
+    "/cortes-de-luz-y-respaldo-en-casa/que-luces-y-focos-led-consumen-menos-en-cortes-nocturnos-apagon-24-horas/",
+    "/cortes-de-luz-y-respaldo-en-casa/que-luces-y-focos-led-consumen-menos-en-cortes-nocturnos-casa-familiar/",
+    "/cortes-de-luz-y-respaldo-en-casa/que-luces-y-focos-led-consumen-menos-en-cortes-nocturnos-zona-cortes-frecuentes/",
+    "/cortes-de-luz-y-respaldo-en-casa/respaldo-porton-electrico-o-bomba-agua-corte-de-luz-apagon-24-horas/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/que-luces-y-focos-led-consumen-menos-en-cortes-nocturnos-apagon-4-horas.webp"
 }

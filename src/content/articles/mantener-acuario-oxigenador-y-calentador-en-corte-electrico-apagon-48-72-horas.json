@@ -4,144 +4,110 @@
   "path": "/cortes-de-luz-y-respaldo-en-casa/mantener-acuario-oxigenador-y-calentador-en-corte-electrico-apagon-48-72-horas/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "mantener acuario oxigenador y calentador en corte electrico apagon 48 72 horas",
   "title": "Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Emergencias de 48 a 72 Horas)",
-  "seoTitle": "Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Emergencias de 48 a 72 Horas) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Emergencias de 48 a 72 Horas): Protocolo técnico práctico para en emergencias de 48 a 72 horas. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Emergencias de 48 a 72 Horas): Protocolo técnico práctico para en emergencias de 48 a 72 horas (Autonomía segura en interiores sin humos ni ruido).",
-  "quickAnswer": "Respecto a Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Emergencias de 48 a 72 Horas), la clave práctica es Autonomía segura en interiores sin humos ni ruido (Protocolo técnico práctico para en emergencias de 48 a 72 horas). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
-  "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
+  "seoTitle": "Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Emergencias de 48 a 72 Horas) | guiadeenergiaportatil.com",
+  "metaDescription": "Cómo salvar tu acuario en apagones de 48 a 72 horas: calcula baterías expandibles, carga solar MPPT de 800W–1000W y control de amoníaco paso a paso.",
+  "excerpt": "Guía de supervivencia para cortes de 48 a 72 horas en tu acuario: baterías expandibles hasta 5 kWh, recarga solar con cielo nublado y control químico de amoníaco.",
+  "quickAnswer": "En emergencias de 48 a 72 horas, una estación de 1 kWh necesita recarga diaria o expansión. Utiliza modelos con entrada solar alta como EcoFlow DELTA 3 Plus (1000W MPPT) o expandibles como Jackery Explorer 1000 Plus (hasta 5 kWh), suspende el alimento, dosifica neutralizador de amoníaco cada 48 h y recarga por sol o vehículo.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Side-profile studio view highlighting pure sine wave AC outlets, USB-C PD 100W and 12V DC ports: portable LiFePO4 power station and foldable solar setup demonstrating mantener acuario oxigenador y calentador en corte electrico apagon 48 72 horas highlighting mantener acuario oxigenador y calentador en corte electrico apagon 48 72 horas, on a minimalist home office desk powering a fiber Wi-Fi router and open laptop, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Emergencias de 48 a 72 Horas)' (mantener acuario oxigenador y calentador en corte electrico apagon 48 72 horas) for guiadeenergiaportatil.com, featuring equipment in sleek titanium silver with carbon-gray texture, on a light terrazzo surface in a contemporary living space, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Emergencias de 48 a 72 Horas)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Emergencias de 48 a 72 Horas)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Protocolo técnico práctico para en emergencias de 48 a 72 horas** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Autonomía segura en interiores sin humos ni ruido**)."
+      "text": "Cuando un apagón se extiende de **48 a 72 horas**, ninguna batería portátil de **1 kWh** por sí sola puede sostener un calentador y un filtro durante tres días seguidos sin recarga. En emergencias prolongadas, la supervivencia de tu acuario depende de dos pilares: **capacidad expandible o recarga solar MPPT diaria** y un protocolo químico de control de amoníaco. Puedes consultar guías complementarias en el [hub de cortes de luz y respaldo en casa](/cortes-de-luz-y-respaldo-en-casa/)."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Emergencias de 48 a 72 Horas)"
+      "text": "Dimensionamiento Solar y Baterías Expandibles para 3 Días Sin Red"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Protocolo técnico práctico para en emergencias de 48 a 72 horas**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Autonomía segura en interiores sin humos ni ruido",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Con un consumo optimizado de **550Wh–750Wh por día** (aireador DC, filtro ciclado y calentador en tanque aislado), tres días completos demandan entre **1,650Wh y 2,250Wh**. Una **Jackery Explorer 1000 Plus** arranca en **1264Wh** y admite hasta **3 baterías adicionales (5 kWh)** más **800W de entrada solar**, mientras que una **EcoFlow DELTA 3 Plus** ofrece **doble entrada solar XT60i de 500W (1000W total)** para recuperar el 100 % en menos de **2 horas de sol pleno**. Revisa cómo integrar esto si vives en una [casa familiar con nevera grande](/cortes-de-luz-y-respaldo-en-casa/mantener-acuario-oxigenador-y-calentador-en-corte-electrico-casa-familiar/) o si buscas evitar reinicios en equipos sensibles con nuestra guía de [diferencia entre UPS (<10 ms) y EPS (<20–30 ms)](/cortes-de-luz-y-respaldo-en-casa/diferencia-ups-10ms-vs-eps-30ms-cortes-de-luz-apagon-12-horas/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Emergencias de 48 a 72 Horas)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Configuración del sistema",
+        "Capacidad base / máx.",
+        "Entrada solar MPPT máx.",
+        "Autonomía real en corte de 72 h"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Jackery Explorer 1000 Plus + 1 batería extra",
+          "1264Wh / 2528Wh (hasta 5 kWh)",
+          "Hasta 800W solares",
+          "Cubre 72 h completas incluso con días nublados"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "EcoFlow DELTA 3 Plus + 2 paneles de 400W",
+          "1024Wh base",
+          "Doble XT60i (1000W total)",
+          "Indefinida si hay 2–3 horas de sol diario"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Estación de 1 kWh sin paneles ni expansión",
+          "1024Wh – 1152Wh",
+          "No utilizada",
+          "Requiere recarga externa en auto (12V/alternador) cada 24–30 h"
         ]
-      ]
+      ],
+      "caption": "Balance energético de 72 horas según arquitectura de estación portátil"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Emergencias de 48 a 72 Horas)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Protocolo técnico práctico para en emergencias de 48 a 72 horas, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Autonomía segura en interiores sin humos ni ruido)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Protocolo de Emergencia Química y Mecánica de 48–72 Horas"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "**Dosifica acondicionador desintoxicante cada 48 horas:** productos tipo Prime neutralizan temporalmente el amoníaco y los nitritos si el filtro biológico reduce su caudal.",
+        "**Recarga desde el alternador del vehículo si no hay sol:** conecta el cable de carga de 12V (100W) o un cargador de alternador rápido mientras conduces o mantienes el auto en ralentí al aire libre.",
+        "**Reemplaza el 20 % del agua al cumplir 48 horas:** usa agua declorada previamente templada para no provocar choque térmico.",
+        "**Separa la batería del acuario de otros consumos domésticos:** destina la estación exclusiva para el tanque y usa powerbanks pequeños para celulares."
       ]
     },
     {
+      "type": "h2",
+      "text": "Carga Solar en Días Parcialmente Nublados: Por Qué Sobredimensionar los Paneles"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Un panel portátil de **200W** bajo nubes densas suele entregar apenas **30W a 50W**, lo que apenas compensa el aireador y el filtro. En cortes de 72 horas, aprovechar entradas MPPT altas como los **1000W de la EcoFlow DELTA 3 Plus** o los **800W de la Jackery Explorer 1000 Plus** te permite conectar paneles de **400W** y seguir capturando **100W–150W** reales incluso con cielo cubierto.",
+      "title": "Dimensiona los paneles pensando en cielo nublado, no en sol de mediodía"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Revisa la disponibilidad actualizada de estaciones expandibles y paneles solares compatibles en las tarjetas de Amazon integradas, o consulta con nuestro Asesor IA cómo armar tu kit de 72 horas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Emergencias de 48 a 72 Horas)?",
-      "a": "El parámetro clave de referencia es Autonomía segura en interiores sin humos ni ruido, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Cómo recargo la estación en un corte de 72 horas si llueve y no hay sol?",
+      "a": "Si el clima impide usar paneles solares, puedes recargar la estación portátil mediante el puerto de 12V del automóvil en un espacio abierto o trasladar la unidad a casa de un familiar con electricidad por 1 hora para carga rápida AC."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Puedo darles un poco de comida al tercer día del apagón?",
+      "a": "Los peces adultos sanos toleran perfectamente 72 horas sin alimento. Darles comida durante un apagón prolongado acelera la descomposición orgánica y dispara niveles letales de amoníaco cuando la filtración está racionada."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Por qué conviene LiFePO4 para emergencias de varios días en casa?",
+      "a": "Las baterías de litio hierro fosfato (LiFePO4) ofrecen entre 3,000 y 4,000 ciclos sin degradarse por descargas profundas diarias, soportan cargas turbo en menos de 1 hora y son térmicamente estables dentro del hogar."
     }
   ],
   "related": [
+    "/cortes-de-luz-y-respaldo-en-casa/mantener-acuario-oxigenador-y-calentador-en-corte-electrico-casa-familiar/",
     "/cortes-de-luz-y-respaldo-en-casa/",
-    "/cortes-de-luz-y-respaldo-en-casa/diferencia-ups-10ms-vs-eps-30ms-cortes-de-luz-apagon-4-horas/",
     "/cortes-de-luz-y-respaldo-en-casa/diferencia-ups-10ms-vs-eps-30ms-cortes-de-luz-apagon-12-horas/",
-    "/cortes-de-luz-y-respaldo-en-casa/diferencia-ups-10ms-vs-eps-30ms-cortes-de-luz-apagon-24-horas/"
+    "/cortes-de-luz-y-respaldo-en-casa/diferencia-ups-10ms-vs-eps-30ms-cortes-de-luz-departamento-urbano/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/mantener-acuario-oxigenador-y-calentador-en-corte-electrico-apagon-48-72-horas.webp"
 }

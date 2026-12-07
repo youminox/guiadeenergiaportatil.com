@@ -3,145 +3,119 @@
   "pillar": "cortes-de-luz-y-respaldo-en-casa",
   "path": "/cortes-de-luz-y-respaldo-en-casa/diferencia-ups-10ms-vs-eps-30ms-cortes-de-luz-apagon-12-horas/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "diferencia ups 10ms vs eps 30ms cortes de luz apagon 12 horas",
   "title": "Diferencia Entre UPS (<10 ms) y EPS (<20–30 ms): Qué Se Apaga en un Microcorte (en Cortes Nocturnos de 12 Horas)",
-  "seoTitle": "Diferencia Entre UPS (<10 ms) y EPS (<20–30 ms): Qué Se Apaga en un Microcorte (en Cortes Nocturnos de 12 Horas) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Diferencia Entre UPS (<10 ms) y EPS (<20–30 ms): Qué Se Apaga en un Microcorte (en Cortes Nocturnos de 12 Horas): Protocolo técnico práctico para en cortes nocturnos de 12 horas. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Diferencia Entre UPS (<10 ms) y EPS (<20–30 ms): Qué Se Apaga en un Microcorte (en Cortes Nocturnos de 12 Horas): Protocolo técnico práctico para en cortes nocturnos de 12 horas (Autonomía segura en interiores sin humos ni ruido).",
-  "quickAnswer": "Respecto a Diferencia Entre UPS (<10 ms) y EPS (<20–30 ms): Qué Se Apaga en un Microcorte (en Cortes Nocturnos de 12 Horas), la clave práctica es Autonomía segura en interiores sin humos ni ruido (Protocolo técnico práctico para en cortes nocturnos de 12 horas). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Diferencia Entre UPS (<10 ms) y EPS (<20–30 ms): Qué Se Apaga en un Microcorte (en Cortes Nocturnos de 12 Horas) | guiadeenergiaportatil.com",
+  "metaDescription": "UPS (<10 ms) vs EPS (20–30 ms) en apagones nocturnos de 12 horas: protege tu CPAP, router y cámaras en silencio (<30 dB) sin reinicios de madrugada.",
+  "excerpt": "Analizamos UPS (<10 ms) vs EPS (20–30 ms) en apagones nocturnos de 12 horas: qué pasa con tu CPAP, router o cámaras mientras duermes y qué modelos operan bajo 30 dB.",
+  "quickAnswer": "En un **apagón nocturno de 12 horas**, un **UPS (<10 ms)** como **EcoFlow DELTA 3 Plus**, **Anker SOLIX C1000** o **BLUETTI AC180** evita que el CPAP, el router o las cámaras se apaguen en la transición. Además, su operación silenciosa (**<30 dB**) permite dormir junto a la estación sin ruidos molestos.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Side-profile studio view highlighting pure sine wave AC outlets, USB-C PD 100W and 12V DC ports: portable LiFePO4 power station and foldable solar setup demonstrating diferencia ups 10ms vs eps 30ms cortes de luz apagon 12 horas highlighting diferencia ups 10ms vs eps 30ms cortes de luz apagon 12 horas, on a sunlit urban apartment balcony with a compact foldable solar panel, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'Diferencia Entre UPS (<10 ms) y EPS (<20–30 ms): Qué Se Apaga en un Microcorte (en Cortes Nocturnos de 12 Horas)' (diferencia ups 10ms vs eps 30ms cortes de luz apagon 12 horas) for guiadeenergiaportatil.com, featuring equipment in sleek titanium silver with carbon-gray texture, inside a bright contemporary apartment with minimalist decor, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Diferencia Entre UPS (<10 ms) y EPS (<20–30 ms): Qué Se Apaga en un Microcorte (en Cortes Nocturnos de 12 Horas)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Diferencia Entre UPS (<10 ms) y EPS (<20–30 ms): Qué Se Apaga en un Microcorte (en Cortes Nocturnos de 12 Horas)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Protocolo técnico práctico para en cortes nocturnos de 12 horas** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Autonomía segura en interiores sin humos ni ruido**)."
+      "text": "Un **apagón nocturno de 12 horas** pone a prueba algo más que la capacidad de tu batería: exige que el cambio de la red eléctrica al inversor ocurra en silencio y sin despertar a nadie con pitidos o reinicios de equipos médicos y de red. Si duermes con un **CPAP**, cámaras de vigilancia o un router activo, entender la diferencia entre **UPS (<10 ms)** y **EPS (20–30 ms)** evita sorpresas a las tres de la madrugada."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Diferencia Entre UPS (<10 ms) y EPS (<20–30 ms): Qué Se Apaga en un Microcorte (en Cortes Nocturnos de 12 Horas)"
+      "text": "Por qué un microcorte nocturno afecta de forma distinta a cada equipo"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Protocolo técnico práctico para en cortes nocturnos de 12 horas**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
+      "text": "Durante la noche suelen ocurrir oscilaciones de voltaje antes del apagón definitivo. Un sistema **UPS (<10 ms)** como **Anker SOLIX C1000 (<10 ms)**, **EcoFlow DELTA 3 Plus (<10 ms)** o **BLUETTI AC180 (<10 ms)** transfiere la carga tan rápido que un **CPAP sin batería interna**, un **NAS** o el **router Wi-Fi** mantienen su sesión intacta. En contraste, un **EPS de 20 a 30 ms** —como **Jackery Explorer 1000 v2 (20 ms)** o **EcoFlow DELTA 2 (~30 ms)**— cumple perfectamente para la nevera o una lámpara, pero puede provocar el apagado del CPAP o desconectar tus cámaras IP durante el salto. Si trabajas de noche o en horarios extendidos, revisa también nuestra guía de [UPS vs EPS en home office](/cortes-de-luz-y-respaldo-en-casa/diferencia-ups-10ms-vs-eps-30ms-cortes-de-luz-oficina-remota/) y el [hub de cortes de luz y respaldo en casa](/cortes-de-luz-y-respaldo-en-casa/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Estación portátil",
+        "Tiempo de transferencia",
+        "Nivel sonoro (carga baja)",
+        "Uso nocturno recomendado en 12 h"
+      ],
+      "rows": [
+        [
+          "EcoFlow DELTA 3 Plus (1024Wh)",
+          "<10 ms (UPS)",
+          "~30 dB (ultrasilenciosa)",
+          "CPAP + router + cámaras en dormitorio"
+        ],
+        [
+          "Anker SOLIX C1000 (1056Wh)",
+          "<10 ms (UPS grado servidor)",
+          "<30 dB en reposo/baja carga",
+          "NAS, router y respaldo silencioso en sala"
+        ],
+        [
+          "BLUETTI AC180 (1152Wh)",
+          "<10 ms (UPS)",
+          "<30 dB hasta 600W",
+          "Router, PC nocturno o nevera pequeña"
+        ],
+        [
+          "Jackery Explorer 1000 v2 (1070Wh)",
+          "20 ms (EPS)",
+          "30 dB modo silencioso",
+          "Nevera, ventilador y carga USB nocturna"
+        ]
+      ],
+      "caption": "Desempeño nocturno (12 horas) según velocidad de transferencia y nivel sonoro"
+    },
+    {
+      "type": "h2",
+      "text": "Autonomía de 12 horas: el peso del consumo fantasma y el ruido en dB"
+    },
+    {
+      "type": "p",
+      "text": "En un corte de **12 horas**, el consumo acumulado del inversor AC (~20W–30W/h) resta entre **240Wh y 360Wh** de tu batería de **1 kWh**. Por eso, si solo vas a alimentar el router y cargar celulares, conviene pasarlos a puertos DC/USB-C si no necesitas UPS AC, o elegir estaciones como **EcoFlow DELTA 3 Plus** o **BLUETTI AC180** que operan por debajo de **30 dB** hasta cargas medias. Y si tu prioridad nocturna es la comida refrigerada en un corte breve o largo, consulta cómo combinar tiempos en [racionamiento de nevera en cortes de 4 horas](/cortes-de-luz-y-respaldo-en-casa/cuanto-dura-comida-en-nevera-sin-luz-como-racionar-bateria-apagon-4-horas/) y [emergencias de 48 a 72 horas](/cortes-de-luz-y-respaldo-en-casa/cuanto-dura-comida-en-nevera-sin-luz-como-racionar-bateria-apagon-48-72-horas/)."
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Dato clave verificado: Autonomía segura en interiores sin humos ni ruido",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "Desactiva las alarmas sonoras de la estación antes de ir a dormir"
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
-    },
-    {
-      "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Diferencia Entre UPS (<10 ms) y EPS (<20–30 ms): Qué Se Apaga en un Microcorte (en Cortes Nocturnos de 12 Horas)",
-      "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
-      ],
-      "rows": [
-        [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
-        ],
-        [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
-        ],
-        [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Diferencia Entre UPS (<10 ms) y EPS (<20–30 ms): Qué Se Apaga en un Microcorte (en Cortes Nocturnos de 12 Horas)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Protocolo técnico práctico para en cortes nocturnos de 12 horas, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Autonomía segura en interiores sin humos ni ruido)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Lista de verificación para dejar tu respaldo nocturno listo en 5 minutos"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "**Conecta cargas críticas al inversor UPS**: router, ONT de fibra y equipo médico en las tomas AC con transferencia **<10 ms**.",
+        "**Silencia el zumbador desde la aplicación**: evita que un pitido de \"pérdida de red AC\" despierte a toda la casa a medianoche.",
+        "**Verifica que el nivel de carga esté al 100 %** o fija el límite de respaldo UPS en 90 %–100 % para disponer de toda la noche."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Revisa la disponibilidad actual de **EcoFlow DELTA 3 Plus**, **Anker SOLIX C1000**, **BLUETTI AC180** y **Jackery Explorer 1000 v2** en las tarjetas de Amazon de esta página, o consulta al Asesor IA para armar tu respaldo nocturno ideal."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Diferencia Entre UPS (<10 ms) y EPS (<20–30 ms): Qué Se Apaga en un Microcorte (en Cortes Nocturnos de 12 Horas)?",
-      "a": "El parámetro clave de referencia es Autonomía segura en interiores sin humos ni ruido, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Un CPAP necesita UPS de menos de 10 ms durante un apagón nocturno?",
+      "a": "Sí. Muchos modelos de CPAP con fuente externa se apagan y requieren encendido manual si sufren un microcorte de 20–30 ms. Una estación con UPS <10 ms como DELTA 3 Plus o SOLIX C1000 mantiene la presión de aire sin interrupciones."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Hacen mucho ruido estas estaciones si las dejo en el dormitorio por la noche?",
+      "a": "Modelos como EcoFlow DELTA 3 Plus (30 dB), BLUETTI AC180 (<30 dB hasta 600W) y Jackery Explorer 1000 v2 (30 dB en modo silencioso) son tan silenciosos como un susurro cuando alimentan cargas ligeras durante la noche."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Alcanza 1 kWh para toda una noche de 12 horas con router y CPAP?",
+      "a": "Con un consumo combinado de 35W–45W (router + CPAP sin humidificador térmico o ventilador pequeño), una batería de 1024Wh a 1152Wh supera sin problemas las 12 horas nocturnas, incluso descontando la pérdida del inversor AC."
     }
   ],
   "related": [
-    "/cortes-de-luz-y-respaldo-en-casa/",
-    "/cortes-de-luz-y-respaldo-en-casa/diferencia-ups-10ms-vs-eps-30ms-cortes-de-luz-tormentas-huracanes/",
-    "/cortes-de-luz-y-respaldo-en-casa/diferencia-ups-10ms-vs-eps-30ms-cortes-de-luz-zona-cortes-frecuentes/",
-    "/cortes-de-luz-y-respaldo-en-casa/cuanto-dura-comida-en-nevera-sin-luz-como-racionar-bateria-apagon-4-horas/"
+    "/cortes-de-luz-y-respaldo-en-casa/diferencia-ups-10ms-vs-eps-30ms-cortes-de-luz-apagon-48-72-horas/",
+    "/cortes-de-luz-y-respaldo-en-casa/diferencia-ups-10ms-vs-eps-30ms-cortes-de-luz-oficina-remota/",
+    "/cortes-de-luz-y-respaldo-en-casa/cuanto-dura-comida-en-nevera-sin-luz-como-racionar-bateria-apagon-4-horas/",
+    "/cortes-de-luz-y-respaldo-en-casa/cuanto-dura-comida-en-nevera-sin-luz-como-racionar-bateria-apagon-48-72-horas/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/diferencia-ups-10ms-vs-eps-30ms-cortes-de-luz-apagon-12-horas.webp"
 }

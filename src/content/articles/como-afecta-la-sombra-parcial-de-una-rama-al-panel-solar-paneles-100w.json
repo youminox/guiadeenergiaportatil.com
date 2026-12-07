@@ -4,144 +4,88 @@
   "path": "/compatibilidad-solar-mppt-y-carga/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-paneles-100w/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como afecta la sombra parcial de una rama al panel solar paneles 100w",
   "title": "Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 100W)",
-  "seoTitle": "Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 100W) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 100W): Análisis MPPT aplicado con paneles de 100w. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 100W): Análisis MPPT aplicado con paneles de 100w (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 100W), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado con paneles de 100w). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
-  "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-220w-bifacial-solar",
-    "ecoflow-delta-2",
-    "cable-solar-mc4-xt60i"
-  ],
+  "seoTitle": "Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 100W) | guiadeenergiaportatil.com",
+  "metaDescription": "Por qué la sombra en una celda desploma un panel solar de 100W y cómo orientar hojas plegables y cables para evitar pérdidas de carga.",
+  "excerpt": "Explicamos por qué tapar una sola hoja de un panel solar de 100W elimina hasta el 85 % de la potencia y cómo orientarlo para rescatar watts en campo.",
+  "quickAnswer": "En paneles plegables de 100W, sus 32–36 celdas suelen ir en una sola serie con pocos o ningún diodo bypass. Si una rama tapa una celda, la corriente cae para todo el módulo y pierdes hasta el 85 % de los watts. Girar el panel 90 grados, usar cables MC4 y vigilar cada 45 minutos evita el colapso.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Eye-level realistic camping and residential backup action photograph: portable LiFePO4 power station and foldable solar setup demonstrating como afecta la sombra parcial de una rama al panel solar paneles 100w highlighting como afecta la sombra parcial de una rama al panel solar paneles 100w, in a modern kitchen beside a household refrigerator and espresso setup, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 100W)' (como afecta la sombra parcial de una rama al panel solar paneles 100w) for guiadeenergiaportatil.com, featuring equipment in olive sage green with anodized silver accents, on a matte dark-gray technical mat with measuring tools nearby, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 100W)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 100W)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado con paneles de 100w** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "Sacas tu panel plegable de **100W** para recargar una estación ligera en el parque, lo apoyas en el césped y a los veinte minutos la sombra estrecha de una banca cruza solo **una de sus cuatro hojas plegables**. En pantalla, la entrada cae de **78W** a **14W** en cuestión de segundos. Aunque parezca desproporcionado que un cuarto de sombra elimine más del **80 %** de la energía, responde a la arquitectura eléctrica básica de casi todos los paneles compactos de **100W**."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 100W)"
+      "text": "Anatomía interna de un panel plegable de 100W frente a un panel rígido"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado con paneles de 100w**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
+      "text": "La mayoría de los paneles portátiles de **100W** (de **2, 3 o 4 pliegues**) cablean sus **32 a 36 celdas** en una única cadena continua en serie para alcanzar ~**18V–20V** (**Vmp**) y ~**5A–5.5A** (**Imp**). Para mantener el peso por debajo de **4.5 kg** y un perfil delgado, muchos fabricantes omiten diodos bypass entre cada hoja o instalan un único diodo general en la caja trasera. En consecuencia, tapar una hoja bloquea el paso de electrones de las otras tres. Si quieres comparar este comportamiento con otros formatos, visita el [hub de compatibilidad solar MPPT y carga](/compatibilidad-solar-mppt-y-carga/)."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué girar el panel 90 grados cambia el resultado"
+    },
+    {
+      "type": "p",
+      "text": "Incluso en paneles de **100W** que sí incorporan **2 diodos de derivación**, la orientación física determina si el diodo logra salvar la mitad de la potencia. Si una rama proyecta sombra de forma paralela al eje largo del módulo, puede tocar simultáneamente celdas de ambos grupos de diodos, anulando ambos circuitos a la vez. Girar el panel **90 grados** concentra la sombra en un solo grupo y permite rescatar cerca de **40W–45W** en estaciones con MPPT amplio, como detallamos en nuestra guía sobre [cuántos watts da un panel en día nublado en estaciones de 50V–60V](/compatibilidad-solar-mppt-y-carga/cuanta-energia-genera-un-panel-portatil-en-dia-nublado-estaciones-limite-50v-60v/)."
     },
     {
       "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "variant": "etiqueta",
+      "text": "Atención a las sombras proyectadas por el propio soporte",
+      "title": "Cuidado con los caballetes traseros y bordes de carpa"
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Estrategias prácticas para exprimir un panel de 100W en espacios con árboles"
     },
     {
-      "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 100W)",
-      "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
-      ],
-      "rows": [
-        [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
-        ],
-        [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
-        ],
-        [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 100W)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado con paneles de 100w, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "type": "p",
+      "text": "Cuando acampas en zonas boscosas donde es imposible tener **6 horas** seguidas de cielo despejado, optimizar la colocación de un módulo de **100W** marca la diferencia entre recargar tu estación o quedarte sin batería al anochecer:"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "Coloca el panel en **ángulo verticalizado** (~**45°–60°**) mirando al claro más abierto del horizonte en lugar de dejarlo plano en el suelo.",
+        "Revisa el movimiento del sol cada **45 minutos** para anticipar la trayectoria de las sombras de ramas altas.",
+        "Si necesitas más potencia sin depender de un solo punto, considera sumar un segundo módulo de **100W** en paralelo revisando antes cómo [combinar paneles en instalación fija de camper](/compatibilidad-solar-mppt-y-carga/como-combinar-paneles-de-distinta-potencia-o-marca-sin-perdidas-camper-y-techo/).",
+        "No uses cables delgados de más de **8 metros**: en módulos de **100W** (~**5A**), las pérdidas por resistencia se suman al recorte por sombra."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Compara las especificaciones de paneles plegables de **100W** con tecnología monocristalina ETFE en las tarjetas de Amazon integradas en esta página o consulta al Asesor IA para elegir el más adecuado para tu estación."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 100W)?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Una sola hoja caída sobre un panel de 100W realmente arruina toda la carga?",
+      "a": "Sí, el sombreado de un par de celdas por una hoja seca puede reducir la salida de 80W a menos de 15W si el panel de 100W no cuenta con diodos bypass independientes por sección."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Los paneles de 100W con recubrimiento ETFE resisten mejor la sombra que los de vidrio?",
+      "a": "Sí, aunque las celdas monocristalinas modernas con recubrimiento ETFE captan algo más de luz difusa, la física de conexión en serie sigue provocando una caída drástica ante cualquier sombra directa."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Cómo evito quedarme sin energía si mi zona de camping tiene muchos árboles?",
+      "a": "Puedes limpiar la superficie y colocar el panel totalmente perpendicular al sol en el claro más amplio disponible, o duplicar a dos paneles de 100W en paralelo para que uno compense cuando el otro reciba sombra."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/carga-simultanea-pass-through-solar-mientras-usas-la-estacion-balcon-departamento/",
-    "/compatibilidad-solar-mppt-y-carga/como-funciona-panel-bifacial-en-arena-concreto-y-cesped-estaciones-limite-28v/",
-    "/compatibilidad-solar-mppt-y-carga/como-funciona-panel-bifacial-en-arena-concreto-y-cesped-estaciones-limite-50v-60v/"
+    "/compatibilidad-solar-mppt-y-carga/como-combinar-paneles-de-distinta-potencia-o-marca-sin-perdidas-paneles-400w/",
+    "/compatibilidad-solar-mppt-y-carga/como-combinar-paneles-de-distinta-potencia-o-marca-sin-perdidas-camper-y-techo/",
+    "/compatibilidad-solar-mppt-y-carga/cuanta-energia-genera-un-panel-portatil-en-dia-nublado-estaciones-limite-50v-60v/",
+    "/compatibilidad-solar-mppt-y-carga/cuanta-energia-genera-un-panel-portatil-en-dia-nublado-paneles-200w/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-paneles-100w.webp"
 }

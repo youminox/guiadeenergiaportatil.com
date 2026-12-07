@@ -4,144 +4,119 @@
   "path": "/mantenimiento-errores-y-seguridad-electrica/actualizacion-de-firmware-por-app-cuando-conviene-hacerla-jackery-explorer/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "actualizacion de firmware por app cuando conviene hacerla jackery explorer",
   "title": "Cómo Actualizar el Firmware vía App Wi-Fi/Bluetooth sin Interrumpir el BMS (en Jackery Explorer)",
-  "seoTitle": "Cómo Actualizar el Firmware vía App Wi-Fi/Bluetooth sin Interrumpir el BMS (en Jackery Explorer) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cómo Actualizar el Firmware vía App Wi-Fi/Bluetooth sin Interrumpir el BMS (en Jackery Explorer): Diagnóstico técnico paso a paso en jackery explorer. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cómo Actualizar el Firmware vía App Wi-Fi/Bluetooth sin Interrumpir el BMS (en Jackery Explorer): Diagnóstico técnico paso a paso en jackery explorer (Recuperación rápida y operación segura sin riesgos).",
-  "quickAnswer": "Respecto a Cómo Actualizar el Firmware vía App Wi-Fi/Bluetooth sin Interrumpir el BMS (en Jackery Explorer), la clave práctica es Recuperación rápida y operación segura sin riesgos (Diagnóstico técnico paso a paso en jackery explorer). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
-  "readingMinutes": 6,
-  "amazonProducts": [
-    "jackery-explorer-1000-v2",
-    "jackery-solarsaga-200w",
-    "cable-mc4-dc7909-dc8020"
-  ],
+  "seoTitle": "Cómo Actualizar el Firmware vía App Wi-Fi/Bluetooth sin Interrumpir el BMS (en Jackery Explorer) | guiadeenergiaportatil.com",
+  "metaDescription": "Cómo actualizar el firmware en Jackery Explorer vía app sin interrumpir el BMS. Cuándo conviene, requisitos de batería y verificación tras el reinicio.",
+  "excerpt": "Guía práctica para actualizar el firmware de tu Jackery Explorer 1000 v2 o 1000 Plus desde la app sin cortar el BMS. Requisitos de batería, señal y ajustes posteriores.",
+  "quickAnswer": "Actualiza el firmware de tu Jackery Explorer solo cuando incorpore mejoras útiles de BMS, carga silenciosa o compatibilidad con baterías extra. Mantén la batería sobre 40 %, desconecta todas las cargas y paneles, quédate a menos de 2 metros con la pantalla del móvil activa y reconfigura tus límites de carga al terminar.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Low-angle outdoor photograph looking across monocrystalline solar panels toward the station LCD: portable LiFePO4 power station and foldable solar setup demonstrating actualizacion de firmware por app cuando conviene hacerla jackery explorer highlighting actualizacion de firmware por app cuando conviene hacerla jackery explorer, on a sunny wooden mountain cabin porch facing afternoon sun, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Three-quarter 50mm studio-natural close-up shot: realistic scene illustrating 'Cómo Actualizar el Firmware vía App Wi-Fi/Bluetooth sin Interrumpir el BMS (en Jackery Explorer)' (actualizacion de firmware por app cuando conviene hacerla jackery explorer) for guiadeenergiaportatil.com, featuring equipment in terracotta copper accent with matte slate body, in a clean modern garage or studio corner with slate flooring, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Actualizar el Firmware vía App Wi-Fi/Bluetooth sin Interrumpir el BMS (en Jackery Explorer)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cómo Actualizar el Firmware vía App Wi-Fi/Bluetooth sin Interrumpir el BMS (en Jackery Explorer)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Diagnóstico técnico paso a paso en jackery explorer** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Recuperación rápida y operación segura sin riesgos**)."
+      "text": "Las estaciones de nueva generación como la **Jackery Explorer 1000 v2** (**1070Wh / 1500W**) y la **Jackery Explorer 1000 Plus** (**1264Wh / 2000W**) incorporaron conectividad Wi-Fi y Bluetooth mediante la app oficial de Jackery. Aunque gestionar la carga silenciosa desde el móvil resulta cómodo, lanzar una actualización de firmware sin preparar el entorno eléctrico puede interrumpir la comunicación con el **BMS** en pleno proceso."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cómo Actualizar el Firmware vía App Wi-Fi/Bluetooth sin Interrumpir el BMS (en Jackery Explorer)"
+      "text": "Cuándo aporta valor real actualizar una Jackery Explorer"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Diagnóstico técnico paso a paso en jackery explorer**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Recuperación rápida y operación segura sin riesgos",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "A diferencia de marcas que publican parches semanales, Jackery libera actualizaciones más espaciadas enfocadas en estabilidad térmica, compatibilidad con baterías externas en la **1000 Plus** y optimización de su carga rápida AC o modo silencioso de **30 dB**. La **actualización de firmware por app en Jackery Explorer** es recomendable si notas lecturas erráticas de autonomía restante o si vas a ampliar tu sistema con módulos adicionales. Para contrastar cómo manejan este proceso otras marcas, revisa nuestra guía de [actualización de firmware en EcoFlow DELTA y RIVER](/mantenimiento-errores-y-seguridad-electrica/actualizacion-de-firmware-por-app-cuando-conviene-hacerla-ecoflow-delta-river/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cómo Actualizar el Firmware vía App Wi-Fi/Bluetooth sin Interrumpir el BMS (en Jackery Explorer)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Condición del equipo",
+        "Estado requerido antes de iniciar",
+        "Motivo técnico del BMS"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Nivel de carga interna",
+          "Entre 30 % y 90 % (ideal > 50 %)",
+          "Garantiza energía estable durante el reinicio lógico"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Cargas AC, USB y 12V",
+          "Totalmente desconectadas y botones apagados",
+          "Evita transitorios cuando el inversor se reinicia"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Entrada solar o de vehículo",
+          "Desconectada de los puertos DC8020",
+          "Impide fluctuaciones de voltaje durante el flasheo"
+        ],
+        [
+          "Enlace móvil / red",
+          "Bluetooth activado + Wi-Fi 2.4 GHz cercano",
+          "Asegura transferencia íntegra del paquete al MCU"
         ]
+      ],
+      "caption": "Preparación recomendada para actualizar modelos Jackery Explorer vía app"
+    },
+    {
+      "type": "h2",
+      "text": "Cómo evitar cortes de Bluetooth o Wi-Fi al flashear el BMS"
+    },
+    {
+      "type": "p",
+      "text": "Un error habitual es iniciar la descarga desde la app Jackery y guardar el teléfono en el bolsillo alejándose a otra habitación. En modelos que usan emparejamiento híbrido Bluetooth/Wi-Fi, perder la señal mientras el paquete se transfiere puede dejar la actualización incompleta. Si usas tu Jackery como respaldo doméstico, consulta también cuándo conviene [actualizar el firmware durante cortes de luz en casa](/mantenimiento-errores-y-seguridad-electrica/actualizacion-de-firmware-por-app-cuando-conviene-hacerla-cortes-de-luz-hogar/) y qué precauciones tomar en [actualizaciones durante carga en vehículo](/mantenimiento-errores-y-seguridad-electrica/actualizacion-de-firmware-por-app-cuando-conviene-hacerla-carga-vehiculo/)."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Abre la app **Jackery** junto a la estación (a menos de **2 metros**) y confirma que el icono de **Bluetooth** y **Wi-Fi** esté firme.",
+        "Desactiva el bloqueo automático de pantalla del móvil temporalmente para que el sistema operativo no suspenda la app en segundo plano.",
+        "No toques los botones físicos **AC**, **DC** ni **LED** de la **Explorer 1000 v2** mientras la pantalla muestre el progreso de actualización.",
+        "Al finalizar, deja la estación en reposo **2 minutos** y comprueba en la app que el número de firmware coincida con la última versión publicada."
       ]
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cómo Actualizar el Firmware vía App Wi-Fi/Bluetooth sin Interrumpir el BMS (en Jackery Explorer)"
+      "text": "Qué revisar después de completar la actualización en Jackery"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Diagnóstico técnico paso a paso en jackery explorer, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Recuperación rápida y operación segura sin riesgos)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
+      "type": "p",
+      "text": "Tras reiniciar el **BMS**, algunos parámetros personalizados —como el límite de carga al **85 %** para prolongar los **4,000 ciclos LiFePO4** o el tiempo de autoapagado de pantalla— pueden volver a los valores de fábrica. Dedica un minuto a reconfigurar tus preferencias en la app antes de salir de viaje o conectarla al coche. Si quieres revisar otros cuidados del puerto auxiliar en ruta, visita nuestra guía del [enchufe 12V durante la carga en vehículo](/mantenimiento-errores-y-seguridad-electrica/puerto-12v-auto-no-entrega-corriente-o-se-calienta-enchufe-carga-vehiculo/)."
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "En la **Jackery Explorer 1000 Plus**, si utilizas baterías de expansión conectadas, asegúrate de que el cable de interconexión esté bien bloqueado antes de actualizar para que ambos módulos reciban la revisión correspondiente.",
+      "title": "Nota para sistemas expandibles Explorer Plus"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Consulta disponibilidad actual de la **Jackery Explorer 1000 v2** y la **1000 Plus** en las tarjetas de Amazon integradas en esta página, o pide asesoría personalizada al Asesor IA del sitio."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cómo Actualizar el Firmware vía App Wi-Fi/Bluetooth sin Interrumpir el BMS (en Jackery Explorer)?",
-      "a": "El parámetro clave de referencia es Recuperación rápida y operación segura sin riesgos, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Puedo actualizar una Jackery Explorer usando solo Bluetooth sin router Wi-Fi?",
+      "a": "Si tu Jackery Explorer ya está emparejada en la app, el paquete debe descargarse primero desde internet al teléfono por Wi-Fi o datos móviles; luego se transfiere a la estación cerca de ella sin tocar los botones."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Cuánto tarda normalmente una actualización de firmware en Jackery?",
+      "a": "El proceso completo suele tomar entre 3 y 8 minutos dependiendo del tamaño del paquete para el inversor y el BMS. Durante ese lapso no presiones el botón de encendido."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Se pierden mis límites de carga al 85 % después de actualizar la app Jackery?",
+      "a": "Sí, conviene revisar la pestaña de protección de carga en la app (como el modo 85 % o carga silenciosa) porque algunas actualizaciones mayores restablecen los ajustes de usuario a valores predeterminados."
     }
   ],
   "related": [
-    "/mantenimiento-errores-y-seguridad-electrica/",
-    "/mantenimiento-errores-y-seguridad-electrica/proteccion-ip-lluvia-polvo-y-condensacion-en-exteriores-bluetti-ac-eb/",
-    "/mantenimiento-errores-y-seguridad-electrica/proteccion-ip-lluvia-polvo-y-condensacion-en-exteriores-anker-solix/",
-    "/mantenimiento-errores-y-seguridad-electrica/proteccion-ip-lluvia-polvo-y-condensacion-en-exteriores-cortes-de-luz-hogar/"
+    "/mantenimiento-errores-y-seguridad-electrica/puerto-12v-auto-no-entrega-corriente-o-se-calienta-enchufe-carga-vehiculo/",
+    "/mantenimiento-errores-y-seguridad-electrica/actualizacion-de-firmware-por-app-cuando-conviene-hacerla-ecoflow-delta-river/",
+    "/mantenimiento-errores-y-seguridad-electrica/actualizacion-de-firmware-por-app-cuando-conviene-hacerla-cortes-de-luz-hogar/",
+    "/mantenimiento-errores-y-seguridad-electrica/actualizacion-de-firmware-por-app-cuando-conviene-hacerla-carga-vehiculo/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/actualizacion-de-firmware-por-app-cuando-conviene-hacerla-jackery-explorer.webp"
 }

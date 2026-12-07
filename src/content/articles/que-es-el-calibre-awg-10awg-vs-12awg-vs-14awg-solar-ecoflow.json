@@ -3,145 +3,119 @@
   "pillar": "conectores-cables-inversores-y-voltaje",
   "path": "/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-ecoflow/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "que es el calibre awg 10awg vs 12awg vs 14awg solar ecoflow",
   "title": "Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en EcoFlow)",
-  "seoTitle": "Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en EcoFlow) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en EcoFlow): Compatibilidad eléctrica y de conectores en ecoflow. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en EcoFlow): Compatibilidad eléctrica y de conectores en ecoflow (Conexión limpia sin cuellos de botella ni pérdida térmica).",
-  "quickAnswer": "Respecto a Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en EcoFlow), la clave práctica es Conexión limpia sin cuellos de botella ni pérdida térmica (Compatibilidad eléctrica y de conectores en ecoflow). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en EcoFlow) | guiadeenergiaportatil.com",
+  "metaDescription": "Guía técnica de calibre solar 10AWG vs 12AWG vs 14AWG para EcoFlow DELTA 2 y DELTA 3 Plus. Evita caídas de tensión en puertos XT60i y elige el cable ideal.",
+  "excerpt": "Aprende a elegir entre cable solar 10 AWG, 12 AWG y 14 AWG para estaciones EcoFlow DELTA 2 y DELTA 3 Plus, evitando caídas de tensión en el puerto XT60i.",
+  "quickAnswer": "Para estaciones EcoFlow con entrada XT60i de hasta 15A (500W por puerto en DELTA 2 y DELTA 3 Plus), el calibre **10 AWG** es ideal en tiradas de 6 a 15 metros para mantener la caída de tensión bajo el 3 %. El **12 AWG** funciona bien hasta 5 metros, mientras que el **14 AWG** debe limitarse a cables cortos de máximo 3 metros y menos de 10A.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "ecoflow-220w-bifacial-solar",
-    "cable-solar-mc4-xt60i"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Side-profile studio view highlighting pure sine wave AC outlets, USB-C PD 100W and 12V DC ports: portable LiFePO4 power station and foldable solar setup demonstrating que es el calibre awg 10awg vs 12awg vs 14awg solar ecoflow highlighting que es el calibre awg 10awg vs 12awg vs 14awg solar ecoflow, on a minimalist home office desk powering a fiber Wi-Fi router and open laptop, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Side-profile technical detail shot on 85mm prime lens: realistic scene illustrating 'Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en EcoFlow)' (que es el calibre awg 10awg vs 12awg vs 14awg solar ecoflow) for guiadeenergiaportatil.com, featuring equipment in arctic white with warm stone-gray details, in a well-organized domestic utility area with natural plants nearby, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en EcoFlow)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en EcoFlow)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Compatibilidad eléctrica y de conectores en ecoflow** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conexión limpia sin cuellos de botella ni pérdida térmica**)."
+      "text": "Conectar un panel solar portátil a tu **EcoFlow DELTA 2** o **EcoFlow DELTA 3 Plus** con el cable equivocado puede hacerte perder hasta un **15 % de potencia** antes de que la energía toque el controlador MPPT. Cuando extiendes la distancia entre el módulo fotovoltaico al sol y la estación bajo la sombra de la carpa, el grosor del cobre —medido en **calibre AWG**— define si aprovechas los **500W por puerto XT60i** o si la energía se disipa en forma de calor."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en EcoFlow)"
+      "text": "Cómo interpreta EcoFlow la corriente según el calibre del cable solar"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Compatibilidad eléctrica y de conectores en ecoflow**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
+      "text": "El sistema **American Wire Gauge (AWG)** funciona de manera inversa: cuanto menor es el número, mayor es el diámetro del conductor de cobre y menor su resistencia eléctrica. En estaciones como la **DELTA 3 Plus**, que incorpora doble entrada **XT60i de 500W** cada una (hasta **1000W** combinados), el puerto admite hasta **15 amperios** dentro de un rango de **11V a 60V**. Si usas un cable demasiado fino para esa intensidad, la caída de tensión reduce el voltaje útil que lee el regulador."
     },
     {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conexión limpia sin cuellos de botella ni pérdida térmica",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "type": "p",
+      "text": "Para tiradas cortas de menos de **3 metros**, un cable **14 AWG** soporta sin problemas paneles compactos de **110W o 160W** que rondan los **8 a 10 amperios**. Sin embargo, al conectar paneles de **220W o 400W** con extensiones de **6 a 10 metros**, el calibre **10 AWG** mantiene la pérdida por debajo del **3 %**, mientras que un **12 AWG** representa el punto medio para tramos intermedios de **5 metros**. Si además quieres saber cómo se comportan otros conectores de alta corriente en tu equipo, revisa nuestra guía sobre [puertos Anderson y NEMA TT-30 con paneles solares](/conectores-cables-inversores-y-voltaje/puerto-anderson-powerpole-y-30a-nema-tt-30-para-que-sirven-paneles-solares/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en EcoFlow)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Calibre AWG",
+        "Sección de cobre",
+        "Corriente continua recomendada",
+        "Distancia máxima óptima (15A)"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "10 AWG",
+          "5.26 mm²",
+          "Hasta 30 A",
+          "10 a 15 metros"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "12 AWG",
+          "3.31 mm²",
+          "Hasta 20 A",
+          "5 a 8 metros"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "14 AWG",
+          "2.08 mm²",
+          "Hasta 12–15 A",
+          "2 a 3 metros"
         ]
-      ]
+      ],
+      "caption": "Comparativa técnica de calibres AWG para entradas solares XT60i en EcoFlow"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en EcoFlow)"
+      "text": "El pin central del conector XT60i y la caída de tensión real"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Compatibilidad eléctrica y de conectores en ecoflow, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conexión limpia sin cuellos de botella ni pérdida térmica)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
+      "type": "p",
+      "text": "A diferencia de un conector XT60 estándar, el **XT60i de EcoFlow** incluye un tercer pin central que comunica a la estación si la fuente es un panel solar o un vehículo. Cuando el cable puentea correctamente ese pin para modo solar, la estación libera los **15A completos**. Un cable **14 AWG** genérico sometido a **15A** continuos durante horas de sol intenso se calienta notablemente y puede provocar caídas de voltaje que hacen que el MPPT reinicie el barrido de potencia. Puedes comparar este comportamiento con otras marcas en nuestra [comparativa de calibre solar en Jackery](/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-jackery/)."
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Muchos cables de terceros vendidos como compatibles con EcoFlow usan XT60 común de dos pines en lugar de XT60i. Esto limita la carga a 8A (~100W en sistemas de 12V) sin importar si el cable es 10 AWG. Asegúrate de que el conector integre el pin central puenteado al negativo.",
+      "title": "Verifica la polaridad y el pin de señal XT60i"
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Criterios prácticos para elegir extensión solar en EcoFlow"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "Mide la distancia real desde el punto soleado hasta la ubicación protegida de tu **DELTA 2** antes de comprar extensiones MC4.",
+        "Elige **10 AWG** con aislamiento **XLPE** resistente a rayos UV si superas los **5 metros** o conectas paneles en paralelo que suman más de **12A**.",
+        "Reserva el **12 AWG** para kits portátiles de **220W** donde el peso y la flexibilidad dentro de la mochila importan más que cubrir largas distancias.",
+        "Consulta más recursos técnicos en el [hub de conectores, cables, inversores y voltaje](/conectores-cables-inversores-y-voltaje/) para evitar cuellos de botella en tu instalación."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Dudas sobre qué extensión 10 AWG o 12 AWG con conector XT60i encaja con tus paneles y tu EcoFlow? Consulta nuestro Asesor IA o revisa la disponibilidad y especificaciones actualizadas en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en EcoFlow)?",
-      "a": "El parámetro clave de referencia es Conexión limpia sin cuellos de botella ni pérdida térmica, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Cuál es la ventaja real de usar 10 AWG frente a 12 AWG en EcoFlow?",
+      "a": "El calibre 10 AWG ofrece menor resistencia eléctrica (3.28 ohmios por kilómetro) frente al 12 AWG (5.21 ohmios). En tiradas de más de 5 metros a 15A, el 10 AWG reduce la caída de tensión y entrega más vatios reales al puerto XT60i de tu EcoFlow."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Puedo usar un cable 14 AWG con la EcoFlow DELTA 2?",
+      "a": "Solo es recomendable en cables muy cortos (menores a 3 metros) y con paneles pequeños que no superen los 10 amperios. Con paneles de 220W o 400W y extensiones largas, el 14 AWG genera calentamiento y pérdidas notables de potencia."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Conviene comprar cable solar de cobre estañado para exteriores?",
+      "a": "Sí, el cobre estañado resiste la oxidación por humedad y salinidad en camping o costa mucho mejor que el cobre desnudo, manteniendo la conductividad estable año tras año en conectores MC4 y XT60i."
     }
   ],
   "related": [
-    "/conectores-cables-inversores-y-voltaje/",
-    "/conectores-cables-inversores-y-voltaje/diferencia-fisica-y-electrica-entre-xt60-y-xt60i-router-y-laptop/",
-    "/conectores-cables-inversores-y-voltaje/diferencia-fisica-y-electrica-entre-xt60-y-xt60i-carga-vehiculo/",
-    "/conectores-cables-inversores-y-voltaje/diferencia-fisica-y-electrica-entre-xt60-y-xt60i-america-latina-220v/"
+    "/conectores-cables-inversores-y-voltaje/puerto-anderson-powerpole-y-30a-nema-tt-30-para-que-sirven-jackery/",
+    "/conectores-cables-inversores-y-voltaje/puerto-anderson-powerpole-y-30a-nema-tt-30-para-que-sirven-paneles-solares/",
+    "/conectores-cables-inversores-y-voltaje/puerto-anderson-powerpole-y-30a-nema-tt-30-para-que-sirven-carga-vehiculo/",
+    "/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-jackery/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-ecoflow.webp"
 }

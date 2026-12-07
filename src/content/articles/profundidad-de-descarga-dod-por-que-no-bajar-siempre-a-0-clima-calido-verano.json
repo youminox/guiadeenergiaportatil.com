@@ -4,144 +4,110 @@
   "path": "/baterias-lifepo4-ciclos-y-vida-util/profundidad-de-descarga-dod-por-que-no-bajar-siempre-a-0-clima-calido-verano/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "profundidad de descarga dod por que no bajar siempre a 0 clima calido verano",
   "title": "Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Climas Cálidos y Maletero)",
-  "seoTitle": "Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Climas Cálidos y Maletero) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Climas Cálidos y Maletero): Cuidado electroquímico y BMS aplicado en climas cálidos y maletero. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Climas Cálidos y Maletero): Cuidado electroquímico y BMS aplicado en climas cálidos y maletero (Conservación de hasta 10 años y miles de ciclos útiles).",
-  "quickAnswer": "Respecto a Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Climas Cálidos y Maletero), la clave práctica es Conservación de hasta 10 años y miles de ciclos útiles (Cuidado electroquímico y BMS aplicado en climas cálidos y maletero). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Climas Cálidos y Maletero) | guiadeenergiaportatil.com",
+  "metaDescription": "Descubre cómo proteger tu estación LiFePO4 del calor extremo y el maletero en verano limitando la descarga al 10 %–90 % y ajustando la carga rápida.",
+  "excerpt": "Evita que el calor del verano y del maletero acorten la vida de tu estación LiFePO4: descubre por qué limitar el DoD al 10 %–90 % y moderar la carga rápida es clave a más de 35 °C.",
+  "quickAnswer": "En climas cálidos y maleteros de verano, combinar temperaturas superiores a 35 °C–40 °C con cargas al 100 % o descargas al 0 % acelera el envejecimiento del electrolito LiFePO4. Operar en una ventana del 10 %–90 % (o 15 %–85 % bajo calor intenso) y reducir la potencia de carga AC evita bloqueos térmicos del BMS.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Overhead flat-lay knolling composition showcasing power station, foldable panel and MC4/XT60i cables (35mm lens): portable LiFePO4 power station and foldable solar setup demonstrating profundidad de descarga dod por que no bajar siempre a 0 clima calido verano highlighting profundidad de descarga dod por que no bajar siempre a 0 clima calido verano, on a coastal beach camp table sheltered under a canvas awning, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Climas Cálidos y Maletero)' (profundidad de descarga dod por que no bajar siempre a 0 clima calido verano) for guiadeenergiaportatil.com, featuring equipment in warm sand beige with matte black hardware, beside a neat storage shelf in a sunlit modern room, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Climas Cálidos y Maletero)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Climas Cálidos y Maletero)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Cuidado electroquímico y BMS aplicado en climas cálidos y maletero** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conservación de hasta 10 años y miles de ciclos útiles**)."
+      "text": "Dejar una estación portátil en el maletero del coche durante una ruta de verano puede elevar la temperatura interior del vehículo por encima de los **45 °C – 55 °C** en menos de una hora. Bajo ese calor, exigirle ciclos completos del **100 % al 0 %** a una **Anker SOLIX C1000** de **1056Wh** o una **Jackery Explorer 1000 Plus** de **1264Wh** dispara la degradación térmica del electrolito y activa recortes de potencia del BMS. En nuestro [hub sobre vida útil de baterías LiFePO4](/baterias-lifepo4-ciclos-y-vida-util/) explicamos la relación directa entre temperatura de celda y pérdida de ciclos."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Climas Cálidos y Maletero)"
+      "text": "Cómo el calor del maletero multiplica el estrés al 0 % y al 100 %"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Cuidado electroquímico y BMS aplicado en climas cálidos y maletero**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conservación de hasta 10 años y miles de ciclos útiles",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Las celdas **LiFePO4** toleran mejor el calor que las baterías NMC antiguas, pero su química sigue degradándose rápido cuando coinciden **estado de carga alto (>90 %)** y **temperatura de celda superior a 40 °C**. Al mismo tiempo, descargar hasta el **0 %** con el inversor de **1800W–2000W** entregando alta corriente genera calentamiento óhmico interno justo cuando la ventilación del maletero es nula. Aunque equipos modernos recargan en menos de **1 hora** (como los **58 minutos** UltraFast en la **SOLIX C1000**), en verano conviene bajar la carga AC en la app a **400W–600W** y parar al **85 %–90 %**. Si tras un viaje caluroso notas lecturas erráticas, revisa cómo [calibrar el BMS en modelos Jackery LiFePO4](/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-jackery-v2-plus/) o contrasta la estrategia opuesta en [camping de invierno](/baterias-lifepo4-ciclos-y-vida-util/profundidad-de-descarga-dod-por-que-no-bajar-siempre-a-0-camping-invierno/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Climas Cálidos y Maletero)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Temperatura del entorno / maletero",
+        "Rango SoC seguro",
+        "Límite de carga AC/Solar",
+        "Riesgo si se opera 0 %–100 %"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "20 °C – 30 °C (sombra ventilada)",
+          "10 % – 90 %",
+          "Potencia nominal completa",
+          "Desgaste estándar de ciclado"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "31 °C – 40 °C (verano en ruta)",
+          "15 % – 85 %",
+          "Reducir carga rápida AC al mínimo",
+          "Activación frecuente de ventiladores y derating"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          ">42 °C (maletero cerrado al sol)",
+          "No cargar; reposo al 50 %–60 %",
+          "Bloqueo térmico del BMS (~45 °C carga)",
+          "Pérdida irreversible de capacidad anual"
         ]
-      ]
+      ],
+      "caption": "Comportamiento térmico y ventana de DoD recomendada según temperatura ambiente"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Climas Cálidos y Maletero)"
+      "text": "Alerta térmica en vehículos estacionados al sol"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Cuidado electroquímico y BMS aplicado en climas cálidos y maletero, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conservación de hasta 10 años y miles de ciclos útiles)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Nunca dejes la estación conectada al cargador rápido AC o al alternador dentro de un maletero cerrado bajo el sol de verano. A **45 °C** de temperatura de celda, el BMS cortará la carga por seguridad aunque el panel solar o el enchufe sigan conectados.",
+      "title": "Evita bloqueos del BMS por sobretemperatura"
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Hábitos para proteger tu estación en climas cálidos"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "Estaciona el equipo a la sombra debajo del vehículo o tras un parasol reflectante, nunca pegado al cristal trasero.",
+        "Deja al menos 15 cm libres alrededor de las rejillas de entrada y salida de aire para que los ventiladores disipen calor.",
+        "Detén la descarga al 15 % si alimentas una nevera portátil 12V en días de más de 35 °C para evitar picos térmicos al final del ciclo.",
+        "Al volver a casa con aire acondicionado, espera 30 minutos antes de hacer una recarga rápida hasta el 90 %."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Planeas viajar en verano con nevera portátil o herramientas? Consulta las tarjetas de Amazon integradas para comparar estaciones con gestión térmica avanzada o pregúntale a nuestro Asesor IA qué capacidad te da margen operando al 15 %–85 %."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Climas Cálidos y Maletero)?",
-      "a": "El parámetro clave de referencia es Conservación de hasta 10 años y miles de ciclos útiles, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿A qué temperatura deja de cargar una estación portátil en verano?",
+      "a": "Las estaciones LiFePO4 suelen permitir descarga hasta unos 45 °C–60 °C según el modelo, pero bloquean la entrada de carga cerca de los 45 °C en celda. Mantenerlas a la sombra y no superar el 85 %–90 % reduce mucho ese estrés."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Es malo usar la carga rápida de 1 hora en climas muy cálidos?",
+      "a": "Solo si la temperatura del habitáculo es fresca. Si la estación ya está a más de 35 °C, es mejor bajar la potencia de carga desde la aplicación a 400W–600W y parar al 90 % para no disparar los ventiladores ni calentar el electrolito."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿En qué porcentaje debo dejar la batería si el coche quedará estacionado al sol varias horas?",
+      "a": "Lo más seguro para la química es dejarla entre el 50 % y el 60 % de carga si no se va a usar ese día, siempre bajo sombra o dentro de una funda térmica ventilada, nunca al 100 % bajo el sol directo."
     }
   ],
   "related": [
-    "/baterias-lifepo4-ciclos-y-vida-util/",
-    "/baterias-lifepo4-ciclos-y-vida-util/por-que-mi-estacion-de-1024wh-entrega-860wh-reales-medidor-calibracion-anual/",
-    "/baterias-lifepo4-ciclos-y-vida-util/como-interpretar-los-mah-de-celdas-3-2v-frente-a-wh-reales-camping-invierno/",
-    "/baterias-lifepo4-ciclos-y-vida-util/como-interpretar-los-mah-de-celdas-3-2v-frente-a-wh-reales-uso-diario-ciclo-solar/"
+    "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-jackery-v2-plus/",
+    "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-anker-solix/",
+    "/baterias-lifepo4-ciclos-y-vida-util/profundidad-de-descarga-dod-por-que-no-bajar-siempre-a-0-camping-invierno/",
+    "/baterias-lifepo4-ciclos-y-vida-util/profundidad-de-descarga-dod-por-que-no-bajar-siempre-a-0-jackery-v2-plus/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/profundidad-de-descarga-dod-por-que-no-bajar-siempre-a-0-clima-calido-verano.webp"
 }

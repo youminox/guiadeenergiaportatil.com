@@ -4,144 +4,114 @@
   "path": "/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-eeuu-120v/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "usb c pd 100w y 140w como cargar laptops sin cargador ac eeuu 120v",
   "title": "USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en Redes de 110V–120V)",
-  "seoTitle": "USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en Redes de 110V–120V) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en Redes de 110V–120V): Compatibilidad eléctrica y de conectores en redes de 110v–120v. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en Redes de 110V–120V): Compatibilidad eléctrica y de conectores en redes de 110v–120v (Conexión limpia sin cuellos de botella ni pérdida térmica).",
-  "quickAnswer": "Respecto a USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en Redes de 110V–120V), la clave práctica es Conexión limpia sin cuellos de botella ni pérdida térmica (Compatibilidad eléctrica y de conectores en redes de 110v–120v). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en Redes de 110V–120V) | guiadeenergiaportatil.com",
+  "metaDescription": "Sustituye el cargador AC de 120V de tu laptop por USB-C PD 100W/140W en tu estación portátil. Ahorra hasta 22 % de batería usando cables E-Marker 5A.",
+  "excerpt": "Descubre por qué en redes de 110V–120V conviene sustituir el ladrillo AC de tu laptop por un cable USB-C PD E-Marker de 100W o 140W directo a la estación portátil.",
+  "quickAnswer": "En redes de 110V–120V, usar el puerto USB-C PD (100W o 140W) de tu estación portátil con un cable E-Marker 5A es mucho más eficiente que enchufar el cargador AC de 120V: evitas la doble conversión DC-AC-DC, eliminas el autoconsumo del inversor y ganas entre 15 % y 22 % más de autonomía en silencio.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "cable-solar-mc4-xt60i",
-    "cable-mc4-dc7909-dc8020",
-    "ecoflow-delta-2"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Three-quarter editorial product angle on an outdoor timber table (50mm lens): portable LiFePO4 power station and foldable solar setup demonstrating usb c pd 100w y 140w como cargar laptops sin cargador ac eeuu 120v highlighting usb c pd 100w y 140w como cargar laptops sin cargador ac eeuu 120v, on a neat workshop bench beside a digital wattmeter and 10AWG MC4 cables, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en Redes de 110V–120V)' (usb c pd 100w y 140w como cargar laptops sin cargador ac eeuu 120v) for guiadeenergiaportatil.com, featuring equipment in arctic white with warm stone-gray details, on a matte dark-gray technical mat with measuring tools nearby, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en Redes de 110V–120V)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en Redes de 110V–120V)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Compatibilidad eléctrica y de conectores en redes de 110v–120v** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conexión limpia sin cuellos de botella ni pérdida térmica**)."
+      "text": "En países con red doméstica de **110V–120V** (como Estados Unidos, México, Canadá o zonas de Colombia y Ecuador), los enchufes **NEMA** de tu laptop encajan directamente en cualquier estación portátil sin adaptadores. Precisamente por esa comodidad, casi nadie se molesta en cambiar el cable. El problema es que enchufar un cargador AC de **120V** dentro de una estación portátil desperdicia entre **15 % y 22 %** de la batería y activa ventiladores que puedes evitar con un solo cable **USB-C PD**."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en Redes de 110V–120V)"
+      "text": "Doble conversión 120V AC vs ruta directa USB-C PD 100W/140W"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Compatibilidad eléctrica y de conectores en redes de 110v–120v**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conexión limpia sin cuellos de botella ni pérdida térmica",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "Cuando conectas el cargador de pared de **120V** a una **EcoFlow DELTA 2**, **Anker SOLIX C1000** o **Jackery Explorer 1000 v2**, la batería interna LiFePO4 (de corriente continua) pasa primero por el inversor para subir a **120V AC / 60 Hz** y luego el ladrillo del portátil vuelve a bajar ese voltaje a **20V DC**. Cada salto genera calor y consumo en vacío del inversor (**15W a 25W** constantes). Al usar el puerto **USB-C PD de 100W** (o **140W PD 3.1** en modelos compatibles), la estación regula directamente en corriente continua con una eficiencia superior al **90 %**, manteniendo el nivel sonoro por debajo de **30 dB** y sumando entre **3 y 4 horas extra** de trabajo por ciclo completo. Para conocer más sobre la gestión de voltajes en estas redes, visita nuestras guías de [USB-C PD en EcoFlow](/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-ecoflow/) y [USB-C PD en Anker SOLIX](/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-anker-solix/)."
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Qué cable E-Marker exige tu laptop para reemplazar el cargador de 120V"
+    },
+    {
+      "type": "p",
+      "text": "Para sustituir de verdad el ladrillo de **120V** de una MacBook Pro, Dell XPS, Lenovo ThinkPad o ASUS ROG sin perder velocidad, el cable USB-C debe integrar un chip **E-Marker** certificado para **5A**. Un cable común de **3A** bloquea la salida en **60W** (**20V / 3A**), suficiente para navegación ligera pero insuficiente bajo compilación o videollamadas pesadas. Si eliges un cable **E-Marker de 100W** cubrirás todas las estaciones de **1 kWh** actuales; si optas por un **E-Marker 240W (PD 3.1 EPR)**, además estarás listo para puertos de **140W (28V / 5A)** y cargadores GaN de pared. Si también quieres proteger otros equipos en 120V, consulta cómo combinar [router y laptop por USB-C PD](/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-router-y-laptop/) o para qué sirven los [puertos Anderson y NEMA TT-30 de 30A en EcoFlow](/conectores-cables-inversores-y-voltaje/puerto-anderson-powerpole-y-30a-nema-tt-30-para-que-sirven-ecoflow/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en Redes de 110V–120V)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Criterio técnico",
+        "Cargador AC 120V en estación",
+        "Puerto USB-C PD (cable E-Marker 5A)"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Conversiones de energía",
+          "2 (DC -> 120V AC -> 20V DC)",
+          "1 (DC -> 20V/28V DC directa)"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Consumo fantasma del inversor",
+          "15W – 25W por hora adicionales",
+          "0W (botón AC apagado)"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Nivel de ruido típico",
+          "35 – 48 dB (ventiladores activos)",
+          "<30 dB (silencioso)"
+        ],
+        [
+          "Peso y volumen en mochila",
+          "Ladrillo AC pesado + cable NEMA",
+          "Un único cable USB-C E-Marker"
         ]
-      ]
+      ],
+      "caption": "Comparativa práctica en red de 120V: ladrillo AC vs USB-C PD en estación portátil"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en Redes de 110V–120V)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Compatibilidad eléctrica y de conectores en redes de 110v–120v, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conexión limpia sin cuellos de botella ni pérdida térmica)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Checklist para migrar tu laptop de 120V AC a USB-C PD 100W/140W"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "Confirma que tu laptop admite entrada **USB-C Power Delivery** (la mayoría de portátiles fabricados desde 2019 lo incluyen junto al puerto Thunderbolt o con icono de rayo/batería).",
+        "Adquiere un cable **E-Marker de 100W (5A)** o **240W EPR** de **1 a 1.5 metros** para evitar caídas de voltaje.",
+        "Deja el botón **AC (120V)** apagado siempre que trabajes solo con laptops, routers DC y teléfonos para ganar horas reales de autonomía."
       ]
     },
     {
+      "type": "callout",
+      "variant": "tip",
+      "text": "En redes de 120V, muchas estaciones ofrecen modo UPS (<10 ms o <20 ms) en sus tomas NEMA cuando están conectadas a la pared. Si vas a usar la estación como respaldo fijo de un monitor externo de 120V + laptop, entonces sí deja activo el botón AC para el monitor, pero sigue cargando la laptop por USB-C PD para no saturar el inversor.",
+      "title": "Cuándo mantener activo el inversor de 120V"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Compara las estaciones de 110V–120V con puertos USB-C de 100W y cables E-Marker certificados en las tarjetas de Amazon de esta página, o consulta al Asesor IA de guiadeenergiaportatil.com para elegir el modelo ideal."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en Redes de 110V–120V)?",
-      "a": "El parámetro clave de referencia es Conexión limpia sin cuellos de botella ni pérdida térmica, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Por qué es menos eficiente usar la toma 120V de la estación que el puerto USB-C PD?",
+      "a": "Porque enchufar el cargador de 120V obliga a la estación a convertir corriente continua en 120V alternos y el ladrillo vuelve a convertirlos en 20V continuos, perdiendo entre 15 % y 22 % de batería además del autoconsumo del inversor."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Puedo cargar por USB-C PD una laptop que venía con cargador de punta redonda de 120V?",
+      "a": "Sí. La mayoría de laptops de 65W, 100W o 140W admiten carga por USB-C PD incluso cuando tienen un puerto propietario redondo o rectangular. Consulta la ficha técnica de tu modelo para confirmar que el puerto USB-C soporta Power Delivery."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Qué cable conviene comprar si tengo una estación de 100W pero una laptop de 140W?",
+      "a": "Un cable E-Marker de 240W (PD 3.1) cubre tanto los 100W (20V/5A) de estaciones como EcoFlow DELTA 2 o Jackery 1000 v2 como los 140W (28V/5A) de cargadores y estaciones PD 3.1 más recientes."
     }
   ],
   "related": [
-    "/conectores-cables-inversores-y-voltaje/",
-    "/conectores-cables-inversores-y-voltaje/que-es-el-neutro-flotante-y-cuando-necesitas-grounding-plug-nevera-portatil-12v/",
-    "/conectores-cables-inversores-y-voltaje/que-es-el-neutro-flotante-y-cuando-necesitas-grounding-plug-router-y-laptop/",
-    "/conectores-cables-inversores-y-voltaje/que-es-el-neutro-flotante-y-cuando-necesitas-grounding-plug-carga-vehiculo/"
+    "/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-ecoflow/",
+    "/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-anker-solix/",
+    "/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-router-y-laptop/",
+    "/conectores-cables-inversores-y-voltaje/puerto-anderson-powerpole-y-30a-nema-tt-30-para-que-sirven-ecoflow/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-eeuu-120v.webp"
 }

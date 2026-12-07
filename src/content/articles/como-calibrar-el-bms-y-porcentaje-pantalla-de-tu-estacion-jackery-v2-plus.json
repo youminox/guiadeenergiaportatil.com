@@ -4,144 +4,116 @@
   "path": "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-jackery-v2-plus/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como calibrar el bms y porcentaje pantalla de tu estacion jackery v2 plus",
   "title": "Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Jackery LiFePO4)",
-  "seoTitle": "Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Jackery LiFePO4) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Jackery LiFePO4): Cuidado electroquímico y BMS aplicado en modelos jackery lifepo4. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Jackery LiFePO4): Cuidado electroquímico y BMS aplicado en modelos jackery lifepo4 (Conservación de hasta 10 años y miles de ciclos útiles).",
-  "quickAnswer": "Respecto a Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Jackery LiFePO4), la clave práctica es Conservación de hasta 10 años y miles de ciclos útiles (Cuidado electroquímico y BMS aplicado en modelos jackery lifepo4). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Jackery LiFePO4) | guiadeenergiaportatil.com",
+  "metaDescription": "Cómo calibrar el BMS de tu Jackery Explorer 1000 v2 o 1000 Plus cuando salta del 30 % al 0 %. Guía técnica con ajustes de app, soft reset y balanceo.",
+  "excerpt": "¿Tu Jackery Explorer 1000 v2 o 1000 Plus salta del 30 % al 0 %? Sigue este procedimiento oficial paso a paso para desactivar topes en la app y recalibrar su BMS LiFePO4.",
+  "quickAnswer": "En modelos Jackery LiFePO4 como la Explorer 1000 v2 y 1000 Plus, el salto al 0 % ocurre cuando el modo Battery Saving o los ciclos parciales impiden alcanzar los topes reales. Desactiva el límite del 85 % en la app, descarga hasta el apagado con 200 W–400 W y carga al 100 % por AC más una hora extra.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "jackery-explorer-1000-v2",
-    "jackery-solarsaga-200w",
-    "cable-mc4-dc7909-dc8020"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Three-quarter editorial product angle on an outdoor timber table (50mm lens): portable LiFePO4 power station and foldable solar setup demonstrating como calibrar el bms y porcentaje pantalla de tu estacion jackery v2 plus highlighting como calibrar el bms y porcentaje pantalla de tu estacion jackery v2 plus, on a sunny wooden mountain cabin porch facing afternoon sun, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "High-angle 45-degree workbench/tabletop perspective on 28mm lens: realistic scene illustrating 'Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Jackery LiFePO4)' (como calibrar el bms y porcentaje pantalla de tu estacion jackery v2 plus) for guiadeenergiaportatil.com, featuring equipment in matte charcoal black with brushed aluminum accents, in a well-organized domestic utility area with natural plants nearby, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Jackery LiFePO4)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Jackery LiFePO4)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Cuidado electroquímico y BMS aplicado en modelos jackery lifepo4** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conservación de hasta 10 años y miles de ciclos útiles**)."
+      "text": "Tanto la **Jackery Explorer 1000 v2** (**1070Wh / 1500W**) como la **Jackery Explorer 1000 Plus** (**1264Wh / 2000W** expandible) integran celdas LiFePO4 de larga duración con un BMS conservador diseñado para proteger la batería ante descargas profundas. Sin embargo, si usas el modo de ahorro de batería en la app o realizas cargas parciales frecuentes, es posible que la pantalla salte del **25 %–30 % al 0 %**. Para dominar el cuidado general de esta química, te recomendamos leer nuestro centro de [baterías LiFePO4, ciclos y vida útil](/baterias-lifepo4-ciclos-y-vida-util/)."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Jackery LiFePO4)"
-    },
-    {
-      "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Cuidado electroquímico y BMS aplicado en modelos jackery lifepo4**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conservación de hasta 10 años y miles de ciclos útiles",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Particularidades del BMS en la serie Jackery v2 y Plus"
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Jackery LiFePO4)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Modelo Jackery",
+        "Capacidad nominal / Inversor",
+        "Ajuste previo en App Jackery",
+        "Carga de calibración recomendada"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Jackery Explorer 1000 v2",
+          "1070Wh / 1500W (3000W pico)",
+          "Desactivar Battery Saving Mode (85 %) y Quiet Charging si procede",
+          "AC estándar hasta 100 % + 1 h extra conectada"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
-        ],
-        [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Jackery Explorer 1000 Plus",
+          "1264Wh / 2000W (expandible a 5 kWh)",
+          "Calibrar unidad principal sola primero, luego con módulos extra",
+          "AC completa sin interrupciones hasta 0 W de entrada"
         ]
-      ]
+      ],
+      "caption": "Parámetros de calibración en modelos Jackery LiFePO4 de nueva generación"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Jackery LiFePO4)"
+      "text": "Pasos exactos para calibrar y reiniciar el medidor en Jackery LiFePO4"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Desactiva el modo Battery Saving en la aplicación Jackery",
+          "text": "Si tienes activado el límite de carga al **85 %** o descarga mínima al **15 %**, cámbialo temporalmente al rango completo (**0 %–100 %**) para que el BMS pueda registrar los umbrales reales de voltaje."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Cuidado electroquímico y BMS aplicado en modelos jackery lifepo4, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conservación de hasta 10 años y miles de ciclos útiles)."
+          "name": "Realiza una descarga continua hasta el apagado automático",
+          "text": "Conecta una carga estable de **200 W a 400 W** en la salida AC. Cuando la pantalla llegue cerca del **5 %** o salte a **0 %**, deja que la unidad se apague sola por completo sin forzar el botón de encendido."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Ejecuta un soft reset si la pantalla sigue bloqueada o errática",
+          "text": "Si tras recargar notas que el porcentaje sigue congelado, mantén presionado el botón **POWER** durante **10 segundos** (o POWER + USB según versión de firmware) para reiniciar el microcontrolador de pantalla sin borrar tus datos."
+        },
+        {
+          "name": "Carga al 100 % por pared AC sin desconectar el cable antes de tiempo",
+          "text": "Enchufa la toma AC y espera a que el indicador llegue al **100 %** y los ventiladores se detengan. Déjala conectada **60 minutos adicionales** para completar el balanceo pasivo entre celdas."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "type": "callout",
+      "variant": "tip",
+      "text": "Si posees la **Jackery Explorer 1000 Plus** con paquetes de expansión adicionales, calibra primero la unidad principal desconectada de las baterías extra. Una vez sincronizada al **100 %**, conecta los módulos de expansión y repite un ciclo completo en conjunto para igualar el voltaje entre bloques.",
+      "title": "Consejo clave para sistemas Jackery expandibles"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "h2",
+      "text": "Mantenimiento posterior para conservar los 4,000 ciclos de fábrica"
+    },
+    {
+      "type": "p",
+      "text": "Una vez calibrada tu Jackery, puedes volver a activar el modo de ahorro de batería si la utilizas con frecuencia en salidas o con paneles solares; en ese caso, también te será útil revisar [cómo calibrar el BMS en uso diario con ciclo solar](/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-uso-diario-ciclo-solar/). Si por el contrario la guardarás durante meses tras una temporada de camping, asegúrate de seguir la guía sobre [a qué porcentaje guardar tu estación portátil en almacenamiento semestral](/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-almacenamiento-6-meses/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Compara las especificaciones, peso y disponibilidad actual de la Jackery Explorer 1000 v2 y 1000 Plus en las tarjetas de Amazon integradas, o consulta al Asesor IA para calcular su autonomía exacta."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos Jackery LiFePO4)?",
-      "a": "El parámetro clave de referencia es Conservación de hasta 10 años y miles de ciclos útiles, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Necesito la aplicación móvil para calibrar mi Jackery LiFePO4?",
+      "a": "Sí, aunque en la Explorer 1000 v2 no es obligatorio para un ciclo básico, desactivar temporalmente el modo Battery Saving (85 %) desde la aplicación Jackery es indispensable si quieres que la calibración alcance el 100 % real."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Cuándo debo hacer el soft reset con los botones en Jackery?",
+      "a": "Es necesario cuando el indicador de porcentaje se queda congelado en un número fijo (por ejemplo 99 % o 30 %) incluso después de desconectar las cargas. Mantener pulsado el botón de encendido 10 segundos reinicia la lectura de pantalla."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Cuánto tarda en completarse una calibración en la Jackery 1000 v2?",
+      "a": "El tiempo total varía según la carga de descarga usada, pero una descarga a 300 W seguida de una carga AC estándar toma alrededor de 5 a 6 horas en total incluyendo la hora de balanceo final."
     }
   ],
   "related": [
-    "/baterias-lifepo4-ciclos-y-vida-util/",
-    "/baterias-lifepo4-ciclos-y-vida-util/por-que-mi-estacion-de-1024wh-entrega-860wh-reales-medidor-camping-invierno/",
-    "/baterias-lifepo4-ciclos-y-vida-util/por-que-mi-estacion-de-1024wh-entrega-860wh-reales-medidor-uso-diario-ciclo-solar/",
-    "/baterias-lifepo4-ciclos-y-vida-util/por-que-mi-estacion-de-1024wh-entrega-860wh-reales-medidor-emergencia-hogar/"
+    "/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-ecoflow-delta-river/",
+    "/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-almacenamiento-6-meses/",
+    "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-uso-diario-ciclo-solar/",
+    "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-ecoflow-delta-river/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-jackery-v2-plus.webp"
 }

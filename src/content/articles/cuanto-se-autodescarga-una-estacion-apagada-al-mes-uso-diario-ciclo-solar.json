@@ -4,144 +4,118 @@
   "path": "/baterias-lifepo4-ciclos-y-vida-util/cuanto-se-autodescarga-una-estacion-apagada-al-mes-uso-diario-ciclo-solar/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cuanto se autodescarga una estacion apagada al mes uso diario ciclo solar",
   "title": "Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Uso Diario con Panel Solar)",
-  "seoTitle": "Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Uso Diario con Panel Solar) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Uso Diario con Panel Solar): Cuidado electroquímico y BMS aplicado en uso diario con panel solar. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Uso Diario con Panel Solar): Cuidado electroquímico y BMS aplicado en uso diario con panel solar (Conservación de hasta 10 años y miles de ciclos útiles).",
-  "quickAnswer": "Respecto a Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Uso Diario con Panel Solar), la clave práctica es Conservación de hasta 10 años y miles de ciclos útiles (Cuidado electroquímico y BMS aplicado en uso diario con panel solar). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Uso Diario con Panel Solar) | guiadeenergiaportatil.com",
+  "metaDescription": "Calcula cuánta carga pierde una estación portátil LiFePO4 apagada al mes en uso diario con panel solar y evita el consumo fantasma del inversor y del BMS.",
+  "excerpt": "Descubre cuánta carga pierde una estación LiFePO4 apagada al mes en uso solar diario, cómo distinguir la autodescarga real del consumo en standby y qué ajustes aplicar.",
+  "quickAnswer": "Una estación portátil LiFePO4 completamente apagada pierde solo entre 1 % y 3 % de carga al mes por autodescarga química. En uso diario con panel solar, esa pérdida es imperceptible y se compensa en minutos; el verdadero drenaje proviene de dejar el inversor AC, los puertos 12V o el Wi-Fi en modo espera durante la noche.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Side-profile studio view highlighting pure sine wave AC outlets, USB-C PD 100W and 12V DC ports: portable LiFePO4 power station and foldable solar setup demonstrating cuanto se autodescarga una estacion apagada al mes uso diario ciclo solar highlighting cuanto se autodescarga una estacion apagada al mes uso diario ciclo solar, on a minimalist home office desk powering a fiber Wi-Fi router and open laptop, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Three-quarter 50mm studio-natural close-up shot: realistic scene illustrating 'Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Uso Diario con Panel Solar)' (cuanto se autodescarga una estacion apagada al mes uso diario ciclo solar) for guiadeenergiaportatil.com, featuring equipment in sleek titanium silver with carbon-gray texture, on a matte dark-gray technical mat with measuring tools nearby, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Uso Diario con Panel Solar)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Uso Diario con Panel Solar)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Cuidado electroquímico y BMS aplicado en uso diario con panel solar** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conservación de hasta 10 años y miles de ciclos útiles**)."
+      "text": "Cuando conectas paneles solares portátiles cada mañana para alimentar tu campamento o estudio móvil, rara vez te detienes a pensar cuánta energía pierde tu estación durante la noche o en una semana nublada mientras está apagada. En baterías **LiFePO4**, la **autodescarga química** interna ronda apenas entre el **1 % y el 3 % mensual**, una cifra mínima que suele quedar oculta por el propio ciclo de recarga fotovoltaica diaria."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Uso Diario con Panel Solar)"
+      "text": "Autodescarga real frente al consumo en espera del controlador solar"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Cuidado electroquímico y BMS aplicado en uso diario con panel solar**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conservación de hasta 10 años y miles de ciclos útiles",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Una cosa es la pérdida electroquímica dentro de las celdas de fosfato de hierro y litio y otra muy distinta el consumo fantasma de la electrónica cuando la unidad no se apaga por completo. Si dejas una **EcoFlow DELTA 3 Plus** (**1024Wh** y doble **MPPT** de **1000W**) en reposo con el **Wi-Fi**, el **Bluetooth** o los puertos **DC** habilitados esperando la salida del sol, el sistema puede consumir entre **8W y 18W** continuos, drenando mucho más en una sola noche que la autodescarga pasiva de todo un mes. Para ampliar este cuidado térmico y eléctrico, revisa nuestra guía sobre [por qué evitar el sol directo junto al panel solar en modelos EcoFlow](/baterias-lifepo4-ciclos-y-vida-util/temperatura-ideal-de-trabajo-calor-extremo-y-sol-directo-ecoflow-delta-river/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Uso Diario con Panel Solar)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Estado de la estación",
+        "Pérdida estimada al mes",
+        "Impacto en ciclo solar diario"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Apagado total (botón principal)",
+          "1 % a 2.5 %",
+          "Insignificante; se repone en minutos al amanecer"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Standby con pantalla y app activas",
+          "15 % a 35 % (o más)",
+          "Reduce la autonomía neta en días nublados"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Inversor AC encendido sin carga",
+          "Descarga completa en 2 a 4 días",
+          "Desperdicia energía generada por el panel"
         ]
-      ]
+      ],
+      "caption": "Comparativa de pérdida mensual en uso solar diario según estado de la estación LiFePO4"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Uso Diario con Panel Solar)"
+      "text": "Qué ocurre cuando encadenas varios días nublados sin generación"
+    },
+    {
+      "type": "p",
+      "text": "En un escenario de uso diario con panel solar, el verdadero riesgo no es la autodescarga mensual de la química **LiFePO4**, sino encadenar cuatro o cinco días de lluvia sin desconectar la carga ni apagar el inversor. En equipos de **1 kWh** como la **Jackery Explorer 1000 Plus** (**1264Wh**, entrada solar de hasta **800W**) o la **BLUETTI AC180** (**1152Wh**), apagar la unidad al terminar la jornada garantiza que conservarás prácticamente intacto tu **SoC (Estado de Carga)** para la mañana siguiente. Si además guardas la unidad entre temporadas, conviene revisar cómo se comporta la [autodescarga como respaldo de emergencia guardado](/baterias-lifepo4-ciclos-y-vida-util/cuanto-se-autodescarga-una-estacion-apagada-al-mes-emergencia-hogar/)."
+    },
+    {
+      "type": "h2",
+      "text": "Pasos para minimizar pérdidas en instalaciones solares cotidianas"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Desactiva salidas no usadas",
+          "text": "Apaga los botones AC y 12V apenas termines de usar tus equipos para evitar el autoconsumo del inversor."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Cuidado electroquímico y BMS aplicado en uso diario con panel solar, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conservación de hasta 10 años y miles de ciclos útiles)."
+          "name": "Desconecta el cable solar de noche",
+          "text": "Aunque los controladores MPPT modernos incluyen diodos de bloqueo, retirar el conector XT60 tras el atardecer evita despertares innecesarios del BMS."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Aplica apagado completo en pausas largas",
+          "text": "Si prevés más de 48 horas sin sol ni consumo, mantén pulsado el botón general hasta que la pantalla se apague por completo."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "callout",
+      "variant": "tip",
+      "text": "La pérdida pasiva en celdas LiFePO4 es tan baja que una hora de sol matinal con un panel de 200W repone fácilmente el desgaste químico equivalente a varias semanas de inactividad.",
+      "title": "Dato clave de eficiencia fotovoltaica"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Consulta el [hub de baterías LiFePO4, ciclos y vida útil](/baterias-lifepo4-ciclos-y-vida-util/) para comparar más parámetros de conservación y revisa la disponibilidad actualizada de estaciones y paneles compatibles en las tarjetas de Amazon integradas en esta página o con nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Uso Diario con Panel Solar)?",
-      "a": "El parámetro clave de referencia es Conservación de hasta 10 años y miles de ciclos útiles, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿El panel solar conectado de noche descarga la batería de la estación portátil?",
+      "a": "Al dejar el conector solar enchufado por la noche, el controlador MPPT de la estación puede realizar comprobaciones periódicas de voltaje, pero no drena la batería hacia el panel gracias a la protección antirretorno. Aun así, desconectarlo en pausas largas evita microconsumos de la placa de control."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Cuántos vatios-hora pierde al mes una estación de 1000Wh si se usa con panel solar?",
+      "a": "Una estación LiFePO4 completamente apagada pierde apenas entre 1 % y 2.5 % al mes, es decir, unos 10Wh a 25Wh en un modelo de 1024Wh. Con un panel portátil de 200W bajo buen sol, recuperas esa energía en menos de 15 minutos."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Conviene dejar activado el Wi-Fi o Bluetooth si cargo con paneles todos los días?",
+      "a": "En modelos como EcoFlow DELTA 2 o DELTA 3 Plus, los módulos de comunicación inalámbrica consumen energía constante si quedan activos en espera. Si vas a estar varios días sin usar la estación, es mejor apagar por completo la unidad."
     }
   ],
   "related": [
-    "/baterias-lifepo4-ciclos-y-vida-util/",
-    "/baterias-lifepo4-ciclos-y-vida-util/diferencia-bateria-lifepo4-vs-ncm-litio-ternario-anker-solix/",
-    "/baterias-lifepo4-ciclos-y-vida-util/diferencia-bateria-lifepo4-vs-ncm-litio-ternario-almacenamiento-6-meses/",
-    "/baterias-lifepo4-ciclos-y-vida-util/diferencia-bateria-lifepo4-vs-ncm-litio-ternario-calibracion-anual/"
+    "/baterias-lifepo4-ciclos-y-vida-util/temperatura-ideal-de-trabajo-calor-extremo-y-sol-directo-emergencia-hogar/",
+    "/baterias-lifepo4-ciclos-y-vida-util/temperatura-ideal-de-trabajo-calor-extremo-y-sol-directo-ecoflow-delta-river/",
+    "/baterias-lifepo4-ciclos-y-vida-util/temperatura-ideal-de-trabajo-calor-extremo-y-sol-directo-almacenamiento-6-meses/",
+    "/baterias-lifepo4-ciclos-y-vida-util/cuanto-se-autodescarga-una-estacion-apagada-al-mes-emergencia-hogar/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/cuanto-se-autodescarga-una-estacion-apagada-al-mes-uso-diario-ciclo-solar.webp"
 }

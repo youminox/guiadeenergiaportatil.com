@@ -3,145 +3,131 @@
   "pillar": "conectores-cables-inversores-y-voltaje",
   "path": "/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-carga-vehiculo/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "que es el calibre awg 10awg vs 12awg vs 14awg solar carga vehiculo",
   "title": "Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Carga desde Auto/Camper)",
-  "seoTitle": "Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Carga desde Auto/Camper) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Carga desde Auto/Camper): Compatibilidad eléctrica y de conectores en carga desde auto/camper. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Carga desde Auto/Camper): Compatibilidad eléctrica y de conectores en carga desde auto/camper (Conexión limpia sin cuellos de botella ni pérdida térmica).",
-  "quickAnswer": "Respecto a Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Carga desde Auto/Camper), la clave práctica es Conexión limpia sin cuellos de botella ni pérdida térmica (Compatibilidad eléctrica y de conectores en carga desde auto/camper). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Carga desde Auto/Camper) | guiadeenergiaportatil.com",
+  "metaDescription": "Calibre solar 10AWG vs 12AWG vs 14AWG en carga desde auto o camper. Evita caídas de tensión en tomas 12V, alternador y paneles en el techo.",
+  "excerpt": "Guía de calibre 10 AWG, 12 AWG y 14 AWG para cargar estaciones portátiles en auto o camper desde el alternador 12V/24V y paneles en el techo sin caídas de tensión.",
+  "quickAnswer": "En vehículos y campers, usa **10 AWG** para tiradas de **3 a 7 metros** desde la batería del coche (con fusible) o desde paneles solares en el techo de **200W–400W**. El **12 AWG** sirve para tramos cortos de paneles en serie, mientras que el **14 AWG** debe limitarse estrictamente a cables de mechero **12V** menores a **2.5 metros** y **8A–10A**.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "cable-solar-mc4-xt60i",
-    "cable-mc4-dc7909-dc8020",
-    "ecoflow-delta-2"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Eye-level realistic camping and residential backup action photograph: portable LiFePO4 power station and foldable solar setup demonstrating que es el calibre awg 10awg vs 12awg vs 14awg solar carga vehiculo highlighting que es el calibre awg 10awg vs 12awg vs 14awg solar carga vehiculo, in a modern kitchen beside a household refrigerator and espresso setup, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Carga desde Auto/Camper)' (que es el calibre awg 10awg vs 12awg vs 14awg solar carga vehiculo) for guiadeenergiaportatil.com, featuring equipment in olive sage green with anodized silver accents, on a warm walnut table beside a sunlit window, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Carga desde Auto/Camper)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Carga desde Auto/Camper)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Compatibilidad eléctrica y de conectores en carga desde auto/camper** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conexión limpia sin cuellos de botella ni pérdida térmica**)."
+      "text": "Cargar una estación de energía portátil dentro de un coche o camper combina dos fuentes en corriente continua: los **paneles solares en el techo** y el **alternador del vehículo a 12V o 24V**. En ambos casos, las distancias a través de pilares, canaletas y maleteros exigen elegir correctamente entre **10 AWG, 12 AWG y 14 AWG** para evitar caídas de tensión, fusibles fundidos y recargas frustrantemente lentas en carretera."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Carga desde Auto/Camper)"
+      "text": "Por qué la carga desde el alternador a 12V castiga los cables finos"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Compatibilidad eléctrica y de conectores en carga desde auto/camper**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
+      "text": "Una toma de mechero estándar en el tablero del auto suele limitarse a **8A–10A** a **12V** (~100W–120W) y viene cableada de fábrica con **14 AWG** o **16 AWG**. Si intentas extender esa toma hasta el maletero con otro cable **14 AWG** de **5 metros**, la caída de tensión hace que la estación reciba apenas **10.8V–11.2V**, disparando su corte por bajo voltaje de batería vehicular. Para evitarlo, cualquier extensión directa desde la batería auxiliar o el alternador (vía conector **Anderson** o **XT60i**) debe emplear **10 AWG** o un cargador DC-DC dedicado de 400W–800W."
     },
     {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conexión limpia sin cuellos de botella ni pérdida térmica",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "type": "p",
+      "text": "En el caso de paneles rígidos o semiflexibles montados en la baca de la camper, el tramo hasta el interior suele medir entre **3 y 6 metros**. Aquí, un **10 AWG** protege contra el calor extremo que se acumula bajo el techo metálico del vehículo. Puedes complementar esta configuración revisando las [guías de calibre solar en Jackery](/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-jackery/) y la [guía de calibre solar con paneles solares](/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-paneles-solares/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Carga desde Auto/Camper)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Tipo de carga en ruta",
+        "Corriente habitual",
+        "Distancia tablero–maletero / techo",
+        "Calibre recomendado"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Toma mechero 12V estándar",
+          "8 A (máx. 10 A)",
+          "1.5 a 2.5 metros",
+          "14 AWG (solo tramo corto)"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Extensión directa batería 12V / Anderson",
+          "15 A – 30 A",
+          "3 a 6 metros",
+          "10 AWG (con fusible en batería)"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Paneles solares en techo camper (200W–400W)",
+          "10 A – 20 A",
+          "3 a 7 metros",
+          "10 AWG o 12 AWG (según serie/paralelo)"
         ]
-      ]
+      ],
+      "caption": "Selección de calibre AWG en vehículos, vans y campers (12V/24V y solar en techo)"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Carga desde Auto/Camper)"
+      "text": "Vibración, temperatura y seguridad en instalaciones automotrices"
+    },
+    {
+      "type": "p",
+      "text": "Dentro de un vehículo, la temperatura en verano supera fácilmente los **50 °C** detrás de los paneles interiores, lo que reduce la capacidad de conducción del cobre. Un conductor **10 AWG** multifilar flexible soporta mucho mejor las vibraciones continuas del chasis sin fatigarse en los terminales **XT60**, **Anderson Powerpole** o **DC8020**. Además, nunca olvides instalar un **fusible** cerca del borne positivo de la batería de arranque dimensionado según el calibre elegido."
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "En el exterior del techo usa cable solar con protección UV (XLPE). Para el cableado interno desde la batería del vehículo hasta la estación, emplea cable automotriz multifilar fino de 10 AWG resistente a aceites, abrasión y altas temperaturas bajo el capó.",
+      "title": "Diferencia entre cable solar PV y cable automotriz GXL/TXL"
+    },
+    {
+      "type": "h2",
+      "text": "Pasos para cablear la carga en tu camper sin pérdidas"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Mide la ruta real siguiendo molduras",
+          "text": "El cableado oculto por pilares y suelos siempre mide entre 1.5 y 2 veces más que la línea recta."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Compatibilidad eléctrica y de conectores en carga desde auto/camper, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conexión limpia sin cuellos de botella ni pérdida térmica)."
+          "name": "Dimensiona a 10 AWG en tramos de 12V de alta corriente",
+          "text": "Si instalas un cargador de alternador o tomas de 15A–30A desde la batería, el 10 AWG evita caídas bajo 12V."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Protege con pasacables de goma y fusible cercano a la batería",
+          "text": "Evita roces contra chapa metálica viva y coloca un fusible de 20A–30A a menos de 30 cm del borne positivo."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "p",
+      "text": "Si viajas por distintos países y necesitas adaptar la estación a tomas domésticas, revisa nuestra [guía de calibre solar en redes de 220V](/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-america-latina-220v/) o visita el [hub de conectores, cables, inversores y voltaje](/conectores-cables-inversores-y-voltaje/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Revisa en las tarjetas de Amazon integradas los cables 10 AWG automotrices, pasamuros y cargadores de vehículo compatibles con tu estación, o consulta a nuestro Asesor IA para planificar tu instalación camper."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Carga desde Auto/Camper)?",
-      "a": "El parámetro clave de referencia es Conexión limpia sin cuellos de botella ni pérdida térmica, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Por qué mi estación carga lento o se corta al usar un alargador de mechero 12V?",
+      "a": "Porque la toma de mechero suele estar limitada a 8A–10A en el cableado interno del coche. Si intentas extenderla con un cable 14 AWG largo, el voltaje cae por debajo del mínimo de la estación y la carga se detiene."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Conviene cablear en 10 AWG directo desde la batería del camper?",
+      "a": "Sí, si conectas tu estación directamente a la batería del vehículo mediante un cable 10 AWG con conector Anderson o XT60i y un fusible adecuado (o un cargador DC-DC), aprovecharás más corriente sin caídas de voltaje."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Qué calibre uso desde el techo de la van hasta el maletero para paneles solares?",
+      "a": "Para un panel de 200W a 400W en el techo con un recorrido interno de 4 a 6 metros hasta la estación, el 10 AWG ofrece la mayor eficiencia térmica y el menor porcentaje de pérdida."
     }
   ],
   "related": [
-    "/conectores-cables-inversores-y-voltaje/",
-    "/conectores-cables-inversores-y-voltaje/diferencia-conector-dc7909-y-dc8020-en-jackery-anker-solix/",
-    "/conectores-cables-inversores-y-voltaje/diferencia-conector-dc7909-y-dc8020-en-jackery-paneles-solares/",
-    "/conectores-cables-inversores-y-voltaje/diferencia-conector-dc7909-y-dc8020-en-jackery-nevera-portatil-12v/"
+    "/conectores-cables-inversores-y-voltaje/puerto-anderson-powerpole-y-30a-nema-tt-30-para-que-sirven-america-latina-220v/",
+    "/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-jackery/",
+    "/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-paneles-solares/",
+    "/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-america-latina-220v/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-carga-vehiculo.webp"
 }

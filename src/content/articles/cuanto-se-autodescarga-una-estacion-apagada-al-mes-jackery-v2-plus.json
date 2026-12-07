@@ -4,144 +4,122 @@
   "path": "/baterias-lifepo4-ciclos-y-vida-util/cuanto-se-autodescarga-una-estacion-apagada-al-mes-jackery-v2-plus/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cuanto se autodescarga una estacion apagada al mes jackery v2 plus",
   "title": "Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Jackery LiFePO4)",
-  "seoTitle": "Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Jackery LiFePO4) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Jackery LiFePO4): Cuidado electroquímico y BMS aplicado en modelos jackery lifepo4. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Jackery LiFePO4): Cuidado electroquímico y BMS aplicado en modelos jackery lifepo4 (Conservación de hasta 10 años y miles de ciclos útiles).",
-  "quickAnswer": "Respecto a Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Jackery LiFePO4), la clave práctica es Conservación de hasta 10 años y miles de ciclos útiles (Cuidado electroquímico y BMS aplicado en modelos jackery lifepo4). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Jackery LiFePO4) | guiadeenergiaportatil.com",
+  "metaDescription": "Descubre cuánta carga pierde una estación Jackery LiFePO4 (1000 v2 y 1000 Plus) apagada al mes y cómo configurar sus interruptores para evitar drenajes ocultos.",
+  "excerpt": "Conoce cuánta carga pierde una Jackery Explorer 1000 v2 o 1000 Plus apagada cada mes, cómo evitar consumos fantasma en sus interruptores y cómo cuidar sus baterías extra.",
+  "quickAnswer": "Una estación Jackery LiFePO4 como la Explorer 1000 v2 o 1000 Plus pierde apenas entre 1 % y 2.5 % de carga al mes cuando está completamente apagada. Para lograr esa eficiencia, debes apagar primero los botones individuales de AC, DC y USB, y luego ejecutar el apagado maestro para desactivar la placa lógica.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "jackery-explorer-1000-v2",
-    "jackery-solarsaga-200w",
-    "cable-mc4-dc7909-dc8020"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Over-the-shoulder lifestyle photograph connecting a portable fridge or Wi-Fi router: portable LiFePO4 power station and foldable solar setup demonstrating cuanto se autodescarga una estacion apagada al mes jackery v2 plus highlighting cuanto se autodescarga una estacion apagada al mes jackery v2 plus, on a cedar picnic table next to camping mugs and camera batteries, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "High-angle 45-degree workbench/tabletop perspective on 28mm lens: realistic scene illustrating 'Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Jackery LiFePO4)' (cuanto se autodescarga una estacion apagada al mes jackery v2 plus) for guiadeenergiaportatil.com, featuring equipment in matte charcoal black with brushed aluminum accents, on a clean stone countertop with neatly arranged accessories, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Jackery LiFePO4)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Jackery LiFePO4)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Cuidado electroquímico y BMS aplicado en modelos jackery lifepo4** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conservación de hasta 10 años y miles de ciclos útiles**)."
+      "text": "Si tienes una **Jackery Explorer 1000 v2** (**1070Wh**, **4,000 ciclos**) o una **Jackery Explorer 1000 Plus** (**1264Wh** expandible), notarás que la gestión de reposo es una de sus mayores fortalezas frente a generaciones antiguas de litio NCM. Completamente apagadas, estas unidades pierden apenas entre **1 % y 2 %** de carga al mes, siempre que no queden salidas habilitadas ni el módulo de comunicación activo en segundo plano."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Jackery LiFePO4)"
+      "text": "Cómo funciona el apagado real en la serie Jackery v2 y Plus"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Cuidado electroquímico y BMS aplicado en modelos jackery lifepo4**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conservación de hasta 10 años y miles de ciclos útiles",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "En los modelos **Jackery LiFePO4**, cada grupo de puertos (**AC**, **DC 12V** y **USB**) cuenta con su propio interruptor independiente, además del botón principal de encendido. Si apagas únicamente los puertos pero dejas la pantalla o el sistema principal energizado sin activar el autoapagado, el **BMS** y la placa lógica siguen consumiendo entre **2W y 5W**, lo que equivale a perder varios puntos porcentuales al día. En cambio, al ejecutar el apagado total, la unidad entra en sueño profundo y la pérdida mensual queda por debajo del **2 %**. Revisa también cómo afecta el calor en [almacenamiento semestral](/baterias-lifepo4-ciclos-y-vida-util/temperatura-ideal-de-trabajo-calor-extremo-y-sol-directo-almacenamiento-6-meses/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Jackery LiFePO4)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Modelo Jackery",
+        "Capacidad nominal",
+        "Pérdida mensual apagada",
+        "Factor crítico a vigilar"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Explorer 1000 v2",
+          "1070Wh (1500W AC)",
+          "1 % a 2 %",
+          "Desactivar salidas AC/DC antes de guardar"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Explorer 1000 Plus",
+          "1264Wh (2000W AC)",
+          "1.5 % a 2.5 %",
+          "Desconectar baterías de expansión si pasa de 3 meses"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Explorer 1000 Plus + 1 batería",
+          "2528Wh totales",
+          "2 % a 3 %",
+          "Revisar nivel de ambos módulos cada trimestre"
         ]
-      ]
+      ],
+      "caption": "Comportamiento de autodescarga en modelos Jackery LiFePO4 según configuración"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Jackery LiFePO4)"
+      "text": "Particularidades de las baterías de expansión en la Jackery 1000 Plus"
+    },
+    {
+      "type": "p",
+      "text": "Cuando utilizas la **Jackery Explorer 1000 Plus** junto a sus módulos adicionales (que permiten escalar hasta **5 kWh**), la autodescarga sigue siendo muy baja, pero la comunicación entre paquetes puede introducir un ligero desequilibrio si pasan muchos meses sin uso. Por eso conviene verificar el porcentaje de la unidad principal y de las baterías extra cada tres meses, o comparar cómo gestionan el reposo rivales directos en [modelos EcoFlow LiFePO4](/baterias-lifepo4-ciclos-y-vida-util/cuanto-se-autodescarga-una-estacion-apagada-al-mes-ecoflow-delta-river/)."
+    },
+    {
+      "type": "h2",
+      "text": "Pasos recomendados antes de guardar tu Jackery por varias semanas"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Ajusta la carga al 60 %–80 %",
+          "text": "Evita almacenarla al 100 % durante meses; la propia app permite activar el modo de ahorro de batería al 85 % si la usas a menudo."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Cuidado electroquímico y BMS aplicado en modelos jackery lifepo4, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conservación de hasta 10 años y miles de ciclos útiles)."
+          "name": "Apaga todos los subinterruptores",
+          "text": "Asegúrate de que ningún LED verde sobre los botones AC, DC o USB permanezca iluminado."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Ejecuta el apagado maestro",
+          "text": "Mantén presionado el botón de encendido principal hasta que el display se apague por completo y no responda al tacto suave."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "El modo silencioso de 30 dB de la Jackery Explorer 1000 v2 se aplica durante la carga en uso; al estar apagada, los ventiladores permanecen inactivos y no generan consumo residual alguno.",
+      "title": "Nota técnica de fabricante"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Visita el [hub de baterías LiFePO4, ciclos y vida útil](/baterias-lifepo4-ciclos-y-vida-util/) para más guías técnicas y consulta la disponibilidad actualizada de la serie Jackery v2 y Plus en las tarjetas de Amazon integradas o mediante el Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Jackery LiFePO4)?",
-      "a": "El parámetro clave de referencia es Conservación de hasta 10 años y miles de ciclos útiles, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Cuántos Wh pierde al mes una Jackery Explorer 1000 v2 apagada?",
+      "a": "En la Jackery Explorer 1000 v2 (1070Wh), una pérdida mensual del 1.5 % equivale a unos 16Wh. Si la guardas al 80 %, después de tres meses seguirá rondando el 75 %, manteniendo energía más que suficiente para cualquier salida."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Debo desconectar las baterías adicionales de la Jackery 1000 Plus para guardarla?",
+      "a": "Para períodos cortos de pocas semanas puedes dejarlas acopladas, pero si el almacenamiento va a superar los 3 o 4 meses es aconsejable desconectar el cable de expansión y almacenar cada módulo entre el 60 % y el 80 %."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Las Jackery LiFePO4 tienen límite de carga configurable en la app?",
+      "a": "Sí. Jackery recomienda activar el modo de ahorro de batería desde su aplicación si la mantienes enchufada con frecuencia, o realizar un ciclo de recarga cada 3 a 6 meses si permanece guardada."
     }
   ],
   "related": [
-    "/baterias-lifepo4-ciclos-y-vida-util/",
-    "/baterias-lifepo4-ciclos-y-vida-util/que-significa-3000-o-4000-ciclos-al-80-por-ciento-en-lifepo4-camping-invierno/",
-    "/baterias-lifepo4-ciclos-y-vida-util/que-significa-3000-o-4000-ciclos-al-80-por-ciento-en-lifepo4-uso-diario-ciclo-solar/",
-    "/baterias-lifepo4-ciclos-y-vida-util/que-significa-3000-o-4000-ciclos-al-80-por-ciento-en-lifepo4-emergencia-hogar/"
+    "/baterias-lifepo4-ciclos-y-vida-util/temperatura-ideal-de-trabajo-calor-extremo-y-sol-directo-ecoflow-delta-river/",
+    "/baterias-lifepo4-ciclos-y-vida-util/temperatura-ideal-de-trabajo-calor-extremo-y-sol-directo-almacenamiento-6-meses/",
+    "/baterias-lifepo4-ciclos-y-vida-util/cuanto-se-autodescarga-una-estacion-apagada-al-mes-uso-diario-ciclo-solar/",
+    "/baterias-lifepo4-ciclos-y-vida-util/cuanto-se-autodescarga-una-estacion-apagada-al-mes-ecoflow-delta-river/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/cuanto-se-autodescarga-una-estacion-apagada-al-mes-jackery-v2-plus.webp"
 }

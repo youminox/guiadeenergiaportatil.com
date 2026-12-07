@@ -4,144 +4,104 @@
   "path": "/baterias-lifepo4-ciclos-y-vida-util/profundidad-de-descarga-dod-por-que-no-bajar-siempre-a-0-camping-invierno/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "profundidad de descarga dod por que no bajar siempre a 0 camping invierno",
   "title": "Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Camping de Invierno)",
-  "seoTitle": "Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Camping de Invierno) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Camping de Invierno): Cuidado electroquímico y BMS aplicado en camping de invierno. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Camping de Invierno): Cuidado electroquímico y BMS aplicado en camping de invierno (Conservación de hasta 10 años y miles de ciclos útiles).",
-  "quickAnswer": "Respecto a Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Camping de Invierno), la clave práctica es Conservación de hasta 10 años y miles de ciclos útiles (Cuidado electroquímico y BMS aplicado en camping de invierno). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Camping de Invierno) | guiadeenergiaportatil.com",
+  "metaDescription": "Profundidad de descarga (DoD) 10 %–90 % en camping de invierno: por qué no bajar al 0 % bajo cero protege tu estación LiFePO4 y evita bloqueos de carga.",
+  "excerpt": "Descubre por qué limitar la profundidad de descarga (DoD) al 10 %–90 % en camping de invierno evita bloqueos por frío, protege tu CPAP y extiende la vida útil LiFePO4.",
+  "quickAnswer": "En camping de invierno, limitar el DoD al 10 %–90 % evita que la caída de voltaje por frío apague el equipo de golpe y protege la batería frente a bloqueos de carga por debajo de 0 °C. Reservar ese 10 %–15 % final es clave para la seguridad nocturna y la longevidad de las celdas LiFePO4.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Over-the-shoulder lifestyle photograph connecting a portable fridge or Wi-Fi router: portable LiFePO4 power station and foldable solar setup demonstrating profundidad de descarga dod por que no bajar siempre a 0 camping invierno highlighting profundidad de descarga dod por que no bajar siempre a 0 camping invierno, on a cedar picnic table next to camping mugs and camera batteries, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Over-the-shoulder hands-on demonstration perspective in natural light: realistic scene illustrating 'Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Camping de Invierno)' (profundidad de descarga dod por que no bajar siempre a 0 camping invierno) for guiadeenergiaportatil.com, featuring equipment in sleek titanium silver with carbon-gray texture, in a clean modern garage or studio corner with slate flooring, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Camping de Invierno)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Camping de Invierno)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Cuidado electroquímico y BMS aplicado en camping de invierno** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conservación de hasta 10 años y miles de ciclos útiles**)."
+      "text": "Acampar bajo cero pone a prueba cualquier estación portátil: a **-5 °C**, la resistencia interna de las celdas LiFePO4 aumenta y el voltaje cae más rápido al encender una manta eléctrica o un CPAP. Si tienes la costumbre de exprimir la batería hasta el **0 %** cada noche, el frío puede provocar un corte abrupto y, peor aún, impedirte recargar por la mañana porque el BMS bloquea la entrada por debajo de **0 °C**. Descubre los fundamentos en nuestro hub de [baterías LiFePO4, ciclos y vida útil](/baterias-lifepo4-ciclos-y-vida-util/)."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Camping de Invierno)"
-    },
-    {
-      "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Cuidado electroquímico y BMS aplicado en camping de invierno**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conservación de hasta 10 años y miles de ciclos útiles",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Por qué limitar el DoD al 10 %–90 % protege tu autonomía en invierno"
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Camping de Invierno)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Estrategia de descarga (DoD)",
+        "Comportamiento bajo frío intenso",
+        "Riesgo de bloqueo de carga por BMS",
+        "Impacto en vida útil (ciclos)"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Descarga diaria al 0 % – 100 %",
+          "Caída rápida de voltaje al final; corte imprevisto",
+          "Alto: si llega a 0 % congelada, no acepta carga solar matinal",
+          "Estándar (3,000+ ciclos)"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
-        ],
-        [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Rango protegido 10 % – 90 % (80 % DoD)",
+          "Mantiene reserva de voltaje ante picos del CPAP o nevera",
+          "Bajo: conserva margen para auto-calentar o alimentar cargas ligeras",
+          "Extiende notablemente la longevidad de las celdas"
         ]
-      ]
+      ],
+      "caption": "Comparativa de descarga profunda vs rango protegido 10 %–90 % en clima frío (< 0 °C)"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Camping de Invierno)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Cuidado electroquímico y BMS aplicado en camping de invierno, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conservación de hasta 10 años y miles de ciclos útiles)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Reglas prácticas para gestionar la profundidad de descarga en camping invernal"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "**Detén el uso al llegar al 10 %–15 %** durante la noche: ese colchón de energía evita que las celdas caigan en subvoltaje crítico si la temperatura de la carpa desciende de madrugada.",
+        "**Prioriza las salidas DC de 12V o USB-C PD de 100 W** para el CPAP y laptops, evitando las pérdidas del inversor AC (que desperdician energía valiosa en noches largas de invierno).",
+        "**Guarda la estación dentro del saco o caja aislante** (sin tapar las rejillas cuando esté en uso activo) para conservar el calor residual generado durante la descarga.",
+        "**Calienta las celdas antes de recargar al amanecer**: si la batería bajó de **0 °C**, nunca fuerces la carga solar directa; espera a que el interior del vehículo o la carpa supere los **5 °C** para evitar el *lithium plating*."
       ]
     },
     {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Las estaciones LiFePO4 cuentan con protección de carga a baja temperatura (**0 °C / 32 °F**): pueden **entregar** energía hasta aproximadamente **-10 °C o -20 °C**, pero no aceptan recarga hasta que las celdas superan el punto de congelación. Mantener un **10 %–15 %** de reserva evita quedarte incomunicado si amanece helado.",
+      "title": "La regla térmica clave de la química LiFePO4 en invierno"
+    },
+    {
+      "type": "h2",
+      "text": "Cuándo sí debes salir del rango 10 %–90 % para calibrar el medidor"
+    },
+    {
+      "type": "p",
+      "text": "Limitar el DoD al **10 %–90 %** alarga la vida de tu equipo, pero tras varias salidas invernales puede generar una ligera deriva en pantalla; por eso conviene aplicar ocasionalmente los pasos de [calibración del BMS en modelos Jackery LiFePO4](/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-jackery-v2-plus/) o en [modelos Anker SOLIX](/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-anker-solix/) una vez que estés de regreso en casa a temperatura ambiente. Si además planeas usar paneles en rutas continuas, revisa cómo gestionar la [profundidad de descarga DoD en uso diario con ciclo solar](/baterias-lifepo4-ciclos-y-vida-util/profundidad-de-descarga-dod-por-que-no-bajar-siempre-a-0-uso-diario-ciclo-solar/)."
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Consulta las temperaturas de operación, peso y disponibilidad actual de los modelos Jackery, EcoFlow, BLUETTI y Anker en las tarjetas de Amazon integradas, o pide ayuda al Asesor IA para planificar tu campamento de invierno."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Camping de Invierno)?",
-      "a": "El parámetro clave de referencia es Conservación de hasta 10 años y miles de ciclos útiles, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Puedo usar mi estación portátil para alimentar un CPAP si hace menos de 0 °C?",
+      "a": "Sí. El BMS de las estaciones LiFePO4 permite descargar la batería bajo cero (generalmente hasta -10 °C o -20 °C), pero bloquea la recarga por debajo de 0 °C para evitar daños irreversibles en el ánodo."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Qué ventaja real tiene parar en el 10 % en lugar de llegar al 0 % en invierno?",
+      "a": "Limitar la descarga al 10 %–15 % reduce el riesgo de caída abrupta de voltaje por frío y te deja margen energético para alimentar pequeños dispositivos mientras esperas a que la estación recupere temperatura positiva para cargar."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Conviene cargar al 90 % o al 100 % antes de una acampada muy fría?",
+      "a": "Si vas a pasar la noche lejos de cualquier fuente de energía y necesitas el 100 % de autonomía para calefacción o equipo médico, cárgala al 100 % justo antes de salir; el tope del 90 % es una estrategia de cuidado para uso frecuente, no una prohibición estricta."
     }
   ],
   "related": [
-    "/baterias-lifepo4-ciclos-y-vida-util/",
-    "/baterias-lifepo4-ciclos-y-vida-util/por-que-mi-estacion-de-1024wh-entrega-860wh-reales-medidor-bluetti-ac-eb/",
-    "/baterias-lifepo4-ciclos-y-vida-util/por-que-mi-estacion-de-1024wh-entrega-860wh-reales-medidor-anker-solix/",
-    "/baterias-lifepo4-ciclos-y-vida-util/por-que-mi-estacion-de-1024wh-entrega-860wh-reales-medidor-almacenamiento-6-meses/"
+    "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-uso-diario-ciclo-solar/",
+    "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-jackery-v2-plus/",
+    "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-anker-solix/",
+    "/baterias-lifepo4-ciclos-y-vida-util/profundidad-de-descarga-dod-por-que-no-bajar-siempre-a-0-uso-diario-ciclo-solar/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/profundidad-de-descarga-dod-por-que-no-bajar-siempre-a-0-camping-invierno.webp"
 }

@@ -4,144 +4,122 @@
   "path": "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-ecoflow-delta-river/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "error overload sobrecarga como reiniciar y evitarlo ecoflow delta river",
   "title": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en EcoFlow DELTA y RIVER)",
-  "seoTitle": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en EcoFlow DELTA y RIVER) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en EcoFlow DELTA y RIVER): Diagnóstico técnico paso a paso en ecoflow delta y river. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en EcoFlow DELTA y RIVER): Diagnóstico técnico paso a paso en ecoflow delta y river (Recuperación rápida y operación segura sin riesgos).",
-  "quickAnswer": "Respecto a Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en EcoFlow DELTA y RIVER), la clave práctica es Recuperación rápida y operación segura sin riesgos (Diagnóstico técnico paso a paso en ecoflow delta y river). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en EcoFlow DELTA y RIVER) | guiadeenergiaportatil.com",
+  "metaDescription": "Guía para resolver el error Overload en EcoFlow DELTA y RIVER: diferencias entre potencia nominal y X-Boost, pasos de reseteo seguro y prevención de picos.",
+  "excerpt": "Aprende qué dispara el error Overload en EcoFlow DELTA y RIVER, cómo funciona el límite X-Boost y los pasos exactos para resetear la salida AC con seguridad.",
+  "quickAnswer": "El error Overload en EcoFlow DELTA y RIVER ocurre cuando la carga supera la potencia continua del inversor (300W–1800W según modelo) o el pico de arranque de un motor no compatible con X-Boost. Desenchufa la carga, pulsa el botón AC para resetear y realiza un reinicio de 10 segundos si persiste.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-river-2-max",
-    "ecoflow-160w-solar-panel",
-    "cable-solar-mc4-xt60i"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Side-profile studio view highlighting pure sine wave AC outlets, USB-C PD 100W and 12V DC ports: portable LiFePO4 power station and foldable solar setup demonstrating error overload sobrecarga como reiniciar y evitarlo ecoflow delta river highlighting error overload sobrecarga como reiniciar y evitarlo ecoflow delta river, on a sunlit urban apartment balcony with a compact foldable solar panel, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Side-profile technical detail shot on 85mm prime lens: realistic scene illustrating 'Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en EcoFlow DELTA y RIVER)' (error overload sobrecarga como reiniciar y evitarlo ecoflow delta river) for guiadeenergiaportatil.com, featuring equipment in arctic white with warm stone-gray details, in a well-organized domestic utility area with natural plants nearby, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en EcoFlow DELTA y RIVER)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en EcoFlow DELTA y RIVER)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Diagnóstico técnico paso a paso en ecoflow delta y river** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Recuperación rápida y operación segura sin riesgos**)."
+      "text": "Enchufas un electrodoméstico exigente a tu **EcoFlow DELTA 2**, **DELTA 3 Plus** o a una **EcoFlow RIVER** compacta, el ventilador acelera un instante y la salida **AC** se apaga mostrando el icono de **Overload** o **Sobrecarga** en la pantalla. En los equipos EcoFlow, este bloqueo responde a tres umbrales distintos: la potencia continua del inversor, el pico de arranque transitorio y la activación o límite de la tecnología **X-Boost**."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en EcoFlow DELTA y RIVER)"
+      "text": "Diferencia entre potencia nominal, pico de arranque y modo X-Boost en EcoFlow"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Diagnóstico técnico paso a paso en ecoflow delta y river**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Recuperación rápida y operación segura sin riesgos",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Una **EcoFlow DELTA 2** o **DELTA 3 Plus** entrega **1800W** continuos en su inversor y alcanza **2700W** mediante **X-Boost**, una función que reduce el voltaje de salida (por ejemplo, de **120V** a ~**95V–105V**) para mantener funcionando cargas resistivas como planchas, cafeteras o secadores de pelo sin disparar la protección. Sin embargo, **X-Boost** no aumenta la potencia para motores de inducción sensibles al voltaje (compresores de aire grandes, microondas inverter o herramientas con electrónica de control): si conectas un equipo que exige más de **1800W** reales con **X-Boost** desactivado —o un motor cuyo pico supera la capacidad instantánea del inversor—, el relé **AC** corta por **Overload**. Si el problema ocurre mientras recargas con paneles, revisa si el equipo también presenta [lecturas en 0W durante carga solar](/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-carga-solar/) o cortes por [alta temperatura en climas calurosos](/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-alta-temperatura/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en EcoFlow DELTA y RIVER)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Familia EcoFlow",
+        "Potencia continua AC",
+        "Límite X-Boost / Pico",
+        "Cargas que disparan Overload sin X-Boost"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "RIVER 2 / RIVER 3 (compactas)",
+          "300W–600W según modelo",
+          "600W–1200W X-Boost",
+          "Cafeteras, secadores, hervidores o bombas de agua >600W"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "DELTA 2 (1024Wh)",
+          "1800W reales",
+          "2700W X-Boost",
+          "Dos aparatos resistivos sumando >1800W o compresores >1800W pico"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "DELTA 3 Plus (1024Wh)",
+          "1800W reales",
+          "3600W pico / X-Boost",
+          "Cortocircuito en regleta o carga inductiva con pico superior a 3600W"
         ]
-      ]
+      ],
+      "caption": "Límites de sobrecarga y comportamiento X-Boost en la gama EcoFlow"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en EcoFlow DELTA y RIVER)"
+      "text": "Cómo resetear el error Overload en EcoFlow sin dañar el inversor"
+    },
+    {
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "Cuando salta **Overload**, la salida **AC** queda bloqueada por seguridad aunque el resto de la pantalla siga encendida. No basta con desenchufar el aparato: debes liberar el estado de protección del inversor pulsando el botón **AC** (o realizando un reinicio completo si el icono persiste) y verificar en la app **EcoFlow** si la función **X-Boost** está activada o si conviene desactivarla para equipos con tarjetas electrónicas sensibles. Si quieres comparar cómo gestionan estos picos otras marcas, consulta la guía de [sobrecarga en Anker SOLIX](/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-anker-solix/) o el [hub de mantenimiento eléctrico](/mantenimiento-errores-y-seguridad-electrica/).",
+      "title": "Precaución con X-Boost en electrodomésticos electrónicos"
+    },
+    {
+      "type": "h2",
+      "text": "Secuencia exacta para limpiar la alerta Overload y prevenir nuevos cortes"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Desconecta todas las cargas de las tomas AC",
+          "text": "Retira inmediatamente el enchufe del electrodoméstico o regleta que provocó el disparo antes de tocar botones."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Diagnóstico técnico paso a paso en ecoflow delta y river, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Recuperación rápida y operación segura sin riesgos)."
+          "name": "Pulsa el botón de salida AC para reiniciar el inversor",
+          "text": "Presiona una vez el interruptor AC para apagar la salida; espera 5 segundos y vuelve a presionarlo hasta que desaparezca el icono Overload."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Haz un reinicio duro si el bloqueo persiste",
+          "text": "Mantén presionado el botón principal de encendido durante 10 segundos hasta que la pantalla se apague por completo, espera 30 segundos y vuelve a encender."
+        },
+        {
+          "name": "Ajusta X-Boost en la app EcoFlow según el tipo de carga",
+          "text": "Activa X-Boost solo para resistencias térmicas simples (hervidor, plancha) y desactívalo si conectas microondas, PC o herramientas electrónicas sensibles al voltaje."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
-    },
-    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Necesitas mayor capacidad de inversor para tus equipos o comprobar especificaciones de la EcoFlow DELTA 2 y DELTA 3 Plus? Consulta al Asesor IA del sitio o revisa disponibilidad actual en las tarjetas de Amazon integradas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en EcoFlow DELTA y RIVER)?",
-      "a": "El parámetro clave de referencia es Recuperación rápida y operación segura sin riesgos, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Por qué salta Overload en mi EcoFlow si X-Boost dice soportar hasta 2700W?",
+      "a": "X-Boost reduce ligeramente el voltaje de salida para alimentar resistencias de hasta 2700W en una DELTA 2, pero si conectas un motor o electrónica que no tolera la caída de tensión, el equipo exige más corriente y dispara Overload."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Cómo quito el mensaje Overload si el botón AC no responde?",
+      "a": "Sí. Desenchufa la carga, mantén presionado el botón de encendido principal durante 10 segundos para reiniciar el BMS y el inversor, espera 30 segundos y vuelve a encender la salida AC."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Cómo evito que vuelva a saltar Overload al usar varios equipos a la vez?",
+      "a": "Enciende primero el aparato de mayor consumo (como una cafetera o taladro) antes de conectar cargas secundarias, o distribuye las tareas en turnos para no superar los 1800W continuos de la serie DELTA."
     }
   ],
   "related": [
-    "/mantenimiento-errores-y-seguridad-electrica/",
-    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-jackery-explorer/",
-    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-bluetti-ac-eb/",
-    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-anker-solix/"
+    "/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-carga-solar/",
+    "/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-alta-temperatura/",
+    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-anker-solix/",
+    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-carga-solar/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/error-overload-sobrecarga-como-reiniciar-y-evitarlo-ecoflow-delta-river.webp"
 }

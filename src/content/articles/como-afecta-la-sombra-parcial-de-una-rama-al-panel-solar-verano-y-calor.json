@@ -4,144 +4,96 @@
   "path": "/compatibilidad-solar-mppt-y-carga/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-verano-y-calor/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como afecta la sombra parcial de una rama al panel solar verano y calor",
   "title": "Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Verano a +35 °C)",
-  "seoTitle": "Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Verano a +35 °C) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Verano a +35 °C): Análisis MPPT aplicado en verano a +35 °c. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Verano a +35 °C): Análisis MPPT aplicado en verano a +35 °c (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Verano a +35 °C), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado en verano a +35 °c). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Verano a +35 °C) | guiadeenergiaportatil.com",
+  "metaDescription": "Cómo afecta la sombra parcial en verano a +35 °C a tu panel solar: caída de voltaje por calor, puntos calientes y consejos de ventilación.",
+  "excerpt": "En verano a +35 °C, el calor reduce el voltaje Vmp del panel y una sombra parcial puede desplomarlo bajo el mínimo del MPPT y crear puntos calientes. Aprende a evitarlo.",
+  "quickAnswer": "A +35 °C ambientales, las celdas superan los 65 °C y pierden hasta un 18 % de su voltaje Vmp. Si una sombra parcial activa un diodo bypass en ese estado, la tensión puede caer por debajo del arranque del MPPT y generar puntos calientes de más de 85 °C. Ventila el panel y resguarda la estación.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-220w-bifacial-solar",
-    "ecoflow-delta-2",
-    "cable-solar-mc4-xt60i"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Over-the-shoulder lifestyle photograph connecting a portable fridge or Wi-Fi router: portable LiFePO4 power station and foldable solar setup demonstrating como afecta la sombra parcial de una rama al panel solar verano y calor highlighting como afecta la sombra parcial de una rama al panel solar verano y calor, in a cozy family living room next to a floor lamp and charging cables, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Low-angle dramatic hero perspective with soft background bokeh on 35mm lens: realistic scene illustrating 'Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Verano a +35 °C)' (como afecta la sombra parcial de una rama al panel solar verano y calor) for guiadeenergiaportatil.com, featuring equipment in sleek titanium silver with carbon-gray texture, in a bright family home interior with clean architectural lines, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Verano a +35 °C)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Verano a +35 °C)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado en verano a +35 °c** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "Bajo el sol abrasador de verano a **+35 °C** ambientales, la superficie negra de un panel portátil supera fácilmente los **60 °C–65 °C**. Si en ese momento la sombra de una rama o de una silla de playa cae sobre dos celdas de la esquina, ocurre un doble golpe técnico: el calor extremo ya ha recortado el voltaje de trabajo (**Vmp**) del panel y la sombra corta la corriente restante, dejando a tu estación con apenas un hilo de carga."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Verano a +35 °C)"
+      "text": "Cómo interactúan el calor extremo (+35 °C) y la sombra parcial en el voltaje"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado en verano a +35 °c**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
+      "text": "Las celdas de silicio pierden aproximadamente **0.35 % a 0.45 %** de voltaje por cada grado Celsius por encima de los **25 °C** estándar de laboratorio. A **65 °C** de temperatura de celda, un panel de **18V Vmp** cae a unos **15V–15.5V**. Si en ese preciso instante una sombra parcial activa un diodo bypass y recorta otros **5V–6V**, el voltaje resultante (**9V–10V**) cae por debajo del mínimo de encendido de muchas estaciones portátiles. Revisa los fundamentos de estos rangos de tensión en nuestro [hub de compatibilidad solar MPPT y carga](/compatibilidad-solar-mppt-y-carga/)."
+    },
+    {
+      "type": "h2",
+      "text": "El peligro real de los puntos calientes (hot spots) a más de 35 °C"
+    },
+    {
+      "type": "p",
+      "text": "Cuando una celda queda a la sombra mientras el resto del panel está a **65 °C** recibiendo **1000 W/m²** de irradiancia, esa celda sombreada bloquea la corriente y absorbe energía eléctrica convirtiéndola en calor extremo, pudiendo superar los **85 °C–95 °C** en ese punto exacto. En paneles portátiles apoyados directamente sobre asfalto o capós calientes, la falta de ventilación trasera agrava el problema y acorta la vida útil del laminado. Puedes contrastar este escenario térmico con lo que ocurre en [estaciones de 145V–150V en días nublados](/compatibilidad-solar-mppt-y-carga/cuanta-energia-genera-un-panel-portatil-en-dia-nublado-estaciones-limite-150v/)."
     },
     {
       "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "variant": "aviso",
+      "text": "Protege la estación del calor directo",
+      "title": "Mantén la estación a la sombra y el panel ventilado"
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Medidas prácticas para evitar caídas térmicas y sombras en verano"
     },
     {
-      "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Verano a +35 °C)",
-      "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
-      ],
-      "rows": [
-        [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
-        ],
-        [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
-        ],
-        [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Verano a +35 °C)"
+      "type": "p",
+      "text": "En jornadas de calor intenso, ventilar la parte trasera del panel y evitar sombras parciales es clave para sostener una carga rápida y segura:"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Despega el panel del suelo caliente",
+          "text": "Usa siempre los caballetes traseros o colócalo sobre césped en lugar de asfalto o arena ardiente para permitir que circule aire por detrás y baje **5 °C–10 °C** la temperatura de celda."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado en verano a +35 °c, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
+          "name": "Usa un cable extensor para resguardar la estación",
+          "text": "Deja tu **DELTA 2**, **AC180** o **Jackery** bajo la sombra de un toldo o dentro del vehículo ventilado; por encima de **45 °C** internos, el BMS limita o corta la carga por seguridad."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Vigila sombras en instalaciones fijas de techo",
+          "text": "Si viajas en furgoneta, consulta también cómo afecta la sombra en [instalación fija de camper bajo días nublados](/compatibilidad-solar-mppt-y-carga/cuanta-energia-genera-un-panel-portatil-en-dia-nublado-camper-y-techo/)."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
-    },
-    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Explora paneles solares con laminado ETFE resistente a altas temperaturas y cables de extensión **MC4** en las tarjetas de Amazon de esta página o consulta al Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Verano a +35 °C)?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿El calor de verano hace que la sombra parcial afecte más a mi estación portátil?",
+      "a": "Sí, al superar los 60 °C en la superficie del panel, el voltaje Vmp cae entre un 12 % y un 18 %. Si además hay sombra parcial, el voltaje puede bajar tanto que la estación corta la carga."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Cómo puedo bajar la temperatura de mi panel portátil sin perder sol?",
+      "a": "Nunca tapes el panel por completo para enfriarlo, simplemente levántalo con sus patas traseras sobre una superficie que no refleje calor extremo como asfalto negro, permitiendo ventilación por detrás."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Cómo prevengo los puntos calientes en paneles portátiles durante el verano?",
+      "a": "Asegúrate de que ninguna hoja o rama tape celdas durante las horas pico de sol (11:00 a 16:00) y evita apoyar objetos sobre el panel mientras está conectado."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/como-funciona-panel-bifacial-en-arena-concreto-y-cesped-paneles-100w/",
-    "/compatibilidad-solar-mppt-y-carga/como-funciona-panel-bifacial-en-arena-concreto-y-cesped-paneles-200w/",
-    "/compatibilidad-solar-mppt-y-carga/como-funciona-panel-bifacial-en-arena-concreto-y-cesped-paneles-400w/"
+    "/compatibilidad-solar-mppt-y-carga/como-combinar-paneles-de-distinta-potencia-o-marca-sin-perdidas-balcon-departamento/",
+    "/compatibilidad-solar-mppt-y-carga/cuanta-energia-genera-un-panel-portatil-en-dia-nublado-estaciones-limite-150v/",
+    "/compatibilidad-solar-mppt-y-carga/cuanta-energia-genera-un-panel-portatil-en-dia-nublado-paneles-400w/",
+    "/compatibilidad-solar-mppt-y-carga/cuanta-energia-genera-un-panel-portatil-en-dia-nublado-camper-y-techo/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-verano-y-calor.webp"
 }

@@ -4,144 +4,122 @@
   "path": "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-jackery-explorer/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "error overload sobrecarga como reiniciar y evitarlo jackery explorer",
   "title": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Jackery Explorer)",
-  "seoTitle": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Jackery Explorer) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Jackery Explorer): Diagnóstico técnico paso a paso en jackery explorer. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Jackery Explorer): Diagnóstico técnico paso a paso en jackery explorer (Recuperación rápida y operación segura sin riesgos).",
-  "quickAnswer": "Respecto a Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Jackery Explorer), la clave práctica es Recuperación rápida y operación segura sin riesgos (Diagnóstico técnico paso a paso en jackery explorer). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Jackery Explorer) | guiadeenergiaportatil.com",
+  "metaDescription": "Soluciona el error Overload en Jackery Explorer: límites de 1500W/2000W continuos vs pico Surge, protección en puerto 12V y pasos para resetear el inversor.",
+  "excerpt": "Descubre por qué aparece Overload en tu Jackery Explorer (1000 v2, 1000 Plus y compactas), cuánto dura el pico Surge y cómo resetear la salida AC o DC en cuatro pasos.",
+  "quickAnswer": "En Jackery Explorer, el error Overload salta cuando la carga sostenida supera la potencia continua del inversor (300W a 2000W según modelo) o el pico de arranque excede el límite Surge. Desenchufa el equipo, apaga el botón AC/DC, realiza un reinicio de 5–10 segundos si persiste y reconecta de forma escalonada.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "jackery-explorer-1000-v2",
-    "jackery-solarsaga-200w",
-    "cable-mc4-dc7909-dc8020"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Low-angle outdoor photograph looking across monocrystalline solar panels toward the station LCD: portable LiFePO4 power station and foldable solar setup demonstrating error overload sobrecarga como reiniciar y evitarlo jackery explorer highlighting error overload sobrecarga como reiniciar y evitarlo jackery explorer, inside a spacious SUV overland trunk next to a 12V compressor portable fridge, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Close-up ergonomic grip and control panel perspective in crisp daylight: realistic scene illustrating 'Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Jackery Explorer)' (error overload sobrecarga como reiniciar y evitarlo jackery explorer) for guiadeenergiaportatil.com, featuring equipment in arctic white with warm stone-gray details, in a well-organized domestic utility area with natural plants nearby, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Jackery Explorer)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Jackery Explorer)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Diagnóstico técnico paso a paso en jackery explorer** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Recuperación rápida y operación segura sin riesgos**)."
+      "text": "Estás usando tu **Jackery Explorer** en casa o en ruta, conectas una cafetera, microondas o herramienta portátil y de golpe el display muestra el código de **Overload** (o el icono de advertencia **F4/F6** según generación) cortando la energía de las tomas **AC**. En las estaciones Jackery, la tolerancia a picos transitorios es alta, pero cuando la demanda sostenida rebasa el techo del inversor de onda sinusoidal pura, la protección electrónica actúa en milisegundos."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Jackery Explorer)"
+      "text": "Potencia continua frente a pico de arranque en la serie Jackery Explorer"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Diagnóstico técnico paso a paso en jackery explorer**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Recuperación rápida y operación segura sin riesgos",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "En modelos de referencia como la **Jackery Explorer 1000 v2**, el inversor entrega **1500W** continuos con un pico de arranque (**Surge**) de **3000W** durante apenas fracciones de segundo; por su parte, la **Jackery Explorer 1000 Plus** sube a **2000W** continuos (**4000W** pico). El error **Overload** aparece cuando un electrodoméstico mantiene una demanda superior a **1500W** (por ejemplo, un calefactor de **1600W** o una freidora de aire) durante más de un par de segundos, o cuando un compresor envejecido exige una corriente de arranque que supera incluso el margen de pico. También puede activarse si sumas cargas en el puerto **AC** y el puerto **12V** simultáneamente acercándote al límite térmico del inversor. Si este bloqueo te ocurre durante un apagón doméstico, te ayudará revisar la guía de [sobrecarga durante cortes de luz en casa](/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-cortes-de-luz-hogar/) y nuestra comparativa con [errores Overload en EcoFlow DELTA y RIVER](/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-ecoflow-delta-river/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Jackery Explorer)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Modelo Jackery Explorer",
+        "Salida AC continua",
+        "Pico máximo (Surge)",
+        "Escenario típico de Overload"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Explorer 300 Plus / 500",
+          "300W / 500W",
+          "600W / 1000W",
+          "Secadores de viaje, cafeteras de cápsulas o planchas pequeñas"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Explorer 1000 v2 (1070Wh)",
+          "1500W",
+          "3000W",
+          "Hervidores de 1800W, freidoras de aire o dos cargas medias juntas"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Explorer 1000 Plus (1264Wh)",
+          "2000W",
+          "4000W",
+          "Herramientas de corte pesadas o uso simultáneo de microondas + hervidor"
         ]
-      ]
+      ],
+      "caption": "Especificaciones de inversor y disparo de sobrecarga en Jackery Explorer"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Jackery Explorer)"
+      "text": "Diferencia entre Overload en AC y protección en el puerto DC 12V"
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "No todas las sobrecargas en Jackery provienen de los enchufes de pared **AC**: la toma de encendedor de **12V/10A** (**120W** máx.) y los puertos **USB-C PD** de **100W** también cuentan con protección independiente. Si conectas un compresor de neumáticos de **150W** al puerto de **12V**, la salida **DC** se cortará de inmediato sin apagar necesariamente el resto de la pantalla. Ante cualquier duda sobre la arquitectura eléctrica o si el fallo aparece durante la [carga en vehículo](/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-carga-vehiculo/), revisa también el [hub de mantenimiento eléctrico](/mantenimiento-errores-y-seguridad-electrica/).",
+      "title": "Verifica la etiqueta en vatios (W) antes de enchufar"
+    },
+    {
+      "type": "h2",
+      "text": "Cómo resetear el error Overload en Jackery Explorer paso a paso"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Desenchufa el dispositivo causante de la sobrecarga",
+          "text": "Retira el cable del aparato de la toma AC o del puerto 12V DC inmediatamente."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Diagnóstico técnico paso a paso en jackery explorer, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Recuperación rápida y operación segura sin riesgos)."
+          "name": "Apaga el botón del bloque afectado (AC o DC)",
+          "text": "Pulsa el interruptor verde o gris del módulo AC/DC para apagar la salida y borrar la alarma en pantalla."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Ejecuta un reinicio del sistema si el código continúa",
+          "text": "Mantén pulsado el botón de encendido principal (POWER) durante 5–10 segundos, deja reposar la unidad 30 segundos y enciéndela de nuevo sin cargas conectadas."
+        },
+        {
+          "name": "Reactiva la salida AC y conecta cargas escalonadas",
+          "text": "Enciende la salida AC en vacío y conecta primero el equipo con mayor pico de arranque antes de sumar accesorios menores."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
-    },
-    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Tu equipo exige más de 1500W y necesitas evaluar el salto a una Jackery Explorer 1000 Plus de 2000W? Consulta al Asesor IA del sitio o revisa disponibilidad actual en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Jackery Explorer)?",
-      "a": "El parámetro clave de referencia es Recuperación rápida y operación segura sin riesgos, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Por qué mi Jackery Explorer 1000 v2 corta a los pocos segundos con un aparato de 1700W si anuncia 3000W pico?",
+      "a": "El pico Surge (por ejemplo, 3000W en la Explorer 1000 v2) solo dura entre 1 y 2 segundos para arrancar un motor. Si un aparato pide más de 1500W de forma continua, el inversor corta por Overload."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Cómo hago un reset completo en una Jackery Explorer tras una sobrecarga?",
+      "a": "Desconecta todas las cargas, mantén presionado el botón principal de encendido unos 5 a 10 segundos hasta apagar por completo el display, espera 30 segundos y vuelve a encender antes de activar AC."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿El puerto de 12V de Jackery también puede dar error de sobrecarga?",
+      "a": "Sí. La toma de 12V tiene un límite de 10A (120W). Un inflador de llantas o cafetera de 12V que supere los 120W disparará el corte de corriente en el módulo DC."
     }
   ],
   "related": [
-    "/mantenimiento-errores-y-seguridad-electrica/",
-    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-bluetti-ac-eb/",
-    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-anker-solix/",
-    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-cortes-de-luz-hogar/"
+    "/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-carga-vehiculo/",
+    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-ecoflow-delta-river/",
+    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-cortes-de-luz-hogar/",
+    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-carga-vehiculo/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/error-overload-sobrecarga-como-reiniciar-y-evitarlo-jackery-explorer.webp"
 }

@@ -4,144 +4,126 @@
   "path": "/cortes-de-luz-y-respaldo-en-casa/dejar-estacion-enchufada-siempre-como-ups-degrada-bateria-apagon-12-horas/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "dejar estacion enchufada siempre como ups degrada bateria apagon 12 horas",
   "title": "¿Se Degrada la Batería LiFePO4 si Dejas la Estación Siempre Enchufada en Modo UPS? (en Cortes Nocturnos de 12 Horas)",
-  "seoTitle": "¿Se Degrada la Batería LiFePO4 si Dejas la Estación Siempre Enchufada en Modo UPS? (en Cortes Nocturnos de 12 Horas) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre ¿Se Degrada la Batería LiFePO4 si Dejas la Estación Siempre Enchufada en Modo UPS? (en Cortes Nocturnos de 12 Horas): Protocolo técnico práctico para en cortes nocturnos de 12 horas. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre ¿Se Degrada la Batería LiFePO4 si Dejas la Estación Siempre Enchufada en Modo UPS? (en Cortes Nocturnos de 12 Horas): Protocolo técnico práctico para en cortes nocturnos de 12 horas (Autonomía segura en interiores sin humos ni ruido).",
-  "quickAnswer": "Respecto a ¿Se Degrada la Batería LiFePO4 si Dejas la Estación Siempre Enchufada en Modo UPS? (en Cortes Nocturnos de 12 Horas), la clave práctica es Autonomía segura en interiores sin humos ni ruido (Protocolo técnico práctico para en cortes nocturnos de 12 horas). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "¿Se Degrada la Batería LiFePO4 si Dejas la Estación Siempre Enchufada en Modo UPS? (en Cortes Nocturnos de 12 Horas) | guiadeenergiaportatil.com",
+  "metaDescription": "¿Se degrada la batería LiFePO4 en modo UPS ante cortes nocturnos de 12 horas? Descubre cómo cuidar el BMS y la temperatura en recargas.",
+  "excerpt": "Analizamos si el modo UPS degrada baterías LiFePO4 en cortes nocturnos de 12 horas, cómo evitar la deriva del BMS y regular la recarga AC.",
+  "quickAnswer": "Dejar la estación enchufada como UPS para cortes nocturnos de 12 horas no daña las celdas LiFePO4, ya que el modo bypass evita el ciclado continuo. El cuidado clave es bajar la potencia de recarga AC en la app a 500W–600W para evitar calor excesivo al volver la luz y calibrar el BMS cada mes o dos meses.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Low-angle outdoor photograph looking across monocrystalline solar panels toward the station LCD: portable LiFePO4 power station and foldable solar setup demonstrating dejar estacion enchufada siempre como ups degrada bateria apagon 12 horas highlighting dejar estacion enchufada siempre como ups degrada bateria apagon 12 horas, on a neat workshop bench beside a digital wattmeter and 10AWG MC4 cables, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Close-up ergonomic grip and control panel perspective in crisp daylight: realistic scene illustrating '¿Se Degrada la Batería LiFePO4 si Dejas la Estación Siempre Enchufada en Modo UPS? (en Cortes Nocturnos de 12 Horas)' (dejar estacion enchufada siempre como ups degrada bateria apagon 12 horas) for guiadeenergiaportatil.com, featuring equipment in graphite gray with subtle amber indicator details, in a clean modern garage or studio corner with slate flooring, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "¿Se Degrada la Batería LiFePO4 si Dejas la Estación Siempre Enchufada en Modo UPS? (en Cortes Nocturnos de 12 Horas)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **¿Se Degrada la Batería LiFePO4 si Dejas la Estación Siempre Enchufada en Modo UPS? (en Cortes Nocturnos de 12 Horas)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Protocolo técnico práctico para en cortes nocturnos de 12 horas** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Autonomía segura en interiores sin humos ni ruido**)."
+      "text": "Cuando los apagones ocurren de noche y se extienden **12 horas**, dejar la estación siempre enchufada como **UPS** implica un patrón distinto al de los microcortes: descarga profunda durante toda la madrugada y recarga rápida automática al amanecer. Entender cómo gestiona el **BMS** (sistema de gestión de batería) ese ciclo repetido evita sorpresas en la autonomía real."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: ¿Se Degrada la Batería LiFePO4 si Dejas la Estación Siempre Enchufada en Modo UPS? (en Cortes Nocturnos de 12 Horas)"
+      "text": "Qué ocurre en las celdas LiFePO4 entre la descarga nocturna y la recarga matutina"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Protocolo técnico práctico para en cortes nocturnos de 12 horas**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Autonomía segura en interiores sin humos ni ruido",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
-    },
-    {
-      "type": "table",
-      "caption": "Guía técnica comparativa aplicada a ¿Se Degrada la Batería LiFePO4 si Dejas la Estación Siempre Enchufada en Modo UPS? (en Cortes Nocturnos de 12 Horas)",
-      "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
-      ],
-      "rows": [
-        [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
-        ],
-        [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
-        ],
-        [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: ¿Se Degrada la Batería LiFePO4 si Dejas la Estación Siempre Enchufada en Modo UPS? (en Cortes Nocturnos de 12 Horas)"
+      "text": "Mientras hay suministro eléctrico durante el día, el modo **bypass** mantiene la batería en reposo. Al caer la noche y cortarse la luz, la estación asume la carga durante **12 horas** (por ejemplo, una nevera o un equipo de climatización leve/CPAP), consumiendo entre el **50 % y 85 %** de una unidad de **1024Wh a 1152Wh**. El momento de mayor exigencia térmica no es la noche, sino cuando vuelve la electricidad y el cargador interno dispara **1000W a 1440W** para reponerla en una hora. Revisa también nuestro [hub de respaldo eléctrico en casa](/cortes-de-luz-y-respaldo-en-casa/) y qué cambia en [emergencias de 48 a 72 horas](/cortes-de-luz-y-respaldo-en-casa/dejar-estacion-enchufada-siempre-como-ups-degrada-bateria-apagon-48-72-horas/)."
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Descarga controlada hasta el 10 %–15 %",
+          "text": "Una vez al mes, desconecta la estación de la pared y úsala con cargas normales hasta bajar al 10 % o 15 %."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Protocolo técnico práctico para en cortes nocturnos de 12 horas, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Autonomía segura en interiores sin humos ni ruido)."
+          "name": "Reposo de 30 minutos",
+          "text": "Deja que las celdas estabilicen su temperatura y voltaje interno antes de iniciar la recarga completa."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Carga continua al 100 %",
+          "text": "Vuelve a enchufarla hasta que el indicador marque 100 % y el consumo de entrada caiga a 0 W para resetear el contador del BMS."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Deriva del BMS y control de temperatura en recargas automáticas"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "p",
+      "text": "En estaciones que pasan semanas enchufadas al **100 %** esperando cortes nocturnos, el algoritmo que estima el porcentaje restante puede descalibrarse: la pantalla muestra **100 %**, pero la batería real está al **88 %** o se apaga repentinamente al llegar al **15 %**. En química **LiFePO4**, cuya curva de voltaje es muy plana entre el **20 % y 80 %**, el **BMS** necesita ver ciclos completos ocasionales para recalibrar. Además, si la luz vuelve en mitad de la noche, limita desde la app la potencia de carga AC a **400W–600W** para que el ventilador no te despierte y la batería cargue más fría. Puedes comparar este ajuste con el uso en [home office y reuniones en vivo](/cortes-de-luz-y-respaldo-en-casa/dejar-estacion-enchufada-siempre-como-ups-degrada-bateria-oficina-remota/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Fase del ciclo UPS",
+        "Estado de las celdas LiFePO4",
+        "Riesgo de degradación",
+        "Acción recomendada"
+      ],
+      "rows": [
+        [
+          "Espera diurna conectada (Bypass)",
+          "En reposo al 90–100 %",
+          "Bajo (salvo calor >30 °C)",
+          "Mantener ventilación libre en rejillas"
+        ],
+        [
+          "Apagón nocturno de 12 horas",
+          "Descarga moderada (0.1C a 0.2C)",
+          "Muy bajo",
+          "Apagar salidas AC si solo usas DC/CPAP"
+        ],
+        [
+          "Restablecimiento AC automático",
+          "Recarga turbo (hasta 1440W)",
+          "Moderado por calor si es diaria",
+          "Bajar carga AC a 500W–600W en app"
+        ]
+      ],
+      "caption": "Comportamiento térmico y de BMS en uso UPS para cortes nocturnos de 12 horas"
+    },
+    {
+      "type": "h2",
+      "text": "¿Conviene complementar con carga solar en cortes repetidos?"
+    },
+    {
+      "type": "p",
+      "text": "Si los cortes nocturnos de **12 horas** se repiten varias veces por semana, apoyar la recarga matutina con energía fotovoltaica reduce el estrés de la electrónica AC y te da independencia si la red tarda en volver. Revisa cómo posicionar paneles en espacios reducidos en nuestra guía de [paneles solares plegables en balcón o ventana para cortes de 4 horas](/cortes-de-luz-y-respaldo-en-casa/donde-colocar-paneles-solares-departamento-balcon-ventana-apagon-4-horas/). Modelos como **EcoFlow DELTA 3 Plus** o **Jackery Explorer 1000 v2** están diseñados para soportar este uso híbrido durante miles de noches."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Si tu estación permanece enchufada como UPS semanas enteras sin descargarse, el BMS pierde precisión para calcular el porcentaje real. Realizar un ciclo completo hasta el 10 %–15 % cada mes o dos meses evita apagones imprevistos en plena noche.",
+      "title": "Evita la deriva del indicador SoC en modo UPS"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Consulta las tarjetas de Amazon integradas para ver especificaciones y disponibilidad, o usa el Asesor IA para calcular tu autonomía nocturna."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor ¿Se Degrada la Batería LiFePO4 si Dejas la Estación Siempre Enchufada en Modo UPS? (en Cortes Nocturnos de 12 Horas)?",
-      "a": "El parámetro clave de referencia es Autonomía segura en interiores sin humos ni ruido, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Cuánta energía consume una estación enchufada todo el día en modo UPS?",
+      "a": "Aproximadamente el 1 % al 2 % de su capacidad si está en bypass al 100 % sin descargar. Cuando el equipo está en reposo, el circuito mantiene la batería cargada con pulsos mínimos o la deja en espera hasta que cae el voltaje por debajo del umbral de recarga."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Debo reducir la velocidad de carga AC en la aplicación?",
+      "a": "No es necesario, pero sí recomendable si los apagones ocurren con frecuencia. Cargar a 500W–600W tarda unas dos horas en lugar de una, pero genera mucho menos calor interno y silencio total en el dormitorio."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Por qué recomiendan descargar la estación cada 1 o 2 meses?",
+      "a": "Porque la curva de voltaje del LiFePO4 es muy plana y, sin descargas periódicas, el sensor pierde referencia exacta del 0 % y 100 %, pudiendo apagarse antes de llegar al 0 % marcado en pantalla."
     }
   ],
   "related": [
-    "/cortes-de-luz-y-respaldo-en-casa/",
-    "/cortes-de-luz-y-respaldo-en-casa/dejar-estacion-enchufada-siempre-como-ups-degrada-bateria-tormentas-huracanes/",
-    "/cortes-de-luz-y-respaldo-en-casa/dejar-estacion-enchufada-siempre-como-ups-degrada-bateria-zona-cortes-frecuentes/",
-    "/cortes-de-luz-y-respaldo-en-casa/donde-colocar-paneles-solares-departamento-balcon-ventana-apagon-4-horas/"
+    "/cortes-de-luz-y-respaldo-en-casa/dejar-estacion-enchufada-siempre-como-ups-degrada-bateria-apagon-48-72-horas/",
+    "/cortes-de-luz-y-respaldo-en-casa/dejar-estacion-enchufada-siempre-como-ups-degrada-bateria-oficina-remota/",
+    "/cortes-de-luz-y-respaldo-en-casa/donde-colocar-paneles-solares-departamento-balcon-ventana-apagon-4-horas/",
+    "/cortes-de-luz-y-respaldo-en-casa/donde-colocar-paneles-solares-departamento-balcon-ventana-apagon-48-72-horas/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/dejar-estacion-enchufada-siempre-como-ups-degrada-bateria-apagon-12-horas.webp"
 }

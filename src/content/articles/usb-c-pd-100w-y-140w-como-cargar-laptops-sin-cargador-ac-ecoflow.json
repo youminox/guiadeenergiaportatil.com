@@ -4,144 +4,126 @@
   "path": "/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-ecoflow/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "usb c pd 100w y 140w como cargar laptops sin cargador ac ecoflow",
   "title": "USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en EcoFlow)",
-  "seoTitle": "USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en EcoFlow) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en EcoFlow): Compatibilidad eléctrica y de conectores en ecoflow. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en EcoFlow): Compatibilidad eléctrica y de conectores en ecoflow (Conexión limpia sin cuellos de botella ni pérdida térmica).",
-  "quickAnswer": "Respecto a USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en EcoFlow), la clave práctica es Conexión limpia sin cuellos de botella ni pérdida térmica (Compatibilidad eléctrica y de conectores en ecoflow). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en EcoFlow) | guiadeenergiaportatil.com",
+  "metaDescription": "Carga tu laptop a 100W sin el inversor AC en EcoFlow DELTA 2 y DELTA 3 Plus. Descubre qué cable E-Marker necesitas para evitar el límite de 60W.",
+  "excerpt": "Aprende a cargar tu laptop a 100W reales desde una EcoFlow DELTA 2 o DELTA 3 Plus por USB-C PD sin encender el inversor AC, y qué cable E-Marker exige el protocolo.",
+  "quickAnswer": "Para cargar una laptop sin el cargador AC en una EcoFlow DELTA 2 o DELTA 3 Plus, conecta un cable USB-C certificado con chip E-Marker de 5A (100W o 240W EPR) directamente al puerto USB-C PD de 100W y mantén apagado el inversor AC. Así evitas pérdidas de conversión del 15 %–22 % y logras perfiles estables de 20V/5A.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "ecoflow-220w-bifacial-solar",
-    "cable-solar-mc4-xt60i"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): portable LiFePO4 power station and foldable solar setup demonstrating usb c pd 100w y 140w como cargar laptops sin cargador ac ecoflow highlighting usb c pd 100w y 140w como cargar laptops sin cargador ac ecoflow, on a sunlit urban apartment balcony with a compact foldable solar panel, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Side-profile technical detail shot on 85mm prime lens: realistic scene illustrating 'USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en EcoFlow)' (usb c pd 100w y 140w como cargar laptops sin cargador ac ecoflow) for guiadeenergiaportatil.com, featuring equipment in sleek titanium silver with carbon-gray texture, in a well-organized domestic utility area with natural plants nearby, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en EcoFlow)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en EcoFlow)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Compatibilidad eléctrica y de conectores en ecoflow** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conexión limpia sin cuellos de botella ni pérdida térmica**)."
+      "text": "Conectar el cargador de pared de tu laptop a una toma AC de tu estación portátil parece lo más obvio, pero desperdicia entre un **15 % y un 22 %** de la batería solo por encender el inversor de corriente alterna. En una **EcoFlow DELTA 2** (**1024Wh**) o **EcoFlow DELTA 3 Plus**, usar directamente los puertos **USB-C PD de 100W** elimina esa doble conversión y apaga el zumbido del ventilador mientras trabajas."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en EcoFlow)"
+      "text": "Cómo negocia EcoFlow los 100W por USB-C frente al inversor AC"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Compatibilidad eléctrica y de conectores en ecoflow**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conexión limpia sin cuellos de botella ni pérdida térmica",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "Tanto la **EcoFlow DELTA 2** como la **DELTA 3 Plus** integran dos puertos USB-C capaces de entregar hasta **100W** cada uno mediante el protocolo **USB Power Delivery (PD 3.0)** en perfil de **20V a 5A**. Si enchufas el adaptador AC original de tu portátil a la salida de 120V de la estación, la batería LiFePO4 de corriente continua pasa por el inversor para convertirse en alterna y luego el ladrillo del cargador vuelve a transformarla en continua. Al usar el puerto USB-C directo, la ruta es **DC-a-DC** pura, manteniendo el consumo en reposo cerca de cero y estirando la autonomía real de una laptop exigente alrededor de **14 a 16 horas** en lugar de 11. Puedes revisar más detalles sobre voltajes y pérdidas en nuestro [hub de conectores, cables, inversores y voltaje](/conectores-cables-inversores-y-voltaje/)."
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Chip E-Marker: por qué un cable común limita tu carga a 60W"
+    },
+    {
+      "type": "p",
+      "text": "El error más frecuente al abandonar el cargador AC es reutilizar el cable USB-C de un teléfono. Sin un microcontrolador **E-Marker** integrado en el conector, el protocolo USB-PD bloquea la corriente en **3A (60W máximo a 20V)** por seguridad térmica. Si tu MacBook Pro, ThinkPad o estación móvil demanda **100W** o **140W** (**PD 3.1 EPR** a **28V/5A**), necesitas obligatoriamente un cable certificado para **5A**. Aunque la DELTA 2 entrega un tope de **100W** por puerto, elegir un cable **E-Marker de 240W (PD 3.1)** te garantiza compatibilidad futura con cargadores de **140W** y menor caída de tensión por resistencia interna."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en EcoFlow)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Tipo de cable USB-C",
+        "Chip E-Marker",
+        "Corriente máxima",
+        "Potencia real en EcoFlow (20V)"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Cable estándar 3A",
+          "No incluye",
+          "3A",
+          "60W (20V / 3A)"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Cable PD 100W (5A)",
+          "Sí (100W)",
+          "5A",
+          "100W (20V / 5A)"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Cable PD 3.1 EPR 240W",
+          "Sí (240W)",
+          "5A (hasta 48V)",
+          "100W en puerto EcoFlow / 140W en cargador PD 3.1"
         ]
-      ]
+      ],
+      "caption": "Comparativa de cables USB-C PD en puertos EcoFlow"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en EcoFlow)"
+      "text": "Pasos para configurar la carga directa sin activar el inversor AC"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Apaga el botón AC de la EcoFlow",
+          "text": "Verifica en la pantalla LCD o en la app de EcoFlow que la salida de corriente alterna esté desactivada; así evitas el consumo fantasma del inversor de 1800W."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Compatibilidad eléctrica y de conectores en ecoflow, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conexión limpia sin cuellos de botella ni pérdida térmica)."
+          "name": "Conecta un cable E-Marker de 100W o 240W",
+          "text": "Inserta el cable certificado de 5A en cualquiera de los dos puertos USB-C superiores y verifica en la pantalla que la potencia de salida suba progresivamente entre 65W y 100W."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Revisa el perfil de energía en tu laptop",
+          "text": "Si usas una laptop gamer de 140W–180W, activa el modo equilibrado o de batería para que no exceda los 100W del puerto USB-C y mantenga la carga estable."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "type": "p",
+      "text": "Si viajas con una estación EcoFlow adquirida en Amazon EE. UU. hacia un país con red de 220V, el puerto USB-C PD funciona exactamente igual en cualquier lugar del mundo. Consulta nuestras guías sobre [cargar una estación 110V con paneles solares](/conectores-cables-inversores-y-voltaje/como-usar-estacion-110v-amazon-eeuu-en-red-220v-paneles-solares/) o [desde el alternador del vehículo](/conectores-cables-inversores-y-voltaje/como-usar-estacion-110v-amazon-eeuu-en-red-220v-carga-vehiculo/) para recargar tu DELTA sin transformadores."
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "callout",
+      "variant": "tip",
+      "text": "En modelos como la EcoFlow DELTA 2 o DELTA 3 Plus, los dos puertos USB-C de 100W comparten la etapa DC interna. Si conectas dos laptops exigentes a la vez, verifica en la app que no superen el límite térmico en climas cálidos y mantén longitudes de cable de 1 a 1.5 metros para minimizar la caída de voltaje.",
+      "title": "Dato clave sobre longitud de cable y temperatura"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Quieres calcular cuántas horas exactas rendirá tu laptop con una EcoFlow DELTA 2 o DELTA 3 Plus? Usa el Asesor IA de guiadeenergiaportatil.com o revisa el stock y disponibilidad actual de estaciones y cables E-Marker en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en EcoFlow)?",
-      "a": "El parámetro clave de referencia es Conexión limpia sin cuellos de botella ni pérdida térmica, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿La EcoFlow DELTA 2 entrega 140W si uso un cable PD 3.1 de 240W?",
+      "a": "No. Los puertos USB-C de la EcoFlow DELTA 2 y DELTA 3 Plus entregan un máximo de 100W (20V/5A). Si conectas una MacBook Pro de 16 pulgadas con un cable de 240W, cargará de forma estable a 100W continuos, suficiente para trabajar y recargar salvo bajo renderizado extremo."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Es seguro dejar la laptop conectada toda la noche al puerto USB-C de EcoFlow?",
+      "a": "Sí, de hecho es más eficiente. El adaptador AC original convierte de DC a AC en la estación y de AC a DC en el ladrillo, perdiendo alrededor de un 20 % en calor. El puerto USB-C PD entrega corriente continua directa sin encender el inversor ni sus ventiladores."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Por qué mi laptop muestra carga lenta al conectarla por USB-C a la estación?",
+      "a": "Si tu estación se apaga o se queda en 60W, revisa que el cable tenga chip E-Marker de 5A. Los cables de carga de teléfonos o cables USB-C de más de 2 metros sin certificación 100W obligan al controlador PD a limitar la entrega a 20V/3A."
     }
   ],
   "related": [
-    "/conectores-cables-inversores-y-voltaje/",
-    "/conectores-cables-inversores-y-voltaje/conectores-mc4-como-ensamblar-desconectar-y-verificar-polaridad-router-y-laptop/",
-    "/conectores-cables-inversores-y-voltaje/conectores-mc4-como-ensamblar-desconectar-y-verificar-polaridad-carga-vehiculo/",
-    "/conectores-cables-inversores-y-voltaje/conectores-mc4-como-ensamblar-desconectar-y-verificar-polaridad-america-latina-220v/"
+    "/conectores-cables-inversores-y-voltaje/como-usar-estacion-110v-amazon-eeuu-en-red-220v-jackery/",
+    "/conectores-cables-inversores-y-voltaje/como-usar-estacion-110v-amazon-eeuu-en-red-220v-paneles-solares/",
+    "/conectores-cables-inversores-y-voltaje/como-usar-estacion-110v-amazon-eeuu-en-red-220v-carga-vehiculo/",
+    "/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-jackery/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-ecoflow.webp"
 }

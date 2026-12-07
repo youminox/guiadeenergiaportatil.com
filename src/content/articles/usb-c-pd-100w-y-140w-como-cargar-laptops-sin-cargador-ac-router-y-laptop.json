@@ -4,144 +4,113 @@
   "path": "/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-router-y-laptop/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "usb c pd 100w y 140w como cargar laptops sin cargador ac router y laptop",
   "title": "USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Router y Laptop)",
-  "seoTitle": "USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Router y Laptop) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Router y Laptop): Compatibilidad eléctrica y de conectores con router y laptop. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Router y Laptop): Compatibilidad eléctrica y de conectores con router y laptop (Conexión limpia sin cuellos de botella ni pérdida térmica).",
-  "quickAnswer": "Respecto a USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Router y Laptop), la clave práctica es Conexión limpia sin cuellos de botella ni pérdida térmica (Compatibilidad eléctrica y de conectores con router y laptop). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Router y Laptop) | guiadeenergiaportatil.com",
+  "metaDescription": "Respalda tu router Wi-Fi y carga tu laptop por USB-C PD 100W/140W sin encender el inversor AC. Duplica la autonomía en cortes de luz con cables E-Marker.",
+  "excerpt": "Alimenta tu router Wi-Fi y carga tu laptop a 100W por USB-C PD sin encender el inversor AC durante cortes de luz. Ahorra hasta un 40 % de batería en teletrabajo.",
+  "quickAnswer": "Para respaldar un router y cargar una laptop sin usar el inversor AC, conecta la laptop al puerto USB-C PD de 100W con un cable E-Marker 5A y alimenta el router (12V) desde la salida DC5521 o un cable USB-C trigger de 12V. Así eliminas los ~20W de autoconsumo del inversor y estiras la autonomía casi al doble.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "cable-solar-mc4-xt60i",
-    "cable-mc4-dc7909-dc8020",
-    "ecoflow-delta-2"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Wide editorial interior view of an apartment living space powered silently during a blackout: portable LiFePO4 power station and foldable solar setup demonstrating usb c pd 100w y 140w como cargar laptops sin cargador ac router y laptop highlighting usb c pd 100w y 140w como cargar laptops sin cargador ac router y laptop, at a pine forest campsite beside an open dome tent, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Wide environmental domestic interior shot on 24mm lens: realistic scene illustrating 'USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Router y Laptop)' (usb c pd 100w y 140w como cargar laptops sin cargador ac router y laptop) for guiadeenergiaportatil.com, featuring equipment in olive sage green with anodized silver accents, in a bright family home interior with clean architectural lines, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Router y Laptop)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Router y Laptop)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Compatibilidad eléctrica y de conectores con router y laptop** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conexión limpia sin cuellos de botella ni pérdida térmica**)."
+      "text": "Cuando se corta la luz en casa en mitad de una reunión de trabajo, lo único que necesitas operativo es el **router Wi-Fi** y tu **laptop**. Sin embargo, enchufar la fuente de **12V** del router y el cargador de **100W** del portátil en las tomas AC de una estación de **1024Wh** despierta un inversor de **1800W** cuyo autoconsumo puede duplicar el gasto real del router. Pasar toda tu oficina de emergencia a corriente continua (**USB-C PD + 12V DC**) multiplica los días de autonomía."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Router y Laptop)"
+      "text": "Cómo eliminar el inversor AC en tu setup de router + laptop"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Compatibilidad eléctrica y de conectores con router y laptop**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conexión limpia sin cuellos de botella ni pérdida térmica",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "Un router doméstico estándar consume apenas entre **8W y 15W**. Si lo conectas por AC, el inversor de la estación gasta otros **15W a 22W** solo para mantenerse encendido, reduciendo la duración de una **EcoFlow DELTA 2** (**1024Wh**) de **50 horas** teóricas a poco más de **28 horas**. La estrategia correcta es alimentar la laptop por el puerto **USB-C PD de 100W** (con cable **E-Marker 5A**) y el router por la salida **DC5521 de 12V** o por un cable adaptador **USB-C PD trigger a 12V** conectado al puerto USB-C secundario de **30W** (disponible en estaciones como la **Jackery Explorer 1000 v2** o la **Anker SOLIX C1000**). Revisa también nuestro análisis sobre [respaldo de router y laptop en cortes de luz](/conectores-cables-inversores-y-voltaje/como-usar-estacion-110v-amazon-eeuu-en-red-220v-router-y-laptop/)."
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Cable E-Marker 100W/240W para laptops y estabilidad sin UPS AC"
+    },
+    {
+      "type": "p",
+      "text": "Para que tu laptop reciba carga rápida estable mientras trabajas conectado al router, el cable entre la estación y el portátil debe contar con chip **E-Marker de 5A** (**100W** o **240W EPR** si usas puertos **140W PD 3.1**). Un cable genérico de **60W** puede hacer que la batería del portátil baje lentamente durante videollamadas con cámara encendida y pantalla al máximo. Además, si quieres profundizar en cómo gestionan los puertos múltiples las principales marcas, consulta nuestras guías de [USB-C PD en EcoFlow](/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-ecoflow/) y [USB-C PD en Anker SOLIX](/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-anker-solix/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Router y Laptop)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Modo de alimentación",
+        "Consumo real total (DC/AC)",
+        "Ruido de ventiladores",
+        "Horas estimadas de trabajo + Wi-Fi"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "100 % DC (USB-C PD 100W + cable DC 12V router)",
+          "~45W promedio conjunto",
+          "<30 dB (silencio total)",
+          "20 a 22 horas continuas"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Mixto (laptop USB-C + router en toma AC)",
+          "~65W promedio (inversor activo)",
+          "Ventilación intermitente",
+          "14 a 15 horas continuas"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "100 % AC (ambos con cargador de pared)",
+          "~78W promedio (doble conversión)",
+          "Ventilación frecuente",
+          "11 a 12 horas continuas"
         ]
-      ]
+      ],
+      "caption": "Autonomía comparada de router Wi-Fi (12W) + laptop (uso de oficina) en estación de 1056Wh"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Router y Laptop)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Compatibilidad eléctrica y de conectores con router y laptop, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conexión limpia sin cuellos de botella ni pérdida térmica)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Qué revisar antes de conectar tu router directo a 12V DC"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "Lee la etiqueta debajo de tu router (y de tu módem/ONT de fibra óptica): la mayoría funciona a **12V DC** con centro positivo (**1A a 2.5A**), aunque algunos modelos antiguos usan **9V** o **5V**.",
+        "Si tu estación tiene puertos **DC5521 de 12V** (como EcoFlow DELTA 2 o BLUETTI AC180), un cable macho-macho **DC5521** de calibre grueso alimenta el router sin adaptadores. Si no tiene DC5521, usa un cable **USB-C PD trigger a 12V** en un puerto USB-C libre.",
+        "Conecta la laptop exclusivamente al puerto **USB-C de 100W** con tu cable **E-Marker 5A** y mantén el botón **AC** apagado."
       ]
     },
     {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Si tu router u ONT de fibra óptica funciona a 9V en lugar de 12V, nunca lo conectes directo a una salida DC5521 de 12V porque quemarás la placa. En ese caso usa un cable trigger USB-C PD específico para 9V o deja ese equipo pequeño en AC si es estrictamente necesario.",
+      "title": "Verifica el voltaje exacto del router antes de usar DC directo"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Encuentra estaciones silenciosas con UPS y puertos USB-C de 100W en las tarjetas de Amazon de esta página, o pide al Asesor IA de guiadeenergiaportatil.com que calcule cuántas jornadas de teletrabajo te dará tu estación actual."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Router y Laptop)?",
-      "a": "El parámetro clave de referencia es Conexión limpia sin cuellos de botella ni pérdida térmica, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Cómo conecto el router y la laptop sin usar ningún enchufe AC?",
+      "a": "Necesitas dos salidas DC: la laptop va al puerto USB-C PD de 100W con cable E-Marker 5A, y el router (si es de 12V) va al puerto DC5521 de la estación o a un puerto USB-C secundario mediante un cable trigger de 12V."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Cuántas horas extra gano apagando el inversor AC cuando uso router y laptop?",
+      "a": "Si mantienes el botón AC apagado, la estación puede entregar hasta un 35 %–40 % más de horas reales, pasando de ~12 horas en modo AC a más de 20 horas continuas en modo DC puro para el conjunto router + laptop."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Pierdo la función UPS si apago el botón AC para usar USB-C PD?",
+      "a": "Si tienes una PC de escritorio con fuente AC que requiere respaldo instantáneo (<10 ms o <20 ms), sí necesitas el inversor AC activo para modo UPS. Para una laptop con batería interna y un router en DC, no hace falta la función UPS AC."
     }
   ],
   "related": [
-    "/conectores-cables-inversores-y-voltaje/",
-    "/conectores-cables-inversores-y-voltaje/que-es-el-neutro-flotante-y-cuando-necesitas-grounding-plug-bluetti/",
-    "/conectores-cables-inversores-y-voltaje/que-es-el-neutro-flotante-y-cuando-necesitas-grounding-plug-anker-solix/",
-    "/conectores-cables-inversores-y-voltaje/que-es-el-neutro-flotante-y-cuando-necesitas-grounding-plug-paneles-solares/"
+    "/conectores-cables-inversores-y-voltaje/como-usar-estacion-110v-amazon-eeuu-en-red-220v-carga-vehiculo/",
+    "/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-ecoflow/",
+    "/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-anker-solix/",
+    "/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-carga-vehiculo/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-router-y-laptop.webp"
 }

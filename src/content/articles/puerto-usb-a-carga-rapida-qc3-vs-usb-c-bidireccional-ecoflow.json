@@ -3,145 +3,133 @@
   "pillar": "conectores-cables-inversores-y-voltaje",
   "path": "/conectores-cables-inversores-y-voltaje/puerto-usb-a-carga-rapida-qc3-vs-usb-c-bidireccional-ecoflow/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "puerto usb a carga rapida qc3 vs usb c bidireccional ecoflow",
   "title": "USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en EcoFlow)",
-  "seoTitle": "USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en EcoFlow) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en EcoFlow): Compatibilidad eléctrica y de conectores en ecoflow. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en EcoFlow): Compatibilidad eléctrica y de conectores en ecoflow (Conexión limpia sin cuellos de botella ni pérdida térmica).",
-  "quickAnswer": "Respecto a USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en EcoFlow), la clave práctica es Conexión limpia sin cuellos de botella ni pérdida térmica (Compatibilidad eléctrica y de conectores en ecoflow). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en EcoFlow) | guiadeenergiaportatil.com",
+  "metaDescription": "Diferencias entre USB-A QC3.0 (18W) y USB-C bidireccional (100W) en EcoFlow. Descubre qué modelos se recargan por USB-C y qué cable PD necesitas.",
+  "excerpt": "Aprende qué estaciones EcoFlow permiten recargarse por USB-C bidireccional hasta 100W, en qué se diferencia del USB-A QC3.0 de 18W y qué cable E-Marker necesitas.",
+  "quickAnswer": "En EcoFlow, el puerto USB-A QC3.0 entrega hasta 18W únicamente como salida unidireccional, mientras que el USB-C bidireccional (presente en la serie RIVER 2 con 60W–100W PD) permite tanto alimentar laptops como recargar la propia estación usando un cargador GaN y cable E-Marker de 5A. Modelos mayores como DELTA 2 solo usan USB-C como salida.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2-max",
-    "panel-solar-400w-plegable",
-    "cable-solar-mc4-xt60i"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): portable LiFePO4 power station and foldable solar setup demonstrating puerto usb a carga rapida qc3 vs usb c bidireccional ecoflow highlighting puerto usb a carga rapida qc3 vs usb c bidireccional ecoflow, on alpine granite rocks during a hiking basecamp setup, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Diagonal isometric product-in-use composition in modern home setting: realistic scene illustrating 'USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en EcoFlow)' (puerto usb a carga rapida qc3 vs usb c bidireccional ecoflow) for guiadeenergiaportatil.com, featuring equipment in graphite gray with subtle amber indicator details, in a bright family home interior with clean architectural lines, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en EcoFlow)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en EcoFlow)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Compatibilidad eléctrica y de conectores en ecoflow** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conexión limpia sin cuellos de botella ni pérdida térmica**)."
+      "text": "Llegas al campamento con tu **EcoFlow RIVER 2** al **15 %** de batería, olvidaste el cable grueso de pared AC en casa, pero llevas en la mochila el cargador **USB-C GaN de 100W** de tu laptop. En ese momento descubres la diferencia práctica entre un puerto **USB-A QC3.0** tradicional —limitado a entregar energía en un solo sentido— y un puerto **USB-C bidireccional con Power Delivery (PD)** capaz de inyectar corriente directa a las celdas **LiFePO4**. En el ecosistema EcoFlow, entender qué modelos soportan esta recarga inversa evita quedarte sin respaldo en ruta o cargar adaptadores redundantes."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en EcoFlow)"
+      "text": "USB-A QC3.0 frente a USB-C bidireccional en EcoFlow: arquitectura eléctrica"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Compatibilidad eléctrica y de conectores en ecoflow**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conexión limpia sin cuellos de botella ni pérdida térmica",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "El puerto **USB-A QC3.0** presente en las estaciones EcoFlow opera bajo el protocolo **Quick Charge 3.0**, entregando voltajes escalonados de **5V, 9V y 12V** con un techo de **18W** por salida. Su electrónica es estrictamente unidireccional: solo envía energía hacia accesorios ligeros como linternas, radios o teléfonos antiguos. Por el contrario, el **USB-C bidireccional** utiliza negociación digital **USB PD 3.0** de hasta **20V / 5A (100W)** en modelos como la serie **RIVER 2** (**RIVER 2**, **RIVER 2 Max** y **RIVER 2 Pro**), permitiendo tanto alimentar una laptop como recibir carga externa para rellenar la estación. Si buscas comparar cómo se comportan otras arquitecturas de puertos, revisa nuestra guía principal en el [hub de conectores, cables, inversores y voltaje](/conectores-cables-inversores-y-voltaje/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en EcoFlow)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Especificación técnica",
+        "USB-A QC3.0 (Salida)",
+        "USB-C Bidireccional PD (RIVER 2)",
+        "USB-C PD 100W (DELTA 2 / 3 Plus)"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Dirección del flujo",
+          "Solo salida (unidireccional)",
+          "Entrada y salida (bidireccional)",
+          "Solo salida (unidireccional)"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Potencia máxima por puerto",
+          "18W (5V/3A, 9V/2A, 12V/1.5A)",
+          "60W a 100W (hasta 20V/5A)",
+          "100W (hasta 20V/5A)"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Uso para recargar la estación",
+          "No compatible",
+          "Sí, con cargador PD y cable E-Marker",
+          "No (requiere entrada AC o XT60)"
+        ],
+        [
+          "Eficiencia frente a inversor AC",
+          "Alta en cargas pequeñas (<15W)",
+          "Muy alta (conversión directa DC-DC)",
+          "Muy alta en laptops y tablets"
         ]
-      ]
+      ],
+      "caption": "Comparativa técnica de puertos USB en estaciones portátiles EcoFlow"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en EcoFlow)"
+      "text": "Qué modelos EcoFlow aceptan carga por USB-C y cómo conectarlo sin errores"
+    },
+    {
+      "type": "p",
+      "text": "Conviene distinguir las gamas del fabricante antes de viajar sin cable AC. Toda la familia **RIVER 2** integra un puerto **USB-C bidireccional** (**60W** en el modelo base de **256Wh** y **100W** en **RIVER 2 Max** y **Pro**). En cambio, estaciones de **1 kWh** como la **EcoFlow DELTA 2** (**1024Wh / 1800W**) o la **EcoFlow DELTA 3 Plus** (**1024Wh / 1800W**) disponen de dos puertos **USB-C de 100W** exclusivos para salida; en ellas la recarga rápida se realiza mediante entrada **AC X-Stream** (**0 % al 80 % en 50 minutos**) o **XT60i solar**. También puedes contrastar este comportamiento con nuestra comparativa sobre [USB-A QC3.0 vs USB-C bidireccional en Jackery](/conectores-cables-inversores-y-voltaje/puerto-usb-a-carga-rapida-qc3-vs-usb-c-bidireccional-jackery/)."
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Verifica el cargador fuente",
+          "text": "Usa un adaptador de pared o auto USB-C PD que entregue al menos 65W o 100W (20V/3.25A o 20V/5A) para evitar recargas lentas de 15W."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Compatibilidad eléctrica y de conectores en ecoflow, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conexión limpia sin cuellos de botella ni pérdida térmica)."
+          "name": "Elige un cable con chip E-Marker",
+          "text": "Para superar los 60W (3A), conecta obligatoriamente un cable USB-C a USB-C certificado para 100W (5A); los cables estándar limitan la carga a 60W."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Confirma el icono INPUT en pantalla",
+          "text": "Al enchufar en el puerto etiquetado como USB-C In/Out, la pantalla LCD de EcoFlow debe mostrar los vatios entrantes (por ejemplo, 95W–100W) en menos de 5 segundos."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Ventajas térmicas y acústicas de recargar por USB-C frente a AC X-Stream"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "p",
+      "text": "Aunque la carga rápida **AC X-Stream** de EcoFlow destaca por su velocidad, exige activar ventiladores internos que generan ruido perceptible en dormitorios o carpas. Recargar una **RIVER 2** por **USB-C a 100W** mantiene el sistema prácticamente en silencio (**0 dB** de ventilación forzada en la mayoría de ciclos) y reduce el estrés térmico sobre las celdas **LiFePO4**. Además, si viajas en camper o utilizas energías limpias, conviene entender otros parámetros eléctricos como la [diferencia de frecuencia 50Hz vs 60Hz con paneles solares](/conectores-cables-inversores-y-voltaje/diferencia-frecuencia-50hz-vs-60hz-en-estaciones-portatiles-paneles-solares/) o en [carga desde vehículo y camper](/conectores-cables-inversores-y-voltaje/diferencia-frecuencia-50hz-vs-60hz-en-estaciones-portatiles-carga-vehiculo/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "No intentes cargar una EcoFlow DELTA 2 por sus puertos USB-C frontales: esos conectores son solo de salida. Si conectas un cargador de pared ahí, ambos circuitos negociarán en vacío o el cargador no enviará energía, sin riesgo de daño gracias al protocolo PD, pero sin recargar la batería.",
+      "title": "Diferencia clave entre series RIVER y DELTA"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Consulta la disponibilidad actual y especificaciones actualizadas de los modelos EcoFlow y cargadores USB-C PD de 100W en las tarjetas de Amazon integradas en esta página, o pregunta al Asesor IA si tu equipo específico admite recarga bidireccional."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en EcoFlow)?",
-      "a": "El parámetro clave de referencia es Conexión limpia sin cuellos de botella ni pérdida térmica, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Cuánto tarda en cargarse una EcoFlow por USB-C de 100W?",
+      "a": "Una EcoFlow RIVER 2 (256Wh) con entrada USB-C de 60W tarda aproximadamente 4.5 a 5 horas en completarse del 0 % al 100 %. En una RIVER 2 Max (512Wh) con entrada de 100W, el ciclo completo toma alrededor de 5.5 a 6 horas continuas."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Puedo usar los puertos USB-A QC3.0 mientras cargo la estación por USB-C?",
+      "a": "Sí, los puertos USB-C bidireccionales de EcoFlow operan en corriente continua y solo activan un sentido a la vez. Si estás recargando la estación por USB-C, puedes seguir usando simultáneamente los puertos USB-A QC3.0 o la salida DC de 12V para alimentar otros dispositivos."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿La EcoFlow DELTA 2 se puede cargar por su puerto USB-C?",
+      "a": "No. Las estaciones EcoFlow DELTA 2 (1024Wh) y DELTA 3 Plus cuentan con dos puertos USB-C de 100W diseñados exclusivamente como salida. Para recargarlas debes usar su cable AC X-Stream directo a la pared o su puerto solar XT60/XT60i."
     }
   ],
   "related": [
-    "/conectores-cables-inversores-y-voltaje/",
-    "/conectores-cables-inversores-y-voltaje/que-es-salida-12v-regulada-vs-no-regulada-refrigeradoras-router-y-laptop/",
-    "/conectores-cables-inversores-y-voltaje/que-es-salida-12v-regulada-vs-no-regulada-refrigeradoras-carga-vehiculo/",
-    "/conectores-cables-inversores-y-voltaje/que-es-salida-12v-regulada-vs-no-regulada-refrigeradoras-america-latina-220v/"
+    "/conectores-cables-inversores-y-voltaje/diferencia-frecuencia-50hz-vs-60hz-en-estaciones-portatiles-jackery/",
+    "/conectores-cables-inversores-y-voltaje/diferencia-frecuencia-50hz-vs-60hz-en-estaciones-portatiles-paneles-solares/",
+    "/conectores-cables-inversores-y-voltaje/diferencia-frecuencia-50hz-vs-60hz-en-estaciones-portatiles-carga-vehiculo/",
+    "/conectores-cables-inversores-y-voltaje/puerto-usb-a-carga-rapida-qc3-vs-usb-c-bidireccional-jackery/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/puerto-usb-a-carga-rapida-qc3-vs-usb-c-bidireccional-ecoflow.webp"
 }

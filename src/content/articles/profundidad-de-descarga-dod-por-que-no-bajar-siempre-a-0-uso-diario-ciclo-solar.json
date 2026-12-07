@@ -4,144 +4,118 @@
   "path": "/baterias-lifepo4-ciclos-y-vida-util/profundidad-de-descarga-dod-por-que-no-bajar-siempre-a-0-uso-diario-ciclo-solar/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "profundidad de descarga dod por que no bajar siempre a 0 uso diario ciclo solar",
   "title": "Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Uso Diario con Panel Solar)",
-  "seoTitle": "Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Uso Diario con Panel Solar) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Uso Diario con Panel Solar): Cuidado electroquímico y BMS aplicado en uso diario con panel solar. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Uso Diario con Panel Solar): Cuidado electroquímico y BMS aplicado en uso diario con panel solar (Conservación de hasta 10 años y miles de ciclos útiles).",
-  "quickAnswer": "Respecto a Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Uso Diario con Panel Solar), la clave práctica es Conservación de hasta 10 años y miles de ciclos útiles (Cuidado electroquímico y BMS aplicado en uso diario con panel solar). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Uso Diario con Panel Solar) | guiadeenergiaportatil.com",
+  "metaDescription": "Descubre por qué limitar tu estación LiFePO4 entre el 10 % y el 90 % en uso solar diario reduce el desgaste químico y cuánta autonomía real conserva.",
+  "excerpt": "Aprende por qué limitar la descarga entre el 10 % y el 90 % en ciclos solares diarios alarga la vida útil de tu estación LiFePO4 y cómo calcular tu autonomía útil sin perder confiabilidad.",
+  "quickAnswer": "En uso diario con paneles solares, limitar la profundidad de descarga (DoD) entre el 10 % y el 90 % reduce el estrés electroquímico en los extremos de voltaje de las celdas LiFePO4. Aunque utilizas un 80 % de la capacidad nominal (unos 819Wh en una estación de 1024Wh), evitas la fase de absorción prolongada al 100 % y proteges el BMS frente a cortes bruscos.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): portable LiFePO4 power station and foldable solar setup demonstrating profundidad de descarga dod por que no bajar siempre a 0 uso diario ciclo solar highlighting profundidad de descarga dod por que no bajar siempre a 0 uso diario ciclo solar, on a sunlit urban apartment balcony with a compact foldable solar panel, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Uso Diario con Panel Solar)' (profundidad de descarga dod por que no bajar siempre a 0 uso diario ciclo solar) for guiadeenergiaportatil.com, featuring equipment in sleek titanium silver with carbon-gray texture, beside a neat storage shelf in a sunlit modern room, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Uso Diario con Panel Solar)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Uso Diario con Panel Solar)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Cuidado electroquímico y BMS aplicado en uso diario con panel solar** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conservación de hasta 10 años y miles de ciclos útiles**)."
+      "text": "Si conectas paneles solares portátiles todos los días a una estación de **1024Wh** como la **EcoFlow DELTA 3 Plus** o una **BLUETTI AC180** de **1152Wh**, vaciar la batería hasta el **0 %** cada noche y recargarla al **100 %** cada mediodía acelera el desgaste químico del cátodo sin necesidad. Ajustar el rango operativo entre el **10 % y el 90 %** (un **80 % de profundidad de descarga o DoD**) multiplica la vida útil real en ciclos solares diarios. En esta [guía central sobre baterías LiFePO4 y vida útil](/baterias-lifepo4-ciclos-y-vida-util/) detallamos cómo la química de fosfato de hierro y litio responde a la tensión extrema en los extremos de carga."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Uso Diario con Panel Solar)"
+      "text": "Por qué el rango 10 %–90 % protege las celdas LiFePO4 en ciclo solar diario"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Cuidado electroquímico y BMS aplicado en uso diario con panel solar**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
+      "text": "Las celdas **LiFePO4** mantienen una curva de voltaje muy plana entre el **20 % y el 80 %** (alrededor de **3.2 V a 3.35 V por celda**), pero al superar el **90 %** o caer por debajo del **10 %** la impedancia interna sube bruscamente y aumenta el estrés térmico. En uso solar continuo con entradas MPPT de **500W a 1000W**, detener la carga al **90 %** evita que el controlador mantenga las celdas en fase de absorción a alto voltaje bajo el sol del mediodía, conservando **~819Wh** útiles en una unidad de **1024Wh** o **~921Wh** en la **BLUETTI AC180** (suficiente para una refrigeradora portátil de **12V** por más de un día y medio). Si notas saltos bruscos de porcentaje por no llegar al tope, revisa cómo [calibrar el medidor BMS en modelos EcoFlow LiFePO4](/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-ecoflow-delta-river/); en cambio, si solo guardas la unidad para apagones, consulta el criterio de [DoD para respaldo de emergencia en el hogar](/baterias-lifepo4-ciclos-y-vida-util/profundidad-de-descarga-dod-por-que-no-bajar-siempre-a-0-emergencia-hogar/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Ventana de carga (SoC)",
+        "DoD efectivo",
+        "Energía útil en 1024Wh",
+        "Desgaste químico diario"
+      ],
+      "rows": [
+        [
+          "0 % – 100 %",
+          "100 % DoD",
+          "~1024Wh nominales",
+          "Alto en extremos de voltaje"
+        ],
+        [
+          "10 % – 90 %",
+          "80 % DoD",
+          "~819Wh útiles",
+          "Bajo; equilibrio óptimo sol/vida útil"
+        ],
+        [
+          "20 % – 80 %",
+          "60 % DoD",
+          "~614Wh útiles",
+          "Mínimo; ideal si sobra capacidad solar"
+        ]
+      ],
+      "caption": "Impacto de la profundidad de descarga (DoD) en estaciones LiFePO4 con carga solar diaria"
+    },
+    {
+      "type": "h2",
+      "text": "Cuándo desactivar el límite del 90 % en ruta solar"
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Dato clave verificado: Conservación de hasta 10 años y miles de ciclos útiles",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "No sacrifiques el **100 %** si prevés dos días nublados: la ventana **10 %–90 %** es una regla de desgaste diario, no una prohibición absoluta. Cuando el pronóstico anuncie lluvia continua o vayas a alimentar cargas pesadas de **1500W–1800W**, sube temporalmente el límite al **100 %** desde la aplicación móvil y vuelve al **90 %** al regresar el cielo despejado.",
+      "title": "Flexibilidad operativa según el pronóstico solar"
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
-    },
-    {
-      "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Uso Diario con Panel Solar)",
-      "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
-      ],
-      "rows": [
-        [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
-        ],
-        [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
-        ],
-        [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Uso Diario con Panel Solar)"
+      "text": "Pasos para configurar el ciclo solar 10 %–90 % sin errores"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Define el corte inferior en 10 %",
+          "text": "Configura el límite de descarga al 10 % en la app para proteger el inversor de picos de arranque de compresores 12V."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Cuidado electroquímico y BMS aplicado en uso diario con panel solar, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conservación de hasta 10 años y miles de ciclos útiles)."
+          "name": "Fija el tope superior en 90 %",
+          "text": "Limita la recarga MPPT al 90 % para evitar la saturación de voltaje durante las horas pico de irradiación solar."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Sincroniza una vez cada 3 meses",
+          "text": "Realiza un ciclo completo 0 %–100 % trimestral para que el BMS reajuste la lectura real de capacidad."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
-    },
-    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Quieres saber cuántas horas reales te dará tu estación limitando la descarga al 10 %–90 %? Usa la calculadora y el Asesor IA del portal, o consulta las tarjetas de Amazon integradas para ver disponibilidad y especificaciones actuales de modelos con límites configurables."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Uso Diario con Panel Solar)?",
-      "a": "El parámetro clave de referencia es Conservación de hasta 10 años y miles de ciclos útiles, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Realmente vale la pena perder 20 % de autonomía diaria por usar el rango 10 %–90 %?",
+      "a": "Sí, en ciclos solares diarios donde la estación se recarga casi todos los días. Perder un 20 % de capacidad útil inmediata reduce drásticamente el estrés por alto voltaje y sobredescarga en las celdas LiFePO4, permitiendo superar con holgura los 3,000 a 4,000 ciclos nominales."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Qué pasa si un día necesito cargar al 100 % con paneles solares?",
+      "a": "No daña la batería en absoluto; solo acelera ligeramente la degradación si ocurre todos los días del año. Lo recomendable es mantener el tope en 90 % en días despejados y subirlo al 100 % únicamente antes de jornadas nubladas o consumos exigentes."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Cada cuánto debo hacer un ciclo completo si uso el rango 10 %–90 %?",
+      "a": "Si operas siempre entre el 10 % y el 90 % durante meses, el sistema de gestión (BMS) pierde la referencia exacta de los voltajes extremos. Hacer un ciclo completo de 0 % a 100 % cada 60 a 90 días corrige esa desviación en pantalla."
     }
   ],
   "related": [
-    "/baterias-lifepo4-ciclos-y-vida-util/",
-    "/baterias-lifepo4-ciclos-y-vida-util/por-que-mi-estacion-de-1024wh-entrega-860wh-reales-medidor-anker-solix/",
-    "/baterias-lifepo4-ciclos-y-vida-util/por-que-mi-estacion-de-1024wh-entrega-860wh-reales-medidor-almacenamiento-6-meses/",
-    "/baterias-lifepo4-ciclos-y-vida-util/por-que-mi-estacion-de-1024wh-entrega-860wh-reales-medidor-calibracion-anual/"
+    "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-emergencia-hogar/",
+    "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-ecoflow-delta-river/",
+    "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-almacenamiento-6-meses/",
+    "/baterias-lifepo4-ciclos-y-vida-util/profundidad-de-descarga-dod-por-que-no-bajar-siempre-a-0-emergencia-hogar/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/profundidad-de-descarga-dod-por-que-no-bajar-siempre-a-0-uso-diario-ciclo-solar.webp"
 }

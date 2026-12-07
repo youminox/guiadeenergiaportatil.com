@@ -4,144 +4,122 @@
   "path": "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-ecoflow-delta-river/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como calibrar el bms y porcentaje pantalla de tu estacion ecoflow delta river",
   "title": "Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos EcoFlow LiFePO4)",
-  "seoTitle": "Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos EcoFlow LiFePO4) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos EcoFlow LiFePO4): Cuidado electroquímico y BMS aplicado en modelos ecoflow lifepo4. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos EcoFlow LiFePO4): Cuidado electroquímico y BMS aplicado en modelos ecoflow lifepo4 (Conservación de hasta 10 años y miles de ciclos útiles).",
-  "quickAnswer": "Respecto a Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos EcoFlow LiFePO4), la clave práctica es Conservación de hasta 10 años y miles de ciclos útiles (Cuidado electroquímico y BMS aplicado en modelos ecoflow lifepo4). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos EcoFlow LiFePO4) | guiadeenergiaportatil.com",
+  "metaDescription": "Cómo calibrar el BMS de EcoFlow DELTA 2, DELTA 3 Plus y RIVER LiFePO4 cuando salta del 30 % al 0 %. Guía paso a paso con ajustes exactos de la app EcoFlow.",
+  "excerpt": "Elimina los saltos del 30 % al 0 % en tu EcoFlow DELTA 2 o DELTA 3 Plus. Aprende a ajustar los límites de la app, reiniciar el BMS y calibrar con carga AC moderada.",
+  "quickAnswer": "Para calibrar una EcoFlow LiFePO4 cuando salta del 30 % al 0 %, abre los límites de carga y descarga al 0 %–100 % en la app EcoFlow, descarga con 200 W–450 W hasta el apagado, mantén pulsado el botón de encendido 10 segundos y recarga al 100 % por AC a velocidad media (500 W).",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-river-2-max",
-    "ecoflow-160w-solar-panel",
-    "cable-solar-mc4-xt60i"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Overhead flat-lay knolling composition showcasing power station, foldable panel and MC4/XT60i cables (35mm lens): portable LiFePO4 power station and foldable solar setup demonstrating como calibrar el bms y porcentaje pantalla de tu estacion ecoflow delta river highlighting como calibrar el bms y porcentaje pantalla de tu estacion ecoflow delta river, at a pine forest campsite beside an open dome tent, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "High-angle 45-degree workbench/tabletop perspective on 28mm lens: realistic scene illustrating 'Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos EcoFlow LiFePO4)' (como calibrar el bms y porcentaje pantalla de tu estacion ecoflow delta river) for guiadeenergiaportatil.com, featuring equipment in terracotta copper accent with matte slate body, on a matte dark-gray technical mat with measuring tools nearby, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos EcoFlow LiFePO4)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos EcoFlow LiFePO4)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Cuidado electroquímico y BMS aplicado en modelos ecoflow lifepo4** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conservación de hasta 10 años y miles de ciclos útiles**)."
+      "text": "Las estaciones **EcoFlow DELTA 2** (**1024Wh / 1800W**) y **EcoFlow DELTA 3 Plus** (**1024Wh / 1800W**) destacan por su carga ultrarrápida (0 % al 80 % en ~50 minutos) y su aplicación de gestión avanzada. Sin embargo, abusar de los límites personalizados de carga/descarga (por ejemplo **20 %–80 %**) o usar X-Boost con cargas pesadas al final de la batería puede desincronizar el algoritmo SoC, provocando caídas abruptas del **30 % al 0 %**. Consulta los fundamentos en nuestro hub de [baterías LiFePO4, ciclos y vida útil](/baterias-lifepo4-ciclos-y-vida-util/)."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos EcoFlow LiFePO4)"
-    },
-    {
-      "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Cuidado electroquímico y BMS aplicado en modelos ecoflow lifepo4**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conservación de hasta 10 años y miles de ciclos útiles",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Configuración de la app EcoFlow antes de iniciar la calibración"
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos EcoFlow LiFePO4)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Parámetro en la app EcoFlow",
+        "Configuración habitual diaria",
+        "Ajuste obligatorio para calibrar",
+        "Motivo técnico"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Límite de carga máxima (Charge Limit)",
+          "80 % – 90 %",
+          "100 % temporalmente",
+          "Permite alcanzar el voltaje de balanceo de celdas"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Límite de descarga mínima (Discharge Limit)",
+          "10 % – 20 %",
+          "0 % temporalmente",
+          "Habilita el corte real por bajo voltaje del BMS"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Velocidad de carga AC (AC Charging Speed)",
+          "Máxima (1200 W – 1500 W)",
+          "Media (400 W – 600 W)",
+          "Reduce calor y mejora la precisión de absorción final"
         ]
-      ]
+      ],
+      "caption": "Ajustes recomendados en la app EcoFlow para calibrar DELTA y RIVER LiFePO4"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos EcoFlow LiFePO4)"
+      "text": "Procedimiento de calibración y reinicio del BMS en EcoFlow"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Actualiza el firmware y abre los límites al 0 %–100 %",
+          "text": "En la app EcoFlow, verifica que no haya actualizaciones pendientes de firmware (muchas corrigen curvas SoC) y ajusta el rango de energía de **0 % a 100 %**."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Cuidado electroquímico y BMS aplicado en modelos ecoflow lifepo4, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conservación de hasta 10 años y miles de ciclos útiles)."
+          "name": "Descarga la unidad hasta que se apague sola",
+          "text": "Conecta un consumo constante de **200 W a 450 W** sin activar X-Boost. Cuando la pantalla baje al **1 %** y apague el inversor, intenta encenderla una vez más con una luz LED pequeña si aún responde, hasta lograr el apagado total."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Realiza un reinicio de BMS manteniendo el botón de encendido",
+          "text": "Con la unidad apagada y sin cables conectados, mantén presionado el botón principal de encendido durante **10 a 15 segundos** para limpiar los registros volátiles del contador de culombios."
+        },
+        {
+          "name": "Recarga al 100 % a velocidad moderada y deja equilibrar",
+          "text": "Conecta la toma AC configurada a **500 W** (en lugar de la carga máxima) hasta que alcance el **100 %** y la entrada marque **0 W**. Déjala conectada **60 minutos extra** antes de restaurar tus límites diarios."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "type": "callout",
+      "variant": "tip",
+      "text": "Si tu **EcoFlow DELTA 2** o **DELTA 3 Plus** se apaga repetidamente al **30 %** justo al conectar un electrodoméstico de **1500 W**, no es necesariamente un fallo de calibración: puede tratarse de caída de tensión momentánea por alta demanda con poca carga restante. Calibra siempre con cargas medias y evita exigir picos máximos por debajo del **15 %**.",
+      "title": "Diferencia entre deriva del BMS y caída de tensión por pico AC"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "h2",
+      "text": "Qué hacer tras calibrar si usas tu EcoFlow como respaldo o en almacenamiento"
+    },
+    {
+      "type": "p",
+      "text": "Una vez sincronizada la lectura, si mantienes tu EcoFlow como equipo de guardia en casa, revisa nuestra guía específica para [calibrar una estación de respaldo de emergencia en el hogar](/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-emergencia-hogar/). Y si vas a guardarla durante el invierno o entre temporadas de viaje, recuerda dejarla en el rango recomendado siguiendo los pasos de [a qué porcentaje guardar modelos BLUETTI y equivalentes LiFePO4](/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-bluetti-ac-eb/) o revisa nuestra comparativa de mantenimiento anual."
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Verifica la disponibilidad actual y especificaciones de la EcoFlow DELTA 2 y DELTA 3 Plus en las tarjetas de Amazon integradas en esta página, o consulta al Asesor IA para dimensionar tu equipo."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Modelos EcoFlow LiFePO4)?",
-      "a": "El parámetro clave de referencia es Conservación de hasta 10 años y miles de ciclos útiles, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Por qué conviene bajar la velocidad de carga AC en la app EcoFlow al calibrar?",
+      "a": "Porque la carga ultrarrápida de 1200 W–1500 W eleva la temperatura interna y puede completar el porcentaje antes de que las celdas se equilibren con suavidad. Cargar a 400 W–600 W durante la calibración garantiza un balanceo más preciso."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Debo quitar la reserva de respaldo en la app antes de calibrar?",
+      "a": "Sí. En EcoFlow, si tienes fijado un límite de descarga en el 20 % y de carga en el 80 %, el sistema se detendrá en esos topes y el BMS nunca podrá recalcular los extremos reales de 0 % y 100 %."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿El reinicio de 10 segundos borra mi configuración de la app EcoFlow?",
+      "a": "Mantener pulsado el botón de encendido entre 10 y 15 segundos con la estación apagada y desconectada reinicia el BMS de pantalla sin borrar la vinculación Wi-Fi ni tus ajustes principales en la cuenta."
     }
   ],
   "related": [
-    "/baterias-lifepo4-ciclos-y-vida-util/",
-    "/baterias-lifepo4-ciclos-y-vida-util/por-que-mi-estacion-de-1024wh-entrega-860wh-reales-medidor-uso-diario-ciclo-solar/",
-    "/baterias-lifepo4-ciclos-y-vida-util/por-que-mi-estacion-de-1024wh-entrega-860wh-reales-medidor-emergencia-hogar/",
-    "/baterias-lifepo4-ciclos-y-vida-util/por-que-mi-estacion-de-1024wh-entrega-860wh-reales-medidor-clima-calido-verano/"
+    "/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-bluetti-ac-eb/",
+    "/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-calibracion-anual/",
+    "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-emergencia-hogar/",
+    "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-bluetti-ac-eb/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-ecoflow-delta-river.webp"
 }

@@ -3,145 +3,123 @@
   "pillar": "cortes-de-luz-y-respaldo-en-casa",
   "path": "/cortes-de-luz-y-respaldo-en-casa/como-medir-consumo-real-hogar-antes-de-comprar-respaldo-apagon-24-horas/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "como medir consumo real hogar antes de comprar respaldo apagon 24 horas",
   "title": "Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes de 24 Horas Completas)",
-  "seoTitle": "Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes de 24 Horas Completas) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes de 24 Horas Completas): Protocolo técnico práctico para en cortes de 24 horas completas. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes de 24 Horas Completas): Protocolo técnico práctico para en cortes de 24 horas completas (Autonomía segura en interiores sin humos ni ruido).",
-  "quickAnswer": "Respecto a Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes de 24 Horas Completas), la clave práctica es Autonomía segura en interiores sin humos ni ruido (Protocolo técnico práctico para en cortes de 24 horas completas). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes de 24 Horas Completas) | guiadeenergiaportatil.com",
+  "metaDescription": "Cómo medir los watts reales de tu casa antes de elegir capacidad de respaldo para cortes de 24 horas completas: auditoría, factor 0.82 y modelos LiFePO4.",
+  "excerpt": "Audita el consumo real de tu hogar durante 24 horas completas antes de comprar respaldo: aprende a dividir cargas, aplicar eficiencia del 82 % y elegir entre 1 kWh o expansión.",
+  "quickAnswer": "Para calcular tu respaldo en **cortes de 24 horas**, mide un día completo de nevera, router y trabajo con un wattímetro y divide los **Wh** totales entre **0.82**. Si el resultado queda bajo **1,000 Wh**, basta **EcoFlow DELTA 2** o **Jackery Explorer 1000 v2**; si supera **1,200 Wh**, necesitarás **EcoFlow DELTA 3 Plus** con carga solar o **Jackery Explorer 1000 Plus** expandible.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Low-angle outdoor photograph looking across monocrystalline solar panels toward the station LCD: portable LiFePO4 power station and foldable solar setup demonstrating como medir consumo real hogar antes de comprar respaldo apagon 24 horas highlighting como medir consumo real hogar antes de comprar respaldo apagon 24 horas, inside a spacious SUV overland trunk next to a 12V compressor portable fridge, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Three-quarter 50mm studio-natural close-up shot: realistic scene illustrating 'Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes de 24 Horas Completas)' (como medir consumo real hogar antes de comprar respaldo apagon 24 horas) for guiadeenergiaportatil.com, featuring equipment in terracotta copper accent with matte slate body, on a solid oak workbench in a tidy modern home space, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes de 24 Horas Completas)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes de 24 Horas Completas)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Protocolo técnico práctico para en cortes de 24 horas completas** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Autonomía segura en interiores sin humos ni ruido**)."
+      "text": "Dimensionar un respaldo para **24 horas completas sin electricidad** es el punto donde las estimaciones mentales fallan casi siempre. A lo largo de un día entero cambian la temperatura ambiente (haciendo trabajar más al refrigerador), se superponen jornadas de trabajo, iluminación nocturna, carga de dispositivos y posibles ciclos de recarga solar o de red. Medir el consumo real de 24 horas antes de comprar evita invertir en una estación que se quede corta a la mitad del día."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes de 24 Horas Completas)"
+      "text": "Auditoría de 24 horas: cómo separar cargas continuas, cíclicas y prescindibles"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Protocolo técnico práctico para en cortes de 24 horas completas**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Autonomía segura en interiores sin humos ni ruido",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Coloca un medidor de consumo enchufable durante **24 horas consecutivas** en tu refrigerador y en tu regleta de trabajo/conectividad. Al finalizar el día, divide tus consumos en tres bloques: cargas continuas (router, módems), cargas cíclicas (nevera, cuya demanda varía según cuántas veces se abre) y cargas puntuales (laptop, microondas breve, cafetera). Si vives en piso alto sin posibilidad de generador, contrasta tu cifra con nuestra guía para [departamentos sin patio ni gasolina](/cortes-de-luz-y-respaldo-en-casa/como-medir-consumo-real-hogar-antes-de-comprar-respaldo-departamento-urbano/) y revisa si te afecta [dejar la estación enchufada como UPS](/cortes-de-luz-y-respaldo-en-casa/dejar-estacion-enchufada-siempre-como-ups-degrada-bateria-apagon-12-horas/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes de 24 Horas Completas)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Perfil de consumo medido (24 h)",
+        "Energía neta en pared",
+        "Requerimiento real (con pérdidas)",
+        "Equipo recomendado"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Solo conectividad + teletrabajo + LED",
+          "650 Wh – 800 Wh",
+          "850 Wh – 1,000 Wh",
+          "EcoFlow DELTA 2 / Jackery 1000 v2"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Conectividad + laptop + nevera racionada",
+          "1,100 Wh – 1,400 Wh",
+          "1,400 Wh – 1,750 Wh",
+          "BLUETTI AC180 + panel solar 400W"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Casa activa con nevera 24 h + TV + trabajo",
+          "1,700 Wh – 2,200 Wh",
+          "2,150 Wh – 2,700 Wh",
+          "Jackery Explorer 1000 Plus + 1 o 2 baterías extra"
         ]
-      ]
+      ],
+      "caption": "Presupuesto energético de 24 horas y arquitectura LiFePO4 correspondiente"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes de 24 Horas Completas)"
+      "text": "Cuándo basta 1 kWh con carga solar y cuándo necesitas expansión modular"
+    },
+    {
+      "type": "p",
+      "text": "Si tu lectura total de 24 horas en pared supera los **900 Wh**, una sola estación de **1024Wh** no cubrirá el día completo sin recarga externa. Tienes dos caminos técnicos: el primero es añadir paneles solares portátiles aprovechando la alta entrada MPPT de **EcoFlow DELTA 3 Plus** (**1000 W** doble XT60i) o **Anker SOLIX C1000** (**600 W** XT60) para reponer **600 Wh–1,000 Wh** durante el mediodía; el segundo camino, más independiente del clima, es elegir **Jackery Explorer 1000 Plus** (**1264Wh**, expandible hasta **5 kWh**). Explora más estrategias en el [hub de cortes de luz en casa](/cortes-de-luz-y-respaldo-en-casa/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "No sumes aparatos de resistencia térmica (plancha, secador de pelo, horno eléctrico, calentador de agua) a tu cálculo de 24 horas: un solo uso de 15 minutos a 1,500 W consume 375 Wh, equivalente a 25 horas de internet Wi-Fi.",
+      "title": "Exclusión obligatoria de cargas térmicas en cálculos de 24 horas"
+    },
+    {
+      "type": "h2",
+      "text": "Método paso a paso para cerrar tu cálculo de 24 horas sin margen de error"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Registra 24 h reales de la nevera en uso normal",
+          "text": "Anota los **kWh** totales mostrados en el medidor tras un día habitual abriendo puertas para desayuno, almuerzo y cena."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Protocolo técnico práctico para en cortes de 24 horas completas, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Autonomía segura en interiores sin humos ni ruido)."
+          "name": "Suma el bloque de trabajo y noche en DC/AC",
+          "text": "Agrega **Wh** de router, laptops, luces y ventiladores, añadiendo **~350 Wh** si el inversor AC permanecerá activo todo el día."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Divide el resultado entre 0.82 y elige capacidad",
+          "text": "Ese divisor incorpora pérdidas de conversión del inversor y margen de descarga segura. Con el total final sabrás si necesitas 1 kWh, recarga solar o baterías modulares."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
-    },
-    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Consulta disponibilidad actual de **Jackery Explorer 1000 Plus**, **EcoFlow DELTA 3 Plus** y **Anker SOLIX C1000** en las tarjetas de Amazon integradas, o pide al Asesor IA validar tu cálculo de 24 horas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes de 24 Horas Completas)?",
-      "a": "El parámetro clave de referencia es Autonomía segura en interiores sin humos ni ruido, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Una estación de 1 kWh aguanta 24 horas con una nevera conectada?",
+      "a": "Por sí sola no, porque una estación de **1024Wh** entrega unos **850 Wh útiles** en AC, mientras una nevera familiar puede consumir entre **1,000 Wh y 1,400 Wh** en 24 horas. Necesitarás recarga solar diurna o una estación expandible como **Jackery Explorer 1000 Plus**."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Qué margen porcentual debo añadir a lo que marca mi medidor de enchufe en 24 horas?",
+      "a": "Dividir tus Wh medidos entre **0.82** (o multiplicar por **1.22**) contempla las pérdidas del inversor DC-AC y el autoconsumo electrónico continuo durante un ciclo completo de 24 horas."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Qué estación admite más potencia solar para compensar un consumo alto de 24 horas?",
+      "a": "**EcoFlow DELTA 3 Plus** admite hasta **1000 W** solares mediante doble entrada XT60i, y **Jackery Explorer 1000 Plus** soporta **800 W** solares, permitiendo recuperar la energía consumida durante la noche en pocas horas de sol."
     }
   ],
   "related": [
-    "/cortes-de-luz-y-respaldo-en-casa/",
-    "/cortes-de-luz-y-respaldo-en-casa/como-medir-consumo-real-hogar-antes-de-comprar-respaldo-zona-cortes-frecuentes/",
-    "/cortes-de-luz-y-respaldo-en-casa/dejar-estacion-enchufada-siempre-como-ups-degrada-bateria-apagon-4-horas/",
-    "/cortes-de-luz-y-respaldo-en-casa/dejar-estacion-enchufada-siempre-como-ups-degrada-bateria-apagon-12-horas/"
+    "/cortes-de-luz-y-respaldo-en-casa/como-medir-consumo-real-hogar-antes-de-comprar-respaldo-departamento-urbano/",
+    "/cortes-de-luz-y-respaldo-en-casa/como-medir-consumo-real-hogar-antes-de-comprar-respaldo-tormentas-huracanes/",
+    "/cortes-de-luz-y-respaldo-en-casa/dejar-estacion-enchufada-siempre-como-ups-degrada-bateria-apagon-12-horas/",
+    "/cortes-de-luz-y-respaldo-en-casa/dejar-estacion-enchufada-siempre-como-ups-degrada-bateria-departamento-urbano/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-medir-consumo-real-hogar-antes-de-comprar-respaldo-apagon-24-horas.webp"
 }

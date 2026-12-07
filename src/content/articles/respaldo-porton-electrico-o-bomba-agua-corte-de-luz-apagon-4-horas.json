@@ -4,144 +4,115 @@
   "path": "/cortes-de-luz-y-respaldo-en-casa/respaldo-porton-electrico-o-bomba-agua-corte-de-luz-apagon-4-horas/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "respaldo porton electrico o bomba agua corte de luz apagon 4 horas",
   "title": "Qué Potencia Pico Exige un Portón Eléctrico o Bomba de Agua en un Apagón (en Cortes Cortos de 4 Horas)",
-  "seoTitle": "Qué Potencia Pico Exige un Portón Eléctrico o Bomba de Agua en un Apagón (en Cortes Cortos de 4 Horas) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Qué Potencia Pico Exige un Portón Eléctrico o Bomba de Agua en un Apagón (en Cortes Cortos de 4 Horas): Protocolo técnico práctico para en cortes cortos de 4 horas. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Qué Potencia Pico Exige un Portón Eléctrico o Bomba de Agua en un Apagón (en Cortes Cortos de 4 Horas): Protocolo técnico práctico para en cortes cortos de 4 horas (Autonomía segura en interiores sin humos ni ruido).",
-  "quickAnswer": "Respecto a Qué Potencia Pico Exige un Portón Eléctrico o Bomba de Agua en un Apagón (en Cortes Cortos de 4 Horas), la clave práctica es Autonomía segura en interiores sin humos ni ruido (Protocolo técnico práctico para en cortes cortos de 4 horas). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Qué Potencia Pico Exige un Portón Eléctrico o Bomba de Agua en un Apagón (en Cortes Cortos de 4 Horas) | guiadeenergiaportatil.com",
+  "metaDescription": "Potencia pico real que exige un portón eléctrico o bomba de agua en apagones de 4 horas y qué estación LiFePO4 soporta el arranque sin apagarse.",
+  "excerpt": "Descubre cuántos watts pico exige un portón eléctrico o bomba de agua en un apagón de 4 horas, por qué no basta la potencia nominal y qué estaciones soportan el arranque inductivo.",
+  "quickAnswer": "En un corte de **4 horas**, un portón eléctrico (**1/3–1/2 HP**) exige **1100W–2100W pico** y una bomba de agua (**1/2–1 HP**) entre **1500W y 3000W pico**, aunque consuman pocos Wh totales. Necesitas una estación de onda sinusoidal pura con **1800W–2000W continuos** y alto margen de sobretensión, como la **Jackery Explorer 1000 Plus** (**4000W pico**) o la **Anker SOLIX C1000** (**2400W SurgePad**).",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Over-the-shoulder lifestyle photograph connecting a portable fridge or Wi-Fi router: portable LiFePO4 power station and foldable solar setup demonstrating respaldo porton electrico o bomba agua corte de luz apagon 4 horas highlighting respaldo porton electrico o bomba agua corte de luz apagon 4 horas, on a cedar picnic table next to camping mugs and camera batteries, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "High-angle 45-degree workbench/tabletop perspective on 28mm lens: realistic scene illustrating 'Qué Potencia Pico Exige un Portón Eléctrico o Bomba de Agua en un Apagón (en Cortes Cortos de 4 Horas)' (respaldo porton electrico o bomba agua corte de luz apagon 4 horas) for guiadeenergiaportatil.com, featuring equipment in terracotta copper accent with matte slate body, beside a neat storage shelf in a sunlit modern room, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Qué Potencia Pico Exige un Portón Eléctrico o Bomba de Agua en un Apagón (en Cortes Cortos de 4 Horas)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Qué Potencia Pico Exige un Portón Eléctrico o Bomba de Agua en un Apagón (en Cortes Cortos de 4 Horas)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Protocolo técnico práctico para en cortes cortos de 4 horas** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Autonomía segura en interiores sin humos ni ruido**)."
+      "text": "Un corte programado o avería de **4 horas** rara vez vacía una estación de 1 kWh por energía acumulada, pero sí puede bloquearla al instante por **sobrecarga de arranque**. Tanto el motor de un portón eléctrico corredizo como una bomba periférica de agua son cargas inductivas: aunque su etiqueta indique **400W a 750W** nominales, en los primeros milisegundos del encendido demandan entre **3 y 4 veces** esa potencia. Si tu inversor no soporta ese pico instantáneo, saltará la protección y te quedarás sin acceso vehicular ni presión de agua durante las cuatro horas."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Qué Potencia Pico Exige un Portón Eléctrico o Bomba de Agua en un Apagón (en Cortes Cortos de 4 Horas)"
+      "text": "Diferencia entre potencia nominal y pico de arranque LRA en 4 horas"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Protocolo técnico práctico para en cortes cortos de 4 horas**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Autonomía segura en interiores sin humos ni ruido",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "Un motor de portón residencial de **1/3 HP a 1/2 HP** suele consumir entre **350W y 550W** en movimiento continuo durante 15 segundos, pero su corriente de rotor bloqueado (**LRA**) genera un pico de **1200W a 1800W** al iniciar la marcha. En bombas de agua periféricas o centrífugas de **1/2 HP** (**370W–500W**), el pico oscila entre **1500W y 2200W**, mientras que una de **1 HP** (**750W**) puede exigir hasta **2800W–3000W** en el arranque. Para un apagón corto de 4 horas, la **Jackery Explorer 1000 Plus** (**2000W** continuos / **4000W** pico) o la **Jackery Explorer 1000 v2** (**1500W** / **3000W** pico) entregan el margen necesario. Puedes ampliar este criterio en el [hub de cortes de luz y respaldo en casa](/cortes-de-luz-y-respaldo-en-casa/)."
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Tabla de potencia pico y consumo real en un corte de 4 horas"
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Qué Potencia Pico Exige un Portón Eléctrico o Bomba de Agua en un Apagón (en Cortes Cortos de 4 Horas)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Equipo motorizado doméstico",
+        "Potencia en marcha (W)",
+        "Pico de arranque estimado (W)",
+        "Consumo en 4h (uso intermitente)"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Portón corredizo/batiente 1/3 HP",
+          "350W – 450W",
+          "1100W – 1500W",
+          "~15Wh (6 aperturas de 15 seg)"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Portón pesado / doble hoja 1/2 HP",
+          "500W – 650W",
+          "1600W – 2100W",
+          "~25Wh (6 aperturas de 15 seg)"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Bomba periférica / presurizadora 1/2 HP",
+          "400W – 550W",
+          "1500W – 2200W",
+          "~180Wh – 250Wh (30 min totales)"
+        ],
+        [
+          "Bomba centrífuga de cisterna 1 HP",
+          "750W – 900W",
+          "2400W – 3000W",
+          "~380Wh – 450Wh (30 min totales)"
         ]
-      ]
+      ],
+      "caption": "Demanda de arranque y gasto energético acumulado durante un apagón corto de 4 horas"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Modos como X-Boost (EcoFlow) o Power Lifting (BLUETTI) reducen el voltaje para mover resistencias térmicas, pero no sirven para motores con tarjeta electrónica ni bombas con capacitor de arranque. Para portones y bombas, guíate siempre por la potencia continua pura (1800W–2000W) y el pico real sin caída de tensión.",
+      "title": "Cuidado con los modos de reducción de voltaje en motores"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Qué Potencia Pico Exige un Portón Eléctrico o Bomba de Agua en un Apagón (en Cortes Cortos de 4 Horas)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Protocolo técnico práctico para en cortes cortos de 4 horas, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Autonomía segura en interiores sin humos ni ruido)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Pasos seguros para conectar el portón o bomba en un corte de 4 horas"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "**Desconecta otras cargas pesadas antes de accionar:** Durante los 20 segundos que sube el portón o arranca la bomba, asegúrate de no tener microondas ni cafeteras en la misma estación.",
+        "**Verifica compatibilidad de voltaje (120V vs 220V):** Los modelos estándar de Amazon EE. UU. entregan **120V AC**; si tu bomba o motor de portón opera a **220V**, necesitarás un autotransformador elevador de al menos **3000VA** o un equipo compatible.",
+        "**Planifica cortes más largos y seguridad eléctrica:** Si el apagón se extiende, revisa [qué ocurre en cortes de 24 horas completas](/cortes-de-luz-y-respaldo-en-casa/respaldo-porton-electrico-o-bomba-agua-corte-de-luz-apagon-24-horas/) y cómo actuar en [casas familiares con nevera grande](/cortes-de-luz-y-respaldo-en-casa/respaldo-porton-electrico-o-bomba-agua-corte-de-luz-casa-familiar/)."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Comprueba en nuestro Asesor IA si tu bomba o portón encaja con los inversores de 1800W–2000W y revisa la disponibilidad actual de estos modelos en las tarjetas de Amazon integradas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Qué Potencia Pico Exige un Portón Eléctrico o Bomba de Agua en un Apagón (en Cortes Cortos de 4 Horas)?",
-      "a": "El parámetro clave de referencia es Autonomía segura en interiores sin humos ni ruido, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Una estación portátil de 1 kWh puede arrancar una bomba de agua en un corte de 4 horas?",
+      "a": "Sí, siempre que la bomba no supere 1/2 HP a 3/4 HP (pico de hasta 2200W). Modelos como la Jackery Explorer 1000 Plus (2000W continuos / 4000W pico) o la BLUETTI AC180 (1800W / 2700W pico) arrancan motores pequeños sin problema durante un corte de 4 horas."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Cuánta batería gasta abrir y cerrar un portón eléctrico en 4 horas?",
+      "a": "El consumo energético es mínimo, entre 15Wh y 25Wh en total por unas seis aperturas y cierres. El único requisito crítico es que el inversor soporte entre 1200W y 2000W de pico durante el primer segundo de arranque."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Sirve el modo X-Boost o Power Lifting para mover un motor de portón?",
+      "a": "No es recomendable en tarjetas electrónicas de portones ni en bombas de agua con capacitor, ya que reducen el voltaje de salida y pueden sobrecalentar el bobinado o bloquear la placa lógica del portón. Usa siempre salida de onda sinusoidal pura a voltaje nominal."
     }
   ],
   "related": [
-    "/cortes-de-luz-y-respaldo-en-casa/",
-    "/cortes-de-luz-y-respaldo-en-casa/respaldo-porton-electrico-o-bomba-agua-corte-de-luz-oficina-remota/",
-    "/cortes-de-luz-y-respaldo-en-casa/respaldo-porton-electrico-o-bomba-agua-corte-de-luz-tormentas-huracanes/",
-    "/cortes-de-luz-y-respaldo-en-casa/respaldo-porton-electrico-o-bomba-agua-corte-de-luz-zona-cortes-frecuentes/"
+    "/cortes-de-luz-y-respaldo-en-casa/respaldo-porton-electrico-o-bomba-agua-corte-de-luz-apagon-24-horas/",
+    "/cortes-de-luz-y-respaldo-en-casa/respaldo-porton-electrico-o-bomba-agua-corte-de-luz-casa-familiar/",
+    "/cortes-de-luz-y-respaldo-en-casa/respaldo-porton-electrico-o-bomba-agua-corte-de-luz-zona-cortes-frecuentes/",
+    "/cortes-de-luz-y-respaldo-en-casa/como-proteger-estacion-contra-subidas-de-voltaje-cuando-vuelve-luz-apagon-24-horas/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/respaldo-porton-electrico-o-bomba-agua-corte-de-luz-apagon-4-horas.webp"
 }

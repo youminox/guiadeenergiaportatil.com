@@ -4,144 +4,88 @@
   "path": "/compatibilidad-solar-mppt-y-carga/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-paneles-400w/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como afecta la sombra parcial de una rama al panel solar paneles 400w",
   "title": "Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 350W–400W)",
-  "seoTitle": "Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 350W–400W) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 350W–400W): Análisis MPPT aplicado con paneles de 350w–400w. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 350W–400W): Análisis MPPT aplicado con paneles de 350w–400w (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 350W–400W), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado con paneles de 350w–400w). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 350W–400W) | guiadeenergiaportatil.com",
+  "metaDescription": "Por qué la sombra parcial afecta a paneles de 350W–400W, ventajas de la tecnología half-cut y cómo evitar puntos calientes en tu estación.",
+  "excerpt": "Descubre cómo gestionan la sombra parcial los paneles solares de 350W–400W, el rol de la arquitectura half-cut y cómo evitar puntos calientes que dañan las celdas.",
+  "quickAnswer": "Un panel de 350W–400W trabaja a 34V–41V con 10A–11A y usa diodos bypass o diseño half-cut para aislar secciones sombreadas. Si la sombra cruza todas sus subcadenas, pierde hasta el 75 % de potencia y genera puntos calientes. Ubícalo en claros amplios y revisa que todos los pliegues queden planos.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-220w-bifacial-solar",
-    "ecoflow-delta-2",
-    "cable-solar-mc4-xt60i"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Low-angle outdoor photograph looking across monocrystalline solar panels toward the station LCD: portable LiFePO4 power station and foldable solar setup demonstrating como afecta la sombra parcial de una rama al panel solar paneles 400w highlighting como afecta la sombra parcial de una rama al panel solar paneles 400w, on a sunny wooden mountain cabin porch facing afternoon sun, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Three-quarter 50mm studio-natural close-up shot: realistic scene illustrating 'Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 350W–400W)' (como afecta la sombra parcial de una rama al panel solar paneles 400w) for guiadeenergiaportatil.com, featuring equipment in olive sage green with anodized silver accents, inside a bright contemporary apartment with minimalist decor, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 350W–400W)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 350W–400W)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado con paneles de 350w–400w** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "Despliegas un potente panel portátil de **350W o 400W** en el jardín durante un corte de luz para recargar una estación de **1 kWh o 2 kWh** lo más rápido posible. Con **2.4 metros de envergadura**, la esquina inferior del módulo queda bajo la sombra proyectada por la cerca perimetral mientras el resto recibe sol pleno. En minutos, la carga pasa de **340W** a **95W** y la superficie sombreada empieza a calentarse de forma desigual."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 350W–400W)"
+      "text": "Por qué el alto voltaje de un panel de 400W exige diodos bypass robustos"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado con paneles de 350w–400w**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
+      "text": "Los paneles portátiles de **350W–400W** trabajan con voltajes más altos que los de **100W**, alcanzando típicamente **40V–48V en circuito abierto (Voc)** y **34V–41V en trabajo (Vmp)** con **10A–11A**. Esto significa que integran muchas más celdas en serie y suelen repartirse en **3 subcadenas con 3 diodos bypass** (o arquitectura de **media celda / half-cut**). Si una sombra cubre una celda, los **10A** que generan las demás celdas se desvían por el diodo correspondiente, evitando daños térmicos, pero reduciendo la producción en un **33 %** por cada sección afectada. Profundiza en estos límites en el [hub de compatibilidad solar MPPT y carga](/compatibilidad-solar-mppt-y-carga/)."
+    },
+    {
+      "type": "h2",
+      "text": "Efecto térmico y pérdidas en días calurosos con sombra parcial"
+    },
+    {
+      "type": "p",
+      "text": "En un panel de **400W**, la energía retenida en una celda parcialmente tapada sin vía de escape se convierte rápidamente en calor localizado (**hot spot**), elevando la temperatura de esa zona por encima de **70 °C**. Ese calor no solo degrada la lámina **ETFE** o el encapsulado **EVA** a largo plazo, sino que hace caer el voltaje **Vmp** de las celdas vecinas. Si quieres saber cómo se comporta el voltaje con altas temperaturas, revisa qué pasa al [mezclar paneles solares en verano a +35 °C](/compatibilidad-solar-mppt-y-carga/como-combinar-paneles-de-distinta-potencia-o-marca-sin-perdidas-verano-y-calor/)."
     },
     {
       "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "variant": "fabricante",
+      "text": "Estabilidad del ángulo en paneles de 400W",
+      "title": "Evita el pandeo de los pliegues centrales"
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Cómo desplegar módulos de 350W–400W para evitar sombras y caídas de vataje"
     },
     {
-      "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 350W–400W)",
-      "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
-      ],
-      "rows": [
-        [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
-        ],
-        [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
-        ],
-        [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 350W–400W)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado con paneles de 350w–400w, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "type": "p",
+      "text": "Debido a su peso (**12 a 16 kg**) y gran tamaño, mover un panel de **400W** cada hora es incómodo; conviene acertar en la ubicación inicial aplicando estas prácticas:"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "Colócalo sobre una superficie despejada donde ni cercas, antenas ni aleros proyecten sombra entre las **10:00 y las 15:00**.",
+        "Si es un panel portátil de **4 pliegues**, asegúrate de que todos los soportes traseros estén a la misma altura para que una hoja no haga sombra sobre la siguiente.",
+        "En días de cielo cubierto donde no existe sombra directa pero sí baja radiación, compara el rendimiento esperado en nuestra guía de [paneles en invierno y días nublados](/compatibilidad-solar-mppt-y-carga/cuanta-energia-genera-un-panel-portatil-en-dia-nublado-invierno-y-nubes/).",
+        "Verifica que el **Voc** de **48V** de un panel de **400W** no supere el límite de tu estación (es incompatible con puertos de **28V**)."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Consulta las especificaciones y disponibilidad actual de paneles portátiles de **350W–400W** compatibles con tu estación en las tarjetas de Amazon integradas en esta página o pide ayuda a nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (con Paneles de 350W–400W)?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Puedo usar un panel de 400W en cualquier estación de energía portátil?",
+      "a": "Los paneles de 400W suelen tener un Voc de 44V a 49V, por lo que están diseñados para estaciones con entrada solar de al menos 50V–60V o superior (como DELTA 2, AC180, AC200L o DELTA Pro)."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Por qué un panel de 400W half-cut resiste mejor la sombra de una cerca?",
+      "a": "Los paneles half-cut dividen el módulo en dos mitades independientes en paralelo; si una sombra tapa la parte inferior, la mitad superior sigue produciendo el 50 % de la potencia sin sufrir el bloqueo total de un panel convencional."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Qué es un punto caliente o hot spot en un panel de 400W?",
+      "a": "Un punto caliente ocurre cuando una celda sombreada actúa como resistencia y disipa la energía de las demás celdas en forma de calor intenso, pudiendo amarillear o delaminar el panel con el tiempo."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/como-funciona-panel-bifacial-en-arena-concreto-y-cesped-estaciones-limite-50v-60v/",
-    "/compatibilidad-solar-mppt-y-carga/como-funciona-panel-bifacial-en-arena-concreto-y-cesped-estaciones-limite-150v/",
-    "/compatibilidad-solar-mppt-y-carga/como-funciona-panel-bifacial-en-arena-concreto-y-cesped-paneles-100w/"
+    "/compatibilidad-solar-mppt-y-carga/como-combinar-paneles-de-distinta-potencia-o-marca-sin-perdidas-verano-y-calor/",
+    "/compatibilidad-solar-mppt-y-carga/cuanta-energia-genera-un-panel-portatil-en-dia-nublado-estaciones-limite-28v/",
+    "/compatibilidad-solar-mppt-y-carga/cuanta-energia-genera-un-panel-portatil-en-dia-nublado-paneles-100w/",
+    "/compatibilidad-solar-mppt-y-carga/cuanta-energia-genera-un-panel-portatil-en-dia-nublado-invierno-y-nubes/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-paneles-400w.webp"
 }

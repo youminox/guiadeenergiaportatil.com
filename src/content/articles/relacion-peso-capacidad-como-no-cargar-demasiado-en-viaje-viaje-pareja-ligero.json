@@ -4,144 +4,119 @@
   "path": "/energia-para-camping-viajes-y-camper/relacion-peso-capacidad-como-no-cargar-demasiado-en-viaje-viaje-pareja-ligero/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "relacion peso capacidad como no cargar demasiado en viaje viaje pareja ligero",
   "title": "Equilibrio Entre Peso (kg) y Capacidad (Wh) para Viajar Cómodo (en Viaje Ligero de Pareja)",
-  "seoTitle": "Equilibrio Entre Peso (kg) y Capacidad (Wh) para Viajar Cómodo (en Viaje Ligero de Pareja) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Equilibrio Entre Peso (kg) y Capacidad (Wh) para Viajar Cómodo (en Viaje Ligero de Pareja): Dimensionamiento práctico en viaje ligero de pareja. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Equilibrio Entre Peso (kg) y Capacidad (Wh) para Viajar Cómodo (en Viaje Ligero de Pareja): Dimensionamiento práctico en viaje ligero de pareja (Energía móvil silenciosa, ligera y recargable en ruta).",
-  "quickAnswer": "Respecto a Equilibrio Entre Peso (kg) y Capacidad (Wh) para Viajar Cómodo (en Viaje Ligero de Pareja), la clave práctica es Energía móvil silenciosa, ligera y recargable en ruta (Dimensionamiento práctico en viaje ligero de pareja). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Equilibrio Entre Peso (kg) y Capacidad (Wh) para Viajar Cómodo (en Viaje Ligero de Pareja) | guiadeenergiaportatil.com",
+  "metaDescription": "Equilibrio peso (kg) y capacidad (Wh) en viaje ligero de pareja: cuándo bastan 3.75 a 6 kg (300–512Wh) y cómo evitar cargar 1 kWh innecesario.",
+  "excerpt": "Encuentra el equilibrio perfecto entre peso ligero (99Wh a 512Wh en 1–6 kg) y autonomía real para viajes de pareja sin cargar estaciones voluminosas de 1 kWh.",
+  "quickAnswer": "En viajes ligeros de pareja, evita cargar más de 6 kg. Si solo alimentas laptops, cámaras y móviles por USB-C PD 100W, basta una unidad de 3.75 kg (~300Wh) o 99Wh si vuelas en avión; si sumas nevera portátil 12V, el punto dulce son 512Wh en 6 kg.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Low-angle outdoor photograph looking across monocrystalline solar panels toward the station LCD: portable LiFePO4 power station and foldable solar setup demonstrating relacion peso capacidad como no cargar demasiado en viaje viaje pareja ligero highlighting relacion peso capacidad como no cargar demasiado en viaje viaje pareja ligero, on a neat workshop bench beside a digital wattmeter and 10AWG MC4 cables, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Equilibrio Entre Peso (kg) y Capacidad (Wh) para Viajar Cómodo (en Viaje Ligero de Pareja)' (relacion peso capacidad como no cargar demasiado en viaje viaje pareja ligero) for guiadeenergiaportatil.com, featuring equipment in sleek titanium silver with carbon-gray texture, on a clean stone countertop with neatly arranged accessories, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Equilibrio Entre Peso (kg) y Capacidad (Wh) para Viajar Cómodo (en Viaje Ligero de Pareja)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Equilibrio Entre Peso (kg) y Capacidad (Wh) para Viajar Cómodo (en Viaje Ligero de Pareja)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Dimensionamiento práctico en viaje ligero de pareja** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Energía móvil silenciosa, ligera y recargable en ruta**)."
+      "text": "Viajar ligero en pareja —ya sea en un coche compacto urbano, en tren o alternando alojamientos rurales y campamentos minimalistas— penaliza cualquier equipo que supere los 10 kg. Cuando tu equipaje se resume en dos mochilas, un par de cámaras, teléfonos y dos portátiles para trabajar o editar fotos, cargar una estación pesada de 15 kg diseñada para alimentar microondas resulta absurdo. En [nuestras guías de energía portátil](/energia-para-camping-viajes-y-camper/), la clave para viajar ligero está en eliminar el inversor AC innecesario."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Equilibrio Entre Peso (kg) y Capacidad (Wh) para Viajar Cómodo (en Viaje Ligero de Pareja)"
+      "text": "De 3.75 kg a 6 kg: el rango exacto para viajar en pareja sin estorbos"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Dimensionamiento práctico en viaje ligero de pareja**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Energía móvil silenciosa, ligera y recargable en ruta",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Si viajas sin nevera de compresor, una unidad ultracompacta de **~3.75 kg** con salida **USB-C PD de 100W** cabe dentro de una mochila estándar y alimenta una laptop durante **~4.5 horas** o un router Wi-Fi hasta **16 horas** sin encender ningún inversor. Si el viaje incluye tramos en avión, recuerda el límite aeronáutico de **100Wh** en equipaje de mano (ej. baterías de **99Wh** capaces de dar **5–6 horas** de respaldo a portátiles y drones). Para escapadas en coche compacto con nevera pequeña 12V, el punto dulce sube a **512Wh en solo 6 kg**: suficiente para **~7–8 horas** de laptop o **22–26 horas** de frío portátil."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Equilibrio Entre Peso (kg) y Capacidad (Wh) para Viajar Cómodo (en Viaje Ligero de Pareja)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Formato ligero",
+        "Peso real",
+        "Capacidad y puerto clave",
+        "Escenario ideal en pareja"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "De cabina (vuelo)",
+          "< 1 kg",
+          "99Wh / USB-C PD 100W",
+          "Equipaje de mano en avión, cámaras, drones y laptop (5–6 h)"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Mochila off-grid",
+          "3.75 kg",
+          "~300Wh / USB-C PD 100W",
+          "Senderismo, tren o trabajo remoto ligero sin nevera 12V"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Punto dulce coche compacto",
+          "6.0 kg",
+          "512Wh LiFePO4",
+          "Fin de semana con nevera 12V (~22–26 h) y portátiles"
+        ],
+        [
+          "Salto a 1 kWh ligero",
+          "10.8 kg",
+          "1070Wh (Jackery Explorer 1000 v2)",
+          "Solo si planean electrodomésticos AC o más de 3 días sin enchufes"
         ]
-      ]
+      ],
+      "caption": "Comparativa de pesos ligeros para viajes en pareja"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Equilibrio Entre Peso (kg) y Capacidad (Wh) para Viajar Cómodo (en Viaje Ligero de Pareja)"
+      "text": "Cómo multiplicar la autonomía real usando solo puertos DC"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Dimensionamiento práctico en viaje ligero de pareja, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Energía móvil silenciosa, ligera y recargable en ruta)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
+      "type": "p",
+      "text": "La diferencia entre que una batería de **6 kg** dure todo el fin de semana o se agote el sábado por la tarde radica en cómo conectas tus equipos. Cargar dos laptops por sus ladrillos de pared en el enchufe AC desperdicia energía en doble conversión (DC a AC y de nuevo a DC). Al usar cables **USB-C PD de 100W** directos, conservas casi toda la capacidad química útil, permitiéndote incluso [alimentar equipo fotográfico y drones en pareja](/energia-para-camping-viajes-y-camper/cargar-drones-camaras-y-bicicletas-electricas-en-expedicion-bosque-nublado/) o [gestionar abrigo ligero en noches frescas](/energia-para-camping-viajes-y-camper/manta-termica-y-calefactor-12v-en-camping-de-invierno-festival-o-pesca/)."
+    },
+    {
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "Verifica siempre la regla de los 100Wh antes de volar",
+      "title": "Restricciones de equipaje aéreo"
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Criterios para no pasarte de kilos en viajes ligeros de pareja"
     },
     {
-      "type": "ul",
+      "type": "ol",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "**Elige una sola estación compartida** con al menos dos puertos USB-C de alta potencia (100W + 30W/60W) para cargar ambos equipos a la vez.",
+        "**Evita llevar hervidores o cafeteras eléctricas** en viajes minimalistas; un hornillo de gas compacto pesa 100 g y no exige cargar 12 kg de batería.",
+        "**Recarga en cafeterías o paradas breves** si llevas modelos rápidos; en menos de una hora recuperas autonomía completa para varios días."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Revisa las opciones compactas de 99Wh, 3.75 kg y 512Wh en las tarjetas de Amazon integradas en esta página, o consulta al Asesor IA para confirmar si te conviene quedarte en 6 kg o subir a 1 kWh."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Equilibrio Entre Peso (kg) y Capacidad (Wh) para Viajar Cómodo (en Viaje Ligero de Pareja)?",
-      "a": "El parámetro clave de referencia es Energía móvil silenciosa, ligera y recargable en ruta, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Vale la pena cargar una estación de 10.8 kg para un viaje de pareja?",
+      "a": "Solo si la pareja lleva nevera de compresor para más de dos días sin conducir o necesita conectar aparatos AC de 1500W. Para móviles, cámaras, drones y portátiles por USB-C, 512Wh en 6 kg (o 3.75 kg en mochila) resulta mucho más cómodo."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Qué capacidad máxima en Wh puedo llevar en el avión para un viaje ligero?",
+      "a": "Las aerolíneas limitan las baterías de litio en cabina a un máximo de 100Wh por unidad (con excepciones aprobadas hasta 160Wh). Una batería portátil de 99Wh con USB-C PD de 100W cumple la normativa para equipaje de mano."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Cuántos días dura una estación de 512Wh para dos personas sin nevera?",
+      "a": "Con un consumo combinado de dos teléfonos, luces LED y una laptop de uso moderado por USB-C PD, una estación de 512Wh (6 kg) rinde cómodamente entre 2 y 3 días antes de requerir recarga."
     }
   ],
   "related": [
-    "/energia-para-camping-viajes-y-camper/",
-    "/energia-para-camping-viajes-y-camper/cocinar-en-camping-con-bateria-placa-induccion-vs-gas-playa-y-calor/",
-    "/energia-para-camping-viajes-y-camper/cocinar-en-camping-con-bateria-placa-induccion-vs-gas-montana-y-frio/",
-    "/energia-para-camping-viajes-y-camper/cocinar-en-camping-con-bateria-placa-induccion-vs-gas-bosque-nublado/"
+    "/energia-para-camping-viajes-y-camper/manta-termica-y-calefactor-12v-en-camping-de-invierno-festival-o-pesca/",
+    "/energia-para-camping-viajes-y-camper/cargar-drones-camaras-y-bicicletas-electricas-en-expedicion-furgoneta-camper/",
+    "/energia-para-camping-viajes-y-camper/cargar-drones-camaras-y-bicicletas-electricas-en-expedicion-bosque-nublado/",
+    "/energia-para-camping-viajes-y-camper/cargar-drones-camaras-y-bicicletas-electricas-en-expedicion-expedicion-7-dias/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/relacion-peso-capacidad-como-no-cargar-demasiado-en-viaje-viaje-pareja-ligero.webp"
 }

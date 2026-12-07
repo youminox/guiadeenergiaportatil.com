@@ -4,144 +4,88 @@
   "path": "/compatibilidad-solar-mppt-y-carga/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-estaciones-limite-150v/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como afecta la sombra parcial de una rama al panel solar estaciones limite 150v",
   "title": "Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Estaciones de 145V–150V (AC200L / DELTA Pro))",
-  "seoTitle": "Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Estaciones de 145V–150V (AC200L / DELTA Pro)) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Estaciones de 145V–150V (AC200L / DELTA Pro)): Análisis MPPT aplicado en estaciones de 145v–150v (ac200l / delta pro). Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Estaciones de 145V–150V (AC200L / DELTA Pro)): Análisis MPPT aplicado en estaciones de 145v–150v (ac200l / delta pro) (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Estaciones de 145V–150V (AC200L / DELTA Pro)), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado en estaciones de 145v–150v (ac200l / delta pro)). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
-  "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-220w-bifacial-solar",
-    "ecoflow-delta-2",
-    "cable-solar-mc4-xt60i"
-  ],
+  "seoTitle": "Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Estaciones de 145V–150V (AC200L / DELTA Pro)) | guiadeenergiaportatil.com",
+  "metaDescription": "Cómo afecta la sombra parcial en estaciones de 145V–150V (AC200L, DELTA Pro), papel de los diodos bypass y diseño de strings resistentes.",
+  "excerpt": "Analizamos cómo afecta la sombra parcial a cadenas solares de hasta 145V–150V (AC200L / DELTA Pro), el rol de los diodos bypass y la mejor topología 2S2P.",
+  "quickAnswer": "En estaciones de 145V–150V como BLUETTI AC200L o EcoFlow DELTA Pro, el amplio margen de voltaje permite que los diodos bypass aíslen una sección sombreada sin apagar el MPPT. Sin embargo, usar paneles plegables sin diodos o celdas en serie sin paralelo (2S2P) puede tumbar la corriente de todo el string.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Overhead flat-lay knolling composition showcasing power station, foldable panel and MC4/XT60i cables (35mm lens): portable LiFePO4 power station and foldable solar setup demonstrating como afecta la sombra parcial de una rama al panel solar estaciones limite 150v highlighting como afecta la sombra parcial de una rama al panel solar estaciones limite 150v, on a coastal beach camp table sheltered under a canvas awning, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Estaciones de 145V–150V (AC200L / DELTA Pro))' (como afecta la sombra parcial de una rama al panel solar estaciones limite 150v) for guiadeenergiaportatil.com, featuring equipment in terracotta copper accent with matte slate body, on a matte dark-gray technical mat with measuring tools nearby, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Estaciones de 145V–150V (AC200L / DELTA Pro))"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Estaciones de 145V–150V (AC200L / DELTA Pro))** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado en estaciones de 145v–150v (ac200l / delta pro)** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "Al instalar un arreglo de **800W a 1200W** en serie conectado a una estación de alta tensión como la **BLUETTI AC200L** (límite **145V**) o la **EcoFlow DELTA Pro** (**150V**), podrías asumir que tanto voltaje de reserva vuelve irrelevante la sombra de una rama. Sin embargo, si esa sombra cae sobre un panel sin diodos suficientes o en una cadena mal orientada, puede arrastrar la corriente de todo el string y recortar cientos de watts en segundos."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Estaciones de 145V–150V (AC200L / DELTA Pro))"
+      "text": "Ventajas reales de trabajar entre 80V y 130V frente a sombras parciales"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado en estaciones de 145v–150v (ac200l / delta pro)**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
+      "text": "La gran ventaja de una ventana de **145V–150V** es su enorme margen de voltaje sobre el umbral mínimo de arranque (**11V–32V** según modelo). Cuando conectas **3 o 4 paneles rígidos en serie** y una rama tapa un tercio de un panel, el diodo bypass de esa subcadena se activa: pierdes unos **10V–12V** del total de **110V**, pero el string sigue operando a **98V** y mantiene un flujo estable sin apagar el inversor solar. Para dominar estas arquitecturas, visita el [hub de compatibilidad solar MPPT y carga](/compatibilidad-solar-mppt-y-carga/)."
+    },
+    {
+      "type": "h2",
+      "text": "El riesgo oculto: puntos calientes y cadenas mixtas en 150V"
+    },
+    {
+      "type": "p",
+      "text": "Si en lugar de paneles rígidos con **3 diodos bypass** utilizas paneles portátiles plegables de tela **ETFE** que solo traen **1 o ningún diodo**, la corriente de **8A–10A** de los paneles iluminados intentará atravesar la celda sombreada, elevando su temperatura y derrumbando todo el string de **150V** hasta los **150W**. Además, conviene revisar qué sucede cuando decides [mezclar paneles solares de distinto wattaje de 200W–220W](/compatibilidad-solar-mppt-y-carga/como-combinar-paneles-de-distinta-potencia-o-marca-sin-perdidas-paneles-200w/) dentro de una misma cadena en serie."
     },
     {
       "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "variant": "fabricante",
+      "text": "Cuidado con el límite térmico del Voc",
+      "title": "Margen de seguridad en mañanas frías"
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Cómo diseñar un string resistente a sombras para AC200L y DELTA Pro"
     },
     {
-      "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Estaciones de 145V–150V (AC200L / DELTA Pro))",
-      "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
-      ],
-      "rows": [
-        [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
-        ],
-        [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
-        ],
-        [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Estaciones de 145V–150V (AC200L / DELTA Pro))"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado en estaciones de 145v–150v (ac200l / delta pro), mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "type": "p",
+      "text": "Para blindar tu estación de alta capacidad contra sombras móviles de árboles, chimeneas o pérgolas, aplica esta lista de verificación técnica al armar tu circuito:"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "Prioriza paneles de **media celda (half-cut)** con al menos **3 diodos de derivación** en la caja de conexiones trasera.",
+        "Si tienes dos orientaciones de sol o sombras frecuentes en un sector, divide en **2 cadenas en paralelo** (por ejemplo, **2S2P**) siempre respetando el tope de amperaje de la estación.",
+        "Deja un colchón de al menos **15 % bajo el límite máximo de 145V–150V** al sumar el **Voc** de los paneles para evitar bloqueos en días fríos.",
+        "Compara el rendimiento real de módulos pequeños bajo cielo cubierto en nuestra guía de [paneles de 100W en día nublado](/compatibilidad-solar-mppt-y-carga/cuanta-energia-genera-un-panel-portatil-en-dia-nublado-paneles-100w/)."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Explora los paneles rígidos y plegables compatibles con entradas de hasta **150V** en las tarjetas de Amazon integradas en esta página o consulta al Asesor IA para calcular tu configuración exacta sin riesgo de sobretensión."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Por Qué la Sombra en Una Sola Celda Cae Toda la Producción y Cómo Evitarlo (en Estaciones de 145V–150V (AC200L / DELTA Pro))?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Si tengo 4 paneles en serie en una DELTA Pro y uno recibe sombra, se apagan los otros 3?",
+      "a": "Si los paneles tienen diodos bypass funcionales, la pérdida se limita a la subcadena sombreada (aproximadamente un tercio de ese panel) porque los otros 2 o 3 paneles en serie mantienen el voltaje alto para el MPPT."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Conviene más 4S o 2S2P cuando hay árboles cerca de la instalación?",
+      "a": "Una configuración 2S2P (dos pares en serie unidos en paralelo) reduce la caída global si la sombra afecta siempre a un mismo lado, manteniendo el voltaje dentro de la zona ideal del MPPT sin rozar los 150V."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Todos los paneles solares traen diodos bypass integrados?",
+      "a": "No siempre: muchos paneles portátiles plegables solo incluyen 1 diodo o ninguno para ahorrar peso, lo que los hace mucho más vulnerables a la sombra parcial que los paneles rígidos de marco de aluminio."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/carga-simultanea-pass-through-solar-mientras-usas-la-estacion-camper-y-techo/",
-    "/compatibilidad-solar-mppt-y-carga/carga-simultanea-pass-through-solar-mientras-usas-la-estacion-balcon-departamento/",
-    "/compatibilidad-solar-mppt-y-carga/como-funciona-panel-bifacial-en-arena-concreto-y-cesped-estaciones-limite-28v/"
+    "/compatibilidad-solar-mppt-y-carga/como-combinar-paneles-de-distinta-potencia-o-marca-sin-perdidas-paneles-200w/",
+    "/compatibilidad-solar-mppt-y-carga/como-combinar-paneles-de-distinta-potencia-o-marca-sin-perdidas-verano-y-calor/",
+    "/compatibilidad-solar-mppt-y-carga/cuanta-energia-genera-un-panel-portatil-en-dia-nublado-estaciones-limite-28v/",
+    "/compatibilidad-solar-mppt-y-carga/cuanta-energia-genera-un-panel-portatil-en-dia-nublado-paneles-100w/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-estaciones-limite-150v.webp"
 }

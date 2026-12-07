@@ -4,144 +4,110 @@
   "path": "/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-emergencia-hogar/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "a que porcentaje guardar estacion portatil meses sin usar emergencia hogar",
   "title": "A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (como Respaldo de Emergencia Guardado)",
-  "seoTitle": "A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (como Respaldo de Emergencia Guardado) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (como Respaldo de Emergencia Guardado): Cuidado electroquímico y BMS aplicado como respaldo de emergencia guardado. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (como Respaldo de Emergencia Guardado): Cuidado electroquímico y BMS aplicado como respaldo de emergencia guardado (Conservación de hasta 10 años y miles de ciclos útiles).",
-  "quickAnswer": "Respecto a A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (como Respaldo de Emergencia Guardado), la clave práctica es Conservación de hasta 10 años y miles de ciclos útiles (Cuidado electroquímico y BMS aplicado como respaldo de emergencia guardado). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (como Respaldo de Emergencia Guardado) | guiadeenergiaportatil.com",
+  "metaDescription": "A qué porcentaje (60–80 %) guardar tu estación portátil en casa como respaldo de emergencia, cómo evitar drenaje fantasma del inversor y cuándo recargarla.",
+  "excerpt": "Cómo equilibrar la preparación ante apagones en casa sin degradar tu estación LiFePO4: por qué guardarla al 70–80 % es mejor que al 100 % y cada cuánto revisarla.",
+  "quickAnswer": "Si guardas tu estación portátil en casa para emergencias, mantenla entre un 70 % y un 80 % de carga en un armario fresco, completamente apagada y desenchufada. Así conservas cerca del 80 % de su autonomía para un apagón inmediato sin someter las celdas LiFePO4 al estrés de permanecer al 100 % durante meses.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Low-angle outdoor photograph looking across monocrystalline solar panels toward the station LCD: portable LiFePO4 power station and foldable solar setup demonstrating a que porcentaje guardar estacion portatil meses sin usar emergencia hogar highlighting a que porcentaje guardar estacion portatil meses sin usar emergencia hogar, on a sunny wooden mountain cabin porch facing afternoon sun, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Side-profile technical detail shot on 85mm prime lens: realistic scene illustrating 'A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (como Respaldo de Emergencia Guardado)' (a que porcentaje guardar estacion portatil meses sin usar emergencia hogar) for guiadeenergiaportatil.com, featuring equipment in graphite gray with subtle amber indicator details, in a clean modern garage or studio corner with slate flooring, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (como Respaldo de Emergencia Guardado)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (como Respaldo de Emergencia Guardado)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Cuidado electroquímico y BMS aplicado como respaldo de emergencia guardado** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conservación de hasta 10 años y miles de ciclos útiles**)."
+      "text": "Guardar una estación portátil en un armario por si se va la luz en el barrio plantea un dilema real: quieres tener toda la autonomía lista para un apagón nocturno, pero sabes que dejar una batería al **100 %** durante medio año desgasta las celdas. En equipos de respaldo doméstico como una **Jackery Explorer 1000 Plus** de **1264Wh** o una **Anker SOLIX C1000** de **1056Wh**, la clave está en distinguir entre un equipo conectado en modo UPS continuo y una unidad guardada fuera de la red eléctrica. Puedes repasar los fundamentos químicos en el [hub de baterías LiFePO4, ciclos y vida útil](/baterias-lifepo4-ciclos-y-vida-util/)."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (como Respaldo de Emergencia Guardado)"
-    },
-    {
-      "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Cuidado electroquímico y BMS aplicado como respaldo de emergencia guardado**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conservación de hasta 10 años y miles de ciclos útiles",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "El equilibrio entre reserva de apagón y salud química en casa"
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (como Respaldo de Emergencia Guardado)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Método de almacenamiento en casa",
+        "Nivel de carga sugerido",
+        "Autonomía lista (ej. equipo 1056Wh)",
+        "Frecuencia de revisión"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Guardado en armario (sin usar)",
+          "70 % – 80 %",
+          "~740Wh a 845Wh disponibles",
+          "Cada 3 a 4 meses"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Pausa larga entre temporadas de tormentas",
+          "60 % – 65 %",
+          "~630Wh a 685Wh disponibles",
+          "Cada 4 a 6 meses"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Conectada a pared (modo UPS activo)",
+          "Límite al 80 %–85 % por app",
+          "Conmutación <10–20 ms lista",
+          "Calibración cada 3 meses"
         ]
-      ]
+      ],
+      "caption": "Comparativa de estrategias para respaldo de emergencia guardado en el hogar"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (como Respaldo de Emergencia Guardado)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Cuidado electroquímico y BMS aplicado como respaldo de emergencia guardado, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conservación de hasta 10 años y miles de ciclos útiles)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Rutina práctica para mantener listo tu respaldo de emergencia"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "**Ubica la estación lejos de calderas, ventanas soleadas o garajes húmedos**: busca un estante interior entre **15 °C y 25 °C** con buena ventilación.",
+        "**Apunta al 75–80 % si vives en zona de cortes frecuentes**: en una **Jackery Explorer 1000 Plus** de **2000W**, ese margen sigue entregando más de **950Wh** reales para un router y una refrigeradora durante horas sin sufrir la tensión del 100 %.",
+        "**Desactiva el Wi-Fi o Bluetooth en espera** si el modelo permite apagar la radio inalámbrica, reduciendo la autodescarga mensual por debajo del **2 %**.",
+        "**Aplica una recarga rápida de cortesía si anuncian temporal**: gracias a cargas AC turbo de ~**58 minutos** como la de **Anker SOLIX C1000**, puedes subir del 70 % al 100 % justo antes de una tormenta."
       ]
     },
     {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Un error común al guardar el equipo de emergencia es apagar solo la pantalla con un toque corto. Si el inversor AC de **1800W** queda encendido en vacío, puede consumir entre **15W y 30W** por hora y agotar la batería en dos días dentro del armario. Confirma siempre la luz de estado apagada y revisa también las precauciones en [almacenamiento en climas cálidos y maletero](/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-clima-calido-verano/).",
+      "title": "Verifica que el inversor AC no quede en espera"
+    },
+    {
+      "type": "h2",
+      "text": "Cuándo conviene recargar y calibrar tu unidad de respaldo"
+    },
+    {
+      "type": "p",
+      "text": "Aunque las celdas **LiFePO4** pierden poca carga en reposo, el sistema de gestión (**BMS**) mantiene un consumo mínimo para monitorear voltajes y temperatura. Cada tres meses enciende la estación diez segundos para comprobar el porcentaje: si cayó por debajo del **50 %**, conéctala a la pared hasta volver al **75 %**. Una vez al año realiza un ciclo completo de verificación y ten presente [por qué las baterías LiFePO4 bloquean la carga bajo 0 °C](/baterias-lifepo4-ciclos-y-vida-util/por-que-bateria-lifepo4-bloquea-carga-bajo-cero-grados-calibracion-anual/) si la guardas en un sótano o cochera sin calefacción."
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Revisa la disponibilidad actualizada de estaciones de respaldo de 1 kWh en las tarjetas de Amazon de esta página o consulta al Asesor IA del sitio para dimensionar tus horas de respaldo en casa."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (como Respaldo de Emergencia Guardado)?",
-      "a": "El parámetro clave de referencia es Conservación de hasta 10 años y miles de ciclos útiles, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Alcanza un 70–80 % de carga si ocurre un corte de luz inesperado en casa?",
+      "a": "Sí. Con una capacidad de 1056Wh a 1264Wh, un 75 % equivale a unos 800–950Wh útiles, suficientes para mantener un router Wi-Fi más de 35 horas o una laptop varias jornadas mientras decides si necesitas recargar con panel solar o generador."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Es mejor dejarla enchufada a la pared todo el año por si se va la luz?",
+      "a": "No es recomendable dejarla al 100 % en carga flotante continua salvo que tu modelo permita fijar un límite de carga máxima al 80 % desde la app para funcionar como UPS permanente frente a cortes de luz en PC o router."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Cuánta carga pierde una estación guardada en un armario cada mes?",
+      "a": "Con el equipo totalmente apagado (sin inversores AC/DC ni Wi-Fi activos), una estación LiFePO4 suele perder entre 1 % y 3 % mensual, por lo que guardarla al 75 % ofrece un colchón seguro durante 3 a 6 meses."
     }
   ],
   "related": [
-    "/baterias-lifepo4-ciclos-y-vida-util/",
-    "/baterias-lifepo4-ciclos-y-vida-util/efecto-carga-rapida-ac-50-minutos-sobre-degradacion-celdas-almacenamiento-6-meses/",
-    "/baterias-lifepo4-ciclos-y-vida-util/efecto-carga-rapida-ac-50-minutos-sobre-degradacion-celdas-calibracion-anual/",
-    "/baterias-lifepo4-ciclos-y-vida-util/como-funciona-el-sistema-bms-proteccion-cortocircuito-y-termica-camping-invierno/"
+    "/baterias-lifepo4-ciclos-y-vida-util/por-que-bateria-lifepo4-bloquea-carga-bajo-cero-grados-clima-calido-verano/",
+    "/baterias-lifepo4-ciclos-y-vida-util/por-que-bateria-lifepo4-bloquea-carga-bajo-cero-grados-bluetti-ac-eb/",
+    "/baterias-lifepo4-ciclos-y-vida-util/por-que-bateria-lifepo4-bloquea-carga-bajo-cero-grados-calibracion-anual/",
+    "/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-clima-calido-verano/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-emergencia-hogar.webp"
 }

@@ -4,144 +4,110 @@
   "path": "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-bluetti-ac-eb/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "error overload sobrecarga como reiniciar y evitarlo bluetti ac eb",
   "title": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en BLUETTI AC y EB)",
-  "seoTitle": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en BLUETTI AC y EB) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en BLUETTI AC y EB): Diagnóstico técnico paso a paso en bluetti ac y eb. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en BLUETTI AC y EB): Diagnóstico técnico paso a paso en bluetti ac y eb (Recuperación rápida y operación segura sin riesgos).",
-  "quickAnswer": "Respecto a Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en BLUETTI AC y EB), la clave práctica es Recuperación rápida y operación segura sin riesgos (Diagnóstico técnico paso a paso en bluetti ac y eb). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en BLUETTI AC y EB) | guiadeenergiaportatil.com",
+  "metaDescription": "Guía para solucionar el error Overload en BLUETTI AC180 y serie EB: uso correcto de Power Lifting (2700W), límites con batería baja y reseteo paso a paso.",
+  "excerpt": "Descubre por qué salta el error Overload en BLUETTI AC180 y serie EB, cuándo activar Power Lifting de 2700W sin riesgo y cómo resetear la salida AC en cuatro pasos.",
+  "quickAnswer": "El error Overload en BLUETTI AC y EB aparece al exceder los 600W–1800W continuos, al usar Power Lifting (2700W) con motores no resistivos o al exigir potencia alta con menos del 10 % de batería. Desconecta la carga, apaga la salida AC y reinicia la unidad manteniendo POWER 3–5 segundos.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "bluetti-ac180",
-    "bluetti-pv200-solar",
-    "cable-solar-mc4-xt60i"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Wide editorial interior view of an apartment living space powered silently during a blackout: portable LiFePO4 power station and foldable solar setup demonstrating error overload sobrecarga como reiniciar y evitarlo bluetti ac eb highlighting error overload sobrecarga como reiniciar y evitarlo bluetti ac eb, on a coastal beach camp table sheltered under a canvas awning, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Close-up ergonomic grip and control panel perspective in crisp daylight: realistic scene illustrating 'Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en BLUETTI AC y EB)' (error overload sobrecarga como reiniciar y evitarlo bluetti ac eb) for guiadeenergiaportatil.com, featuring equipment in terracotta copper accent with matte slate body, in a clean modern garage or studio corner with slate flooring, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en BLUETTI AC y EB)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en BLUETTI AC y EB)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Diagnóstico técnico paso a paso en bluetti ac y eb** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Recuperación rápida y operación segura sin riesgos**)."
+      "text": "Tu **BLUETTI AC180** o unidad de la serie **EB** emite un pitido, enciende el indicador **Overload** (o código de error de sobrecarga en la app) y deja sin corriente los enchufes **AC**. En la arquitectura de BLUETTI, la causa suele estar en superar los **1800W** nominales en modo estándar, en conectar una carga inductiva con el modo **Power Lifting** activado o en exigir más potencia cuando la batería está por debajo del **10 %**."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en BLUETTI AC y EB)"
+      "text": "Modo estándar vs Power Lifting de 2700W en BLUETTI AC y EB"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Diagnóstico técnico paso a paso en bluetti ac y eb**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Recuperación rápida y operación segura sin riesgos",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "La **BLUETTI AC180** (**1152Wh**) incorpora un inversor de **1800W** continuos capaz de escalar hasta **2700W** con el modo **Power Lifting** habilitado desde la app o el menú avanzado. Al igual que otras tecnologías de elevación, **Power Lifting** reduce el voltaje de salida para sostener cargas puramente resistivas (como calentadores portátiles o hervidores) sin superar la corriente máxima de los transistores. Si mantienes **Power Lifting** apagado y enchufas una carga de **2000W**, saltará **Overload** de inmediato; pero si lo activas con una herramienta eléctrica o microondas que requiere voltaje nominal estricto, el aparato aumentará su demanda de amperaje y también provocará el corte. Además, cuando la batería **LiFePO4** baja del **5 %–10 %**, el **BMS** restringe la potencia máxima de descarga para proteger las celdas, reduciendo el umbral al que salta la sobrecarga. Si usas cargas ligeras y notas otros comportamientos extraños en pantalla, revisa qué ocurre con [cargas bajas como router o nevera](/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-bajo-consumo-router/) o cómo evitar [sobrecargas en camping y exteriores](/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-camping-exteriores/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en BLUETTI AC y EB)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Serie / Modelo BLUETTI",
+        "Potencia nominal AC",
+        "Power Lifting / Pico",
+        "Causa frecuente de Overload"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "EB3A / EB55 / EB70S",
+          "600W – 1000W",
+          "1200W – 1400W pico",
+          "Arranque de neveras grandes, cafeteras o secadores de pelo"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "AC180 (1152Wh)",
+          "1800W continuos",
+          "2700W Power Lifting",
+          "Power Lifting desactivado en resistencias >1800W o carga inductiva pesada"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Carga AC + Bypass UPS activo",
+          "Limitado por cable de pared",
+          "Según disyuntor de entrada AC",
+          "Superar la capacidad de paso (Pass-through) en modo UPS doméstico"
         ]
-      ]
+      ],
+      "caption": "Parámetros de sobrecarga y Power Lifting en BLUETTI AC180 y serie EB"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en BLUETTI AC y EB)"
+      "text": "Cómo borrar la alarma de Overload en el panel frontal y la app BLUETTI"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Diagnóstico técnico paso a paso en bluetti ac y eb, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Recuperación rápida y operación segura sin riesgos)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
+      "type": "callout",
+      "variant": "aviso",
+      "text": "A diferencia de equipos donde basta pulsar una vez el botón **AC**, en varios modelos **BLUETTI AC** y **EB** es necesario desactivar físicamente la salida **AC**, desconectar el equipo problemático y confirmar la limpieza del código de error en pantalla o mediante un ciclo de apagado completo (**Power Off**) para que el inversor vuelva a habilitar los relés. Recuerda también que en modo **UPS** conectado a la pared, si la suma de tu red doméstica y las cargas supera el límite de paso de la unidad, se disparará la protección de sobrecarga; puedes comparar estos límites con la guía de [sobrecarga en Jackery Explorer](/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-jackery-explorer/) y el [hub de mantenimiento eléctrico](/mantenimiento-errores-y-seguridad-electrica/).",
+      "title": "Atención al límite de batería baja (<10 %) en BLUETTI"
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Pasos para restablecer tu BLUETTI AC o EB tras un corte por sobrecarga"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "**Retira la carga inmediatamente**: desenchufa todos los aparatos de las tomas **AC** y **DC** para evitar un nuevo disparo automático al reactivar.",
+        "**Apaga la salida AC desde el botón frontal**: presiona el botón **AC** hasta que el LED verde se apague y desaparezca la advertencia de la pantalla.",
+        "**Reinicia la unidad si el icono Overload queda fijo**: mantén pulsado el botón **POWER** durante **3 a 5 segundos** para apagar completamente la estación, espera **30 segundos** y vuelve a encenderla.",
+        "**Configura Power Lifting correctamente en la app BLUETTI**: actívalo únicamente para cargas térmicas resistivas (no electrónicas) y mantén la batería por encima del **15 %** cuando vayas a exigir más de **1200W**."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Quieres comprobar si la BLUETTI AC180 cubre la potencia de tus electrodomésticos o buscar accesorios compatibles? Consulta al Asesor IA del sitio o revisa disponibilidad actual en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en BLUETTI AC y EB)?",
-      "a": "El parámetro clave de referencia es Recuperación rápida y operación segura sin riesgos, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Por qué me da Overload en BLUETTI AC180 incluso con Power Lifting encendido?",
+      "a": "Power Lifting está diseñado solo para cargas resistivas simples (planchas, calentadores, hervidores) reduciendo el voltaje para no superar la corriente máxima. Con motores o fuentes electrónicas, esa caída de voltaje provoca mayor consumo de corriente y dispara Overload."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿El nivel de batería bajo influye en que salte sobrecarga en BLUETTI?",
+      "a": "Sí. Cuando la batería LiFePO4 desciende por debajo del 10 %, el BMS limita la corriente máxima de descarga para proteger las celdas, haciendo que cargas cercanas al límite disparen Overload más rápido."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Cómo reinicio mi BLUETTI si la pantalla quedó bloqueada en Overload?",
+      "a": "Desenchufa todos los equipos, apaga el botón AC, mantén pulsado el botón de encendido 3–5 segundos para apagar la estación por completo, espera 30 segundos y vuelve a encenderla."
     }
   ],
   "related": [
-    "/mantenimiento-errores-y-seguridad-electrica/",
-    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-anker-solix/",
-    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-cortes-de-luz-hogar/",
-    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-camping-exteriores/"
+    "/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-bajo-consumo-router/",
+    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-jackery-explorer/",
+    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-camping-exteriores/",
+    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-bajo-consumo-router/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/error-overload-sobrecarga-como-reiniciar-y-evitarlo-bluetti-ac-eb.webp"
 }

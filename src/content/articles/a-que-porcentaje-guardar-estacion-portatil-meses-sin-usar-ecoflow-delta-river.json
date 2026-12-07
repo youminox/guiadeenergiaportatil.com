@@ -4,144 +4,106 @@
   "path": "/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-ecoflow-delta-river/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "a que porcentaje guardar estacion portatil meses sin usar ecoflow delta river",
   "title": "A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Modelos EcoFlow LiFePO4)",
-  "seoTitle": "A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Modelos EcoFlow LiFePO4) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Modelos EcoFlow LiFePO4): Cuidado electroquímico y BMS aplicado en modelos ecoflow lifepo4. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Modelos EcoFlow LiFePO4): Cuidado electroquímico y BMS aplicado en modelos ecoflow lifepo4 (Conservación de hasta 10 años y miles de ciclos útiles).",
-  "quickAnswer": "Respecto a A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Modelos EcoFlow LiFePO4), la clave práctica es Conservación de hasta 10 años y miles de ciclos útiles (Cuidado electroquímico y BMS aplicado en modelos ecoflow lifepo4). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Modelos EcoFlow LiFePO4) | guiadeenergiaportatil.com",
+  "metaDescription": "A qué porcentaje guardar tu EcoFlow DELTA o RIVER LiFePO4 (60–80 %) durante meses, cómo hacer el apagado real de 3 segundos y evitar consumo del Wi-Fi.",
+  "excerpt": "Cómo guardar tu EcoFlow DELTA 2, DELTA 3 Plus o RIVER LiFePO4 entre el 60 % y 80 % durante meses: apagado real de 3 segundos, límites en la app y control del Wi-Fi.",
+  "quickAnswer": "Las estaciones EcoFlow LiFePO4 (DELTA 2, DELTA 3 Plus y serie RIVER) deben guardarse entre un 60 % y un 75 % de carga tras realizar un apagado total manteniendo pulsado el botón principal 3 segundos hasta ver OFF. Así evitas el consumo continuo del módulo Wi-Fi y conservas sus más de 3,000 ciclos.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-river-2-max",
-    "ecoflow-160w-solar-panel",
-    "cable-solar-mc4-xt60i"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): portable LiFePO4 power station and foldable solar setup demonstrating a que porcentaje guardar estacion portatil meses sin usar ecoflow delta river highlighting a que porcentaje guardar estacion portatil meses sin usar ecoflow delta river, on a minimalist home office desk powering a fiber Wi-Fi router and open laptop, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Corner-framed architectural interior shot with warm ambient daylight: realistic scene illustrating 'A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Modelos EcoFlow LiFePO4)' (a que porcentaje guardar estacion portatil meses sin usar ecoflow delta river) for guiadeenergiaportatil.com, featuring equipment in warm sand beige with matte black hardware, inside a bright contemporary apartment with minimalist decor, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Modelos EcoFlow LiFePO4)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Modelos EcoFlow LiFePO4)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Cuidado electroquímico y BMS aplicado en modelos ecoflow lifepo4** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conservación de hasta 10 años y miles de ciclos útiles**)."
+      "text": "Las estaciones **EcoFlow LiFePO4**, como la **EcoFlow DELTA 2** (**1024Wh / 1800W**) y la nueva **EcoFlow DELTA 3 Plus** (**1024Wh / 1800W** con doble MPPT de **1000W**), destacan por su carga ultrarrápida del **0 % al 80 % en 50 minutos** y su modo silencioso por debajo de **30 dB**. Sin embargo, muchos propietarios las dejan apagadas con un toque breve o con límites de app mal configurados y se sorprenden al encontrarlas descargadas meses después. Antes de guardarlas, conviene aplicar las reglas del [hub de baterías LiFePO4, ciclos y vida útil](/baterias-lifepo4-ciclos-y-vida-util/) adaptadas al software de EcoFlow."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Modelos EcoFlow LiFePO4)"
-    },
-    {
-      "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Cuidado electroquímico y BMS aplicado en modelos ecoflow lifepo4**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conservación de hasta 10 años y miles de ciclos útiles",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Configuración ideal de reserva y apagado en EcoFlow DELTA y RIVER"
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Modelos EcoFlow LiFePO4)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Ajuste en EcoFlow",
+        "Valor recomendado para guardar",
+        "Propósito técnico"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Nivel de carga inicial (SoC)",
+          "60 % – 80 % (ideal 65–70 %)",
+          "Minimiza el estrés en celdas LiFePO4 de 3,000+ a 4,000 ciclos"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Límite de carga/descarga en app",
+          "80 % máx. / 20 % mín. (temporal)",
+          "Frena la carga automáticamente si decides conectarla a mitad de pausa"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Tiempo de espera del equipo (Unit Timeout)",
+          "Apagado manual mantenido (3 seg)",
+          "Corta por completo el BMS activo y el módulo Wi-Fi/Bluetooth"
         ]
-      ]
+      ],
+      "caption": "Parámetros recomendados en la app EcoFlow para pausas de varios meses"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Modelos EcoFlow LiFePO4)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Cuidado electroquímico y BMS aplicado en modelos ecoflow lifepo4, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conservación de hasta 10 años y miles de ciclos útiles)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Cómo dejar lista tu EcoFlow paso a paso antes de guardarla"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "**Lleva la batería al 60–75 %**: si la tienes al 100 %, conecta una carga USB-C o 12V hasta bajarla; si está por debajo del 30 %, usa la carga AC rápida y detente al llegar al **70 %**.",
+        "**Desactiva los botones AC y 12V DC manualmente**: aunque apagues la unidad, verificar que los LEDs de los puertos estén apagados evita errores al encenderla en el futuro.",
+        "**Mantén pulsado el botón principal durante unos 3 segundos** hasta ver el mensaje **OFF** en la pantalla; una pulsación corta solo apaga el panel LCD, dejando el sistema electrónico en espera.",
+        "**Guárdala en un entorno seco entre 15 °C y 25 °C** y repite una comprobación visual trimestral, recargando al **60–70 %** si bajó del **40 %**."
       ]
     },
     {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Un detalle clave en la **EcoFlow DELTA 2** y **DELTA 3 Plus** es que el apagado incompleto mantiene activo el chip Wi-Fi para responder a la app móvil, lo que puede consumir entre un **5 % y un 10 % semanal**. Si planeas dejarla como equipo de respaldo sin uso diario, compara también las pautas para [almacenar una estación como respaldo de emergencia en el hogar](/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-emergencia-hogar/).",
+      "title": "Un toque corto no apaga la electrónica de EcoFlow"
+    },
+    {
+      "type": "h2",
+      "text": "Cuidado con las baterías extra y la calibración tras meses de reposo"
+    },
+    {
+      "type": "p",
+      "text": "Si utilizas una batería adicional en tu **DELTA 2** o **DELTA 3 Plus**, desconecta el cable propietario lateral una vez que ambos módulos estén entre **60 % y 75 %**. Al volver a usarla tras varios meses, recuerda que la app puede mostrar un ligero desfase en el porcentaje hasta completar un ciclo normal, y si operará en invierno revisa [por qué las baterías LiFePO4 bloquean la carga bajo 0 °C en modelos BLUETTI y similares](/baterias-lifepo4-ciclos-y-vida-util/por-que-bateria-lifepo4-bloquea-carga-bajo-cero-grados-bluetti-ac-eb/) o consulta la guía de [almacenamiento en modelos BLUETTI LiFePO4](/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-bluetti-ac-eb/)."
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Revisa la disponibilidad actual de las EcoFlow DELTA 2 y DELTA 3 Plus en las tarjetas de Amazon integradas en esta página o consulta al Asesor IA del sitio para calcular tu configuración solar."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Modelos EcoFlow LiFePO4)?",
-      "a": "El parámetro clave de referencia es Conservación de hasta 10 años y miles de ciclos útiles, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Por qué mi EcoFlow DELTA 2 pierde batería si solo apagué la pantalla?",
+      "a": "Un toque breve solo apaga la pantalla, dejando el BMS y el Wi-Fi encendidos. Para apagarla de verdad antes de guardarla meses, mantén presionado el botón principal unos 3 segundos hasta que la pantalla muestre OFF y se corte por completo."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Conviene activar el límite de carga al 80 % en la app de EcoFlow antes de guardarla?",
+      "a": "Sí, la app permite fijar el límite superior en 80 % para que se detenga sola durante la carga AC o solar. Antes de guardarla por meses, asegúrate de que quede entre 60 % y 75 % y realiza el apagado mantenido."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Cada cuánto tiempo debo recargar una EcoFlow LiFePO4 guardada?",
+      "a": "Cada 3 meses enciéndela para verificar el nivel. Si bajó por debajo del 35–40 %, cárgala hasta el 65–70 % y vuelve a realizar el apagado completo de 3 segundos."
     }
   ],
   "related": [
-    "/baterias-lifepo4-ciclos-y-vida-util/",
-    "/baterias-lifepo4-ciclos-y-vida-util/como-funciona-el-sistema-bms-proteccion-cortocircuito-y-termica-uso-diario-ciclo-solar/",
-    "/baterias-lifepo4-ciclos-y-vida-util/como-funciona-el-sistema-bms-proteccion-cortocircuito-y-termica-emergencia-hogar/",
-    "/baterias-lifepo4-ciclos-y-vida-util/como-funciona-el-sistema-bms-proteccion-cortocircuito-y-termica-clima-calido-verano/"
+    "/baterias-lifepo4-ciclos-y-vida-util/por-que-bateria-lifepo4-bloquea-carga-bajo-cero-grados-bluetti-ac-eb/",
+    "/baterias-lifepo4-ciclos-y-vida-util/por-que-bateria-lifepo4-bloquea-carga-bajo-cero-grados-calibracion-anual/",
+    "/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-emergencia-hogar/",
+    "/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-bluetti-ac-eb/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-ecoflow-delta-river.webp"
 }

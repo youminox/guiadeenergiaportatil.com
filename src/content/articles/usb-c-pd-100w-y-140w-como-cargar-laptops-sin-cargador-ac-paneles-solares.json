@@ -4,144 +4,113 @@
   "path": "/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-paneles-solares/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "usb c pd 100w y 140w como cargar laptops sin cargador ac paneles solares",
   "title": "USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Paneles Solares)",
-  "seoTitle": "USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Paneles Solares) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Paneles Solares): Compatibilidad eléctrica y de conectores con paneles solares. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Paneles Solares): Compatibilidad eléctrica y de conectores con paneles solares (Conexión limpia sin cuellos de botella ni pérdida térmica).",
-  "quickAnswer": "Respecto a USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Paneles Solares), la clave práctica es Conexión limpia sin cuellos de botella ni pérdida térmica (Compatibilidad eléctrica y de conectores con paneles solares). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Paneles Solares) | guiadeenergiaportatil.com",
+  "metaDescription": "Carga tu laptop a 100W/140W por USB-C PD mientras usas paneles solares plegables. Evita pérdidas del inversor AC y elige el cable E-Marker correcto.",
+  "excerpt": "Aprende a cargar tu laptop por USB-C PD 100W/140W mientras recargas tu estación con paneles solares plegables, evitando pérdidas de inversor y cortes por nubes.",
+  "quickAnswer": "Cargar tu laptop por USB-C PD (100W o 140W con cable E-Marker 5A) mientras la estación recibe energía solar por MPPT evita el autoconsumo del inversor AC y maximiza el balance neto de vatios. Usa siempre la estación como puente estable en lugar de conectar la laptop directo al panel solar.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "cable-solar-mc4-xt60i",
-    "cable-mc4-dc7909-dc8020",
-    "ecoflow-delta-2"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Side-profile studio view highlighting pure sine wave AC outlets, USB-C PD 100W and 12V DC ports: portable LiFePO4 power station and foldable solar setup demonstrating usb c pd 100w y 140w como cargar laptops sin cargador ac paneles solares highlighting usb c pd 100w y 140w como cargar laptops sin cargador ac paneles solares, on alpine granite rocks during a hiking basecamp setup, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Top-down flat-lay knolling arrangement with accessories: realistic scene illustrating 'USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Paneles Solares)' (usb c pd 100w y 140w como cargar laptops sin cargador ac paneles solares) for guiadeenergiaportatil.com, featuring equipment in terracotta copper accent with matte slate body, in a bright family home interior with clean architectural lines, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Paneles Solares)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Paneles Solares)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Compatibilidad eléctrica y de conectores con paneles solares** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conexión limpia sin cuellos de botella ni pérdida térmica**)."
+      "text": "Trabajar con una laptop al aire libre mientras un panel solar plegable recarga tu estación portátil es el escenario ideal del teletrabajo *off-grid*. Sin embargo, si enciendes el inversor AC para usar el ladrillo de pared de tu portátil, el propio inversor se comerá buena parte de los vatios solares que captas bajo nubes ligeras. La solución técnica es la carga directa **USB-C PD de 100W o 140W** en paralelo con la entrada solar **MPPT**."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Paneles Solares)"
+      "text": "Balance energético: entrada solar MPPT frente a salida USB-C PD 100W"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Compatibilidad eléctrica y de conectores con paneles solares**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conexión limpia sin cuellos de botella ni pérdida térmica",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "Cuando conectas paneles solares plegables de **200W o 400W** a estaciones como la **EcoFlow DELTA 3 Plus** (doble **MPPT de 500W**, **1000W** totales), la **BLUETTI AC180** (**500W** solares) o la **Anker SOLIX C1000** (**600W** por **XT60**), el controlador solar entrega corriente continua directamente al bus de la batería LiFePO4. En condiciones reales de sol, un panel de **200W** rinde entre **140W y 165W**. Si tu laptop consume **60W a 95W** por **USB-C PD** en modo **DC-a-DC** (con el botón AC apagado), el balance neto sigue siendo positivo y la estación se carga mientras trabajas. Si encendieras el inversor AC, el autoconsumo adicional y las pérdidas de conversión igualarían o superarían la producción solar en horas de poca radiación. Puedes profundizar en el dimensionamiento de paneles en nuestra guía de [paneles solares para estaciones de 110V](/conectores-cables-inversores-y-voltaje/como-usar-estacion-110v-amazon-eeuu-en-red-220v-paneles-solares/)."
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Por qué el cable E-Marker importa aún más bajo el sol"
+    },
+    {
+      "type": "p",
+      "text": "En exteriores, la temperatura ambiente eleva la resistencia de los conductores. Un cable USB-C económico sin chip **E-Marker** limita la entrega a **60W (20V/3A)** y tiende a calentarse en los terminales cuando la estación está recibiendo carga solar simultánea (*pass-through*). Utilizar un cable **E-Marker de 100W (5A)** o un **E-Marker PD 3.1 de 240W (28V/5A)** garantiza que el controlador **USB-PD** mantenga la negociación estable sin caídas intermitentes, incluso si tu estación ofrece salidas de **140W**. Para comparar cómo responde cada marca en este escenario, revisa las guías específicas de [USB-C PD en Jackery](/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-jackery/) y [carga simultánea con nevera portátil 12V](/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-nevera-portatil-12v/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Paneles Solares)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Panel solar (rendimiento real)",
+        "Carga laptop por USB-C PD (DC)",
+        "Carga laptop por toma AC (inversor)",
+        "Resultado neto en batería"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Panel 100W (~75W reales)",
+          "-65W (sin pérdida de inversor)",
+          "-95W (con inversor activo)",
+          "+10W por USB-C / -20W por AC"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Panel 200W (~155W reales)",
+          "-85W (laptop exigente)",
+          "-120W (con inversor activo)",
+          "+70W por USB-C / +35W por AC"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Panel 400W (~310W reales)",
+          "-100W a -140W (PD 3.0/3.1)",
+          "-145W a -185W (con inversor)",
+          "+170W a +210W por USB-C"
         ]
-      ]
+      ],
+      "caption": "Balance solar neto cargando una laptop por USB-C PD vs cargador AC"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Paneles Solares)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Compatibilidad eléctrica y de conectores con paneles solares, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conexión limpia sin cuellos de botella ni pérdida térmica)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Buenas prácticas para carga solar y USB-C simultánea"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "Coloca la estación portátil a la sombra debajo de una mesa o del vehículo mientras el panel solar queda al sol; el calor directo sobre la estación reduce la potencia de carga MPPT y puede limitar la salida USB-C.",
+        "Mantén el interruptor **AC** apagado durante todo el día si solo alimentas laptop, teléfonos y routers.",
+        "Usa cables **E-Marker 5A** cortos (**1 m a 1.5 m**) y evita dejarlos expuestos al sol directo para prevenir desconexiones por protección térmica del conector."
       ]
     },
     {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Nunca conectes una laptop directamente al puerto USB-C que traen algunos paneles solares plegables sin pasar por la estación. Cuando pasa una nube, el voltaje del panel cae bruscamente y reinicia la negociación USB-PD cada pocos segundos, estresando el circuito de carga de tu portátil. La estación actúa como buffer estable.",
+      "title": "No cargues tu laptop directo desde el panel solar"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Explora los paneles solares plegables y estaciones con MPPT de alta eficiencia en las tarjetas de Amazon integradas, o consulta al Asesor IA de guiadeenergiaportatil.com para dimensionar tu kit solar de trabajo remoto."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (con Paneles Solares)?",
-      "a": "El parámetro clave de referencia es Conexión limpia sin cuellos de botella ni pérdida térmica, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Puedo enchufar mi laptop directo al puerto USB-C de un panel solar plegable?",
+      "a": "No es recomendable. Aunque algunos paneles traen un USB-C integrado, cualquier sombra o nube corta la entrega de energía y reinicia el protocolo PD constantemente. Conectar el panel a la estación por XT60 y la laptop al USB-C de la estación garantiza voltaje estable."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Cuántos vatios de panel solar necesito para cargar la laptop y la estación a la vez?",
+      "a": "Necesitas un panel de al menos 200W nominales (que entrega unos 145W–165W reales bajo buen sol). Así cubres los 65W–100W de la laptop por USB-C PD y te sobra energía para seguir rellenando la estación."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Daña la batería cargar por USB-C mientras entran vatios del panel solar?",
+      "a": "Sí. Las estaciones modernas como EcoFlow DELTA 2/3, BLUETTI AC180, Jackery 1000 v2 y Anker SOLIX C1000 admiten carga solar por XT60 mientras entregan energía por USB-C PD sin dañar las celdas LiFePO4."
     }
   ],
   "related": [
-    "/conectores-cables-inversores-y-voltaje/",
-    "/conectores-cables-inversores-y-voltaje/que-es-el-neutro-flotante-y-cuando-necesitas-grounding-plug-ecoflow/",
-    "/conectores-cables-inversores-y-voltaje/que-es-el-neutro-flotante-y-cuando-necesitas-grounding-plug-jackery/",
-    "/conectores-cables-inversores-y-voltaje/que-es-el-neutro-flotante-y-cuando-necesitas-grounding-plug-bluetti/"
+    "/conectores-cables-inversores-y-voltaje/como-usar-estacion-110v-amazon-eeuu-en-red-220v-nevera-portatil-12v/",
+    "/conectores-cables-inversores-y-voltaje/como-usar-estacion-110v-amazon-eeuu-en-red-220v-america-latina-220v/",
+    "/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-jackery/",
+    "/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-nevera-portatil-12v/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-paneles-solares.webp"
 }

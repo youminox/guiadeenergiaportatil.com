@@ -4,144 +4,128 @@
   "path": "/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-carga-solar/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "solucion estacion marca 0w con panel solar conectado carga solar",
   "title": "Por Qué la Pantalla Marca 0W con el Panel Solar Conectado al Sol (durante Carga Solar)",
-  "seoTitle": "Por Qué la Pantalla Marca 0W con el Panel Solar Conectado al Sol (durante Carga Solar) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Por Qué la Pantalla Marca 0W con el Panel Solar Conectado al Sol (durante Carga Solar): Diagnóstico técnico paso a paso durante carga solar. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Por Qué la Pantalla Marca 0W con el Panel Solar Conectado al Sol (durante Carga Solar): Diagnóstico técnico paso a paso durante carga solar (Recuperación rápida y operación segura sin riesgos).",
-  "quickAnswer": "Respecto a Por Qué la Pantalla Marca 0W con el Panel Solar Conectado al Sol (durante Carga Solar), la clave práctica es Recuperación rápida y operación segura sin riesgos (Diagnóstico técnico paso a paso durante carga solar). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Por Qué la Pantalla Marca 0W con el Panel Solar Conectado al Sol (durante Carga Solar) | guiadeenergiaportatil.com",
+  "metaDescription": "Guía técnica para resolver por qué tu estación marca 0W con el panel solar al sol: rangos MPPT, XT60i, corte del BMS y pasos de diagnóstico.",
+  "excerpt": "Descubre por qué tu estación portátil muestra 0W al conectar el panel solar al sol: umbrales MPPT, efecto de sombra parcial, cables XT60i y pasos para reactivar la carga.",
+  "quickAnswer": "Cuando una estación portátil marca 0W con el panel solar al sol, el controlador MPPT no recibe el voltaje mínimo de arranque (11V–16V según modelo), el cable XT60/DC8020 tiene un falso contacto o el BMS detuvo la carga por batería llena o alta temperatura. Verifica Voc con multímetro y elimina cualquier sombra parcial.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): portable LiFePO4 power station and foldable solar setup demonstrating solucion estacion marca 0w con panel solar conectado carga solar highlighting solucion estacion marca 0w con panel solar conectado carga solar, on a minimalist home office desk powering a fiber Wi-Fi router and open laptop, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Top-down flat-lay knolling arrangement with accessories: realistic scene illustrating 'Por Qué la Pantalla Marca 0W con el Panel Solar Conectado al Sol (durante Carga Solar)' (solucion estacion marca 0w con panel solar conectado carga solar) for guiadeenergiaportatil.com, featuring equipment in arctic white with warm stone-gray details, on a solid oak workbench in a tidy modern home space, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué la Pantalla Marca 0W con el Panel Solar Conectado al Sol (durante Carga Solar)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Por Qué la Pantalla Marca 0W con el Panel Solar Conectado al Sol (durante Carga Solar)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Diagnóstico técnico paso a paso durante carga solar** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Recuperación rápida y operación segura sin riesgos**)."
+      "text": "Despliegas tu panel plegable al mediodía bajo cielo despejado, enchufas el conector **XT60** o **DC8020** a tu estación portátil y, tras unos segundos de espera, el display sigue clavado en **0W** de entrada. Antes de asumir que el panel vino defectuoso, conviene entender que el controlador **MPPT** interno exige un umbral mínimo de voltaje en circuito abierto (**Voc**) y una detección limpia de corriente para cerrar el relé de carga."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Por Qué la Pantalla Marca 0W con el Panel Solar Conectado al Sol (durante Carga Solar)"
+      "text": "Umbrales de voltaje MPPT y pines de detección en conectores XT60i"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Diagnóstico técnico paso a paso durante carga solar**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
+      "text": "Cada fabricante fija una ventana de voltaje DC fuera de la cual el inversor solar permanece inactivo por seguridad. Por ejemplo, una **EcoFlow DELTA 2** acepta entre **11V y 60V** (hasta **500W**), mientras que una **EcoFlow DELTA 3 Plus** eleva el margen con doble entrada **MPPT** de **500W** cada una. Si conectas paneles portátiles con conector **XT60** estándar en lugar de **XT60i** (cuyo tercer pin comunica si la fuente es solar o batería de auto), la estación puede limitar la corriente a **8A** o no iniciar la carga cuando el voltaje cae por nubosidad parcial. En modelos como la **BLUETTI AC180**, el rango **12V–60V** requiere superar el piso de arranque incluso bajo sombra leve; puedes revisar detalles específicos en nuestra guía sobre [por qué la pantalla marca 0W en BLUETTI AC y EB](/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-bluetti-ac-eb/) y comparar escenarios de [carga solar en camping y exteriores](/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-camping-exteriores/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Estación de referencia",
+        "Rango solar MPPT",
+        "Potencia máx. solar",
+        "Causa habitual de 0W"
+      ],
+      "rows": [
+        [
+          "EcoFlow DELTA 2",
+          "11–60V / 15A máx.",
+          "500W",
+          "Conector XT60 sin pin de señal o batería al 100 %"
+        ],
+        [
+          "EcoFlow DELTA 3 Plus",
+          "11–60V (doble MPPT)",
+          "1000W (2 × 500W)",
+          "Desajuste de voltaje entre ramas o firmware pendiente"
+        ],
+        [
+          "BLUETTI AC180",
+          "12–60V / 10A máx.",
+          "500W",
+          "Voltaje inferior a 12V por sombra en una celda"
+        ],
+        [
+          "Jackery Explorer 1000 v2",
+          "16–60V (DC8020)",
+          "400W",
+          "Adaptador DC7909 flojo o temperatura alta en celdas"
+        ]
+      ],
+      "caption": "Rangos de entrada solar MPPT y causas frecuentes de lectura en 0W"
+    },
+    {
+      "type": "h2",
+      "text": "Por qué una sola celda sombreada o el BMS al 99 % detienen la entrada solar"
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Dato clave verificado: Recuperación rápida y operación segura sin riesgos",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "Los paneles plegables conectan sus células en serie: si la sombra de una rama o la esquina del toldo tapa apenas un **10 %** de la superficie, la resistencia interna se dispara y el voltaje **Vmp** cae por debajo del umbral de arranque del **MPPT**, mostrando **0W** aunque el resto del panel esté al sol. Asimismo, cuando la batería **LiFePO4** alcanza entre **98 % y 100 %** de carga o su temperatura interna supera los **45 °C** —algo habitual en [climas calurosos con exposición solar directa](/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-alta-temperatura/)—, el **BMS** corta la entrada fotovoltaica para proteger la química de las celdas. También es clave consultar el [hub de mantenimiento y seguridad eléctrica](/mantenimiento-errores-y-seguridad-electrica/) si sospechas de un bloqueo por protección térmica o de sobrecarga.",
+      "title": "Diagnóstico rápido antes de cambiar cables"
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
-    },
-    {
-      "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Por Qué la Pantalla Marca 0W con el Panel Solar Conectado al Sol (durante Carga Solar)",
-      "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
-      ],
-      "rows": [
-        [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
-        ],
-        [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
-        ],
-        [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Por Qué la Pantalla Marca 0W con el Panel Solar Conectado al Sol (durante Carga Solar)"
+      "text": "Protocolo de 4 pasos para reactivar la lectura de vatios solares"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Verifica el estado de carga y temperatura del BMS",
+          "text": "Comprueba que la estación esté por debajo del 95 % de batería y en rango térmico operativo (entre 0 °C y 40 °C en la mayoría de equipos LiFePO4)."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Diagnóstico técnico paso a paso durante carga solar, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Recuperación rápida y operación segura sin riesgos)."
+          "name": "Mide el voltaje en vacío (Voc) con multímetro",
+          "text": "Desconecta el cable de la estación y mide los terminales MC4 al sol; debes leer entre 18V y 45V estables según tu panel."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Revisa polaridad y pines del adaptador XT60i / DC8020",
+          "text": "Asegúrate de que el cable MC4 a XT60i o DC8020 haga clic firme y no tenga pines hundidos ni sulfatación por humedad."
+        },
+        {
+          "name": "Fuerza un reinicio limpio del controlador solar",
+          "text": "Desconecta el panel, apaga la estación durante 30 segundos, enciéndela primero y reconecta el cable solar con el panel orientado a 45° hacia el sol."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
-    },
-    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Tu panel sigue sin entregar vatios o buscas cables XT60i y paneles plegables compatibles? Consulta al Asesor IA de la página o revisa disponibilidad y especificaciones actualizadas en las tarjetas de Amazon integradas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Por Qué la Pantalla Marca 0W con el Panel Solar Conectado al Sol (durante Carga Solar)?",
-      "a": "El parámetro clave de referencia es Recuperación rápida y operación segura sin riesgos, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Un panel que marca 0W en pantalla significa que está quemado?",
+      "a": "No necesariamente. Un panel de 18V–22V puede marcar voltaje correcto en vacío, pero si una sombra parcial reduce la corriente o la estación supera el 98 % de carga, el MPPT corta el paso y la pantalla queda en 0W."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Qué diferencia hay entre usar un cable XT60 normal y un XT60i en carga solar?",
+      "a": "El cable XT60i incorpora un tercer pin de señalización que indica al controlador MPPT que la fuente es un panel solar, habilitando hasta 15A. Con un XT60 simple de dos pines, varias estaciones EcoFlow limitan la entrada a 8A o no reconocen la carga solar."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Por qué marca 0W al mediodía si por la mañana sí cargaba?",
+      "a": "En el 90 % de los casos se debe a sombra parcial sobre una celda en serie, al BMS deteniendo la carga al llegar al 99 %–100 %, o a un cable adaptador flojo. Desconectar, enfriar la unidad a la sombra y reconectar suele restablecer los vatios."
     }
   ],
   "related": [
-    "/mantenimiento-errores-y-seguridad-electrica/",
-    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-carga-vehiculo/",
-    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-bajo-consumo-router/",
-    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-alta-temperatura/"
+    "/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-bluetti-ac-eb/",
+    "/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-camping-exteriores/",
+    "/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-alta-temperatura/",
+    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-bluetti-ac-eb/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/solucion-estacion-marca-0w-con-panel-solar-conectado-carga-solar.webp"
 }

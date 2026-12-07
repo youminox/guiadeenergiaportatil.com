@@ -4,144 +4,122 @@
   "path": "/compatibilidad-solar-mppt-y-carga/carga-simultanea-pass-through-solar-mientras-usas-la-estacion-paneles-400w/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "carga simultanea pass through solar mientras usas la estacion paneles 400w",
   "title": "Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (con Paneles de 350W–400W)",
-  "seoTitle": "Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (con Paneles de 350W–400W) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (con Paneles de 350W–400W): Análisis MPPT aplicado con paneles de 350w–400w. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (con Paneles de 350W–400W): Análisis MPPT aplicado con paneles de 350w–400w (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (con Paneles de 350W–400W), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado con paneles de 350w–400w). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (con Paneles de 350W–400W) | guiadeenergiaportatil.com",
+  "metaDescription": "Pass-through solar con paneles de 350W–400W: tasa C en LiFePO4, conexión serie vs paralelo, conectores XT60i y control térmico en estaciones de 1 kWh.",
+  "excerpt": "¿Es seguro usar pass-through solar con paneles de 350W–400W? Analizamos la tasa C en baterías LiFePO4, la elección serie vs paralelo y el uso correcto del conector XT60i.",
+  "quickAnswer": "Usar pass-through solar con 350W–400W es totalmente seguro para estaciones LiFePO4 de 1 kWh, ya que equivale a una tasa de carga suave (~0.35C). La clave está en usar la configuración serie o paralelo adecuada para no superar el límite de voltaje (Voc) ni sufrir recortes de amperaje en el MPPT.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-220w-bifacial-solar",
-    "ecoflow-delta-2",
-    "cable-solar-mc4-xt60i"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Over-the-shoulder lifestyle photograph connecting a portable fridge or Wi-Fi router: portable LiFePO4 power station and foldable solar setup demonstrating carga simultanea pass through solar mientras usas la estacion paneles 400w highlighting carga simultanea pass through solar mientras usas la estacion paneles 400w, in a modern kitchen beside a household refrigerator and espresso setup, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Corner-framed architectural interior shot with warm ambient daylight: realistic scene illustrating 'Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (con Paneles de 350W–400W)' (carga simultanea pass through solar mientras usas la estacion paneles 400w) for guiadeenergiaportatil.com, featuring equipment in sleek titanium silver with carbon-gray texture, on a matte dark-gray technical mat with measuring tools nearby, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (con Paneles de 350W–400W)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (con Paneles de 350W–400W)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado con paneles de 350w–400w** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "Cuando conectas un arreglo solar de **350W a 400W** —ya sea un panel portátil grande o dos de 200W— a estaciones como la **EcoFlow DELTA 2**, **DELTA 3 Plus** (con doble MPPT de hasta **1000W**), **BLUETTI AC180** o **Anker SOLIX C1000**, entras en un rango de potencia serio. A esta escala, el **pass-through solar** permite sostener cargas domésticas exigentes mientras recargas, pero exige prestar atención a la corriente, la temperatura de las celdas y la configuración serie/paralelo."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (con Paneles de 350W–400W)"
+      "text": "Tasa de carga y estrés térmico al mover 350W–400W en simultáneo"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado con paneles de 350w–400w**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "En una estación de **1024Wh a 1152Wh**, recibir **350W** solares netos equivale a una tasa de carga de **0.3C–0.35C**, muy por debajo de la carga rápida de pared de **1200W–1440W** (**1.2C**). Esto significa que el **pass-through solar** de **350W–400W** es en realidad más amable con las celdas **LiFePO4** que una recarga turbo por enchufe AC. Sin embargo, si al mismo tiempo exiges **1000W o 1500W** por el inversor para operar herramientas o electrodomésticos, la electrónica de potencia trabajará cerca de su límite térmico y activará los ventiladores al máximo. Para conocer cómo afecta el ambiente extremo a estas potencias, revisa nuestra guía de [rendimiento en verano a +35 °C](/compatibilidad-solar-mppt-y-carga/cuanta-energia-genera-un-panel-portatil-en-dia-nublado-verano-y-calor/). Puedes volver al panorama completo en el [hub de compatibilidad solar MPPT y carga](/compatibilidad-solar-mppt-y-carga/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (con Paneles de 350W–400W)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Configuración del arreglo",
+        "Voltaje / Corriente típica",
+        "Consumo AC simultáneo",
+        "Flujo neto en batería",
+        "Recomendación de uso"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Panel único de 400W (alta tensión)",
+          "~40V / 9.5A",
+          "250W (oficina completa)",
+          "+100W hacia celdas",
+          "Óptimo para MPPT de 60V"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "2 paneles de 200W en serie",
+          "~42V / 9A",
+          "600W (electrodoméstico)",
+          "-250W desde celdas",
+          "Verificar Voc total <55V en frío"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "2 paneles de 200W en paralelo",
+          "~21V / 18A",
+          "150W (nevera + router)",
+          "+160W (limitado a 15A)",
+          "Usar solo si MPPT admite 15A–18A"
         ]
-      ]
+      ],
+      "caption": "Configuración y comportamiento del pass-through con 350W–400W solares en estaciones de 1 kWh"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (con Paneles de 350W–400W)"
+      "text": "Serie frente a paralelo: el detalle que protege tu puerto MPPT"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado con paneles de 350w–400w, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
+      "type": "p",
+      "text": "Al superar los **350W**, conectar dos paneles en paralelo suele disparar la corriente hacia los **18A–20A**. Si tu estación tiene un puerto XT60 limitado a **10A** o **15A**, perderás potencia útil por recorte de amperaje y calentarás los cables. En cambio, conectar en serie duplica el voltaje (~**40V–44V**) manteniendo la corriente en **9A**, reduciendo pérdidas. Solo asegúrate de no superar el límite de **60V** de la estación; si tu equipo es de gama de entrada con tope menor, consulta antes cómo opera la [carga dual en estaciones de límite 28V](/compatibilidad-solar-mppt-y-carga/cargar-estacion-por-solar-y-corriente-ac-al-mismo-tiempo-estaciones-limite-28v/), o revisa qué ocurre con [cargas simultáneas en invierno y días nublados](/compatibilidad-solar-mppt-y-carga/cargar-estacion-por-solar-y-corriente-ac-al-mismo-tiempo-invierno-y-nubes/)."
+    },
+    {
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "Los conectores XT60 convencionales soportan hasta 30A nominales, pero en estaciones EcoFlow debes usar el cable XT60i con el pin central puenteado para desbloquear la entrada solar completa de 15A en lugar del límite de 8A de encendedor de auto.",
+      "title": "Importancia del conector XT60i en EcoFlow"
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Checklist antes de operar pass-through con 350W–400W"
     },
     {
-      "type": "ul",
+      "type": "ol",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "Suma el Voc de los paneles si los conectas en serie y verifica que quede al menos un 15 % por debajo del máximo de tu estación.",
+        "Utiliza cables de calibre 10 AWG cuando la distancia entre el arreglo de 400W y la estación supere los 6 metros.",
+        "Evita ejecutar cargas pesadas continuas (>1200W) por más de 20 minutos mientras el sol aporta 350W en días muy calurosos.",
+        "Limpia el polvo de los filtros de ventilación cada mes para mantener estable la disipación del inversor y del MPPT."
       ]
+    },
+    {
+      "type": "p",
+      "text": "Con el cableado correcto y la estación ubicada en un lugar ventilado, el **pass-through** con **350W–400W** aprovecha al máximo la capacidad solar de tu equipo sin acortar la vida útil de la batería."
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Revisa la disponibilidad actual de paneles portátiles de 400W, cables XT60i y estaciones compatibles en las tarjetas de Amazon integradas, o consulta con nuestro Asesor IA para validar tu conexión en serie o paralelo."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (con Paneles de 350W–400W)?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Cargar con 400W solares mientras descargo daña una estación de 1 kWh?",
+      "a": "No, porque 350W–400W en una batería de 1 kWh representa apenas 0.35C, mucho menos estrés que la carga rápida desde la pared (1.2C). Solo debes vigilar la ventilación si usas cargas AC muy altas a la vez."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Conviene conectar 400W en serie o en paralelo para pass-through?",
+      "a": "En estaciones con límite de 50V–60V, suele ser mejor conectar dos paneles de 200W en serie (si su Voc combinado no pasa de 50V) para mantener el amperaje bajo y evitar recortes del MPPT."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Por qué mi estación EcoFlow solo recibe 100W de un panel de 400W?",
+      "a": "Si usas un conector XT60 normal sin el tercer pin de detección XT60i en EcoFlow, la estación creerá que está conectada a un auto y limitará la entrada solar a unos 100W (8A) en lugar de 400W–500W."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/como-combinar-paneles-de-distinta-potencia-o-marca-sin-perdidas-estaciones-limite-50v-60v/",
-    "/compatibilidad-solar-mppt-y-carga/como-combinar-paneles-de-distinta-potencia-o-marca-sin-perdidas-estaciones-limite-150v/",
-    "/compatibilidad-solar-mppt-y-carga/como-combinar-paneles-de-distinta-potencia-o-marca-sin-perdidas-paneles-100w/"
+    "/compatibilidad-solar-mppt-y-carga/cuanta-energia-genera-un-panel-portatil-en-dia-nublado-verano-y-calor/",
+    "/compatibilidad-solar-mppt-y-carga/cargar-estacion-por-solar-y-corriente-ac-al-mismo-tiempo-estaciones-limite-28v/",
+    "/compatibilidad-solar-mppt-y-carga/cargar-estacion-por-solar-y-corriente-ac-al-mismo-tiempo-paneles-100w/",
+    "/compatibilidad-solar-mppt-y-carga/cargar-estacion-por-solar-y-corriente-ac-al-mismo-tiempo-invierno-y-nubes/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/carga-simultanea-pass-through-solar-mientras-usas-la-estacion-paneles-400w.webp"
 }

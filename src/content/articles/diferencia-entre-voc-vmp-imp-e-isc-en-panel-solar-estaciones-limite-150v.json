@@ -4,144 +4,120 @@
   "path": "/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-estaciones-limite-150v/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "diferencia entre voc vmp imp e isc en panel solar estaciones limite 150v",
   "title": "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de 145V–150V (AC200L / DELTA Pro))",
-  "seoTitle": "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de 145V–150V (AC200L / DELTA Pro)) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de 145V–150V (AC200L / DELTA Pro)): Análisis MPPT aplicado en estaciones de 145v–150v (ac200l / delta pro). Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de 145V–150V (AC200L / DELTA Pro)): Análisis MPPT aplicado en estaciones de 145v–150v (ac200l / delta pro) (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de 145V–150V (AC200L / DELTA Pro)), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado en estaciones de 145v–150v (ac200l / delta pro)). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
-  "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-220w-bifacial-solar",
-    "ecoflow-delta-2",
-    "cable-solar-mc4-xt60i"
-  ],
+  "seoTitle": "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de 145V–150V (AC200L / DELTA Pro)) | guiadeenergiaportatil.com",
+  "metaDescription": "Significado de Voc, Vmp, Imp e Isc en estaciones de 145V–150V (AC200L / DELTA Pro): cómo dimensionar cadenas en serie hasta 1600W sin superar el límite de…",
+  "excerpt": "Domina Voc, Vmp, Imp e Isc en estaciones de 145V–150V como BLUETTI AC200L y EcoFlow DELTA Pro para armar cadenas solares en serie de hasta 1600W sin riesgos.",
+  "quickAnswer": "En estaciones de 145V–150V (AC200L, DELTA Pro), el Voc te permite encadenar 3 a 5 paneles en serie sin superar los 130V en reposo. El Vmp acumulado (~90V–120V) minimiza pérdidas en cables largos, mientras el Imp de la cadena debe mantenerse cerca o por debajo de 15A para no desperdiciar corriente.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Wide editorial interior view of an apartment living space powered silently during a blackout: portable LiFePO4 power station and foldable solar setup demonstrating diferencia entre voc vmp imp e isc en panel solar estaciones limite 150v highlighting diferencia entre voc vmp imp e isc en panel solar estaciones limite 150v, on a coastal beach camp table sheltered under a canvas awning, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Three-quarter 50mm studio-natural close-up shot: realistic scene illustrating 'Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de 145V–150V (AC200L / DELTA Pro))' (diferencia entre voc vmp imp e isc en panel solar estaciones limite 150v) for guiadeenergiaportatil.com, featuring equipment in sleek titanium silver with carbon-gray texture, in a bright family home interior with clean architectural lines, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de 145V–150V (AC200L / DELTA Pro))"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de 145V–150V (AC200L / DELTA Pro))** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado en estaciones de 145v–150v (ac200l / delta pro)** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "Las estaciones de alta capacidad con controladores MPPT de **145V a 150V** —como la **BLUETTI AC200L** (**12–145V / 15A / 1200W**) o la **EcoFlow DELTA Pro** (**11–150V / 15A / 1600W**)— abren la puerta a arreglos solares residenciales y cadenas largas en serie. En este rango de voltaje, malinterpretar **Voc**, **Vmp**, **Imp** e **Isc** no solo reduce la cosecha diaria: también puede provocar arcos eléctricos en conectores MC4 o sobrepasar los **150V** durante una helada matinal."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de 145V–150V (AC200L / DELTA Pro))"
+      "text": "Voc y Vmp en cadenas en serie de 3 a 5 paneles solares"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado en estaciones de 145v–150v (ac200l / delta pro)**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "Al trabajar con techos de **145V–150V**, la gran ventaja es apilar voltaje mediante conexiones en serie. Si utilizas tres paneles rígidos de **400W** con un **Voc de 41V** cada uno, el voltaje en circuito abierto de la serie será **123V**, dejando un colchón prudente por debajo de **145V**. Mientras tanto, el **Vmp** unitario (**~34V**) se suma hasta **102V**: a esa tensión, transportar **1200W** requiere apenas **11.8A** (**Imp**), lo que reduce drásticamente el calentamiento de los cables solares respecto a sistemas de bajo voltaje. Puedes contrastar este comportamiento en [módulos de 200W–220W en campo](/compatibilidad-solar-mppt-y-carga/por-que-un-panel-de-200w-entrega-140w-a-165w-reales-paneles-200w/)."
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Imp e Isc cuando combinas series en paralelo (2S2P o 3S2P)"
+    },
+    {
+      "type": "p",
+      "text": "Tanto la **AC200L** como la **DELTA Pro** operan con un límite de corriente de **15A** en su puerto solar principal. Si conectas una sola cadena en serie de paneles cuyo **Imp** es **11.5A**, el MPPT la aprovecha al 100 %. En cambio, si armas dos cadenas en paralelo (**2S2P**), el **Imp** se duplica a **23A**: la estación limitará la entrada a **15A** y desperdiciarás energía salvo que uses paneles de menor amperaje (~**7A Imp**). Por otro lado, el **Isc** total de ese arreglo paralelo podría superar los **25A**, exigiendo conectores MC4 certificados para **30A** y seccionadores DC adecuados. Revisa cómo afecta la temperatura extrema a estos valores en [verano a +35 °C](/compatibilidad-solar-mppt-y-carga/por-que-un-panel-de-200w-entrega-140w-a-165w-reales-verano-y-calor/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de 145V–150V (AC200L / DELTA Pro))",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Configuración del arreglo",
+        "Voc total estimado",
+        "Vmp de trabajo",
+        "Imp entregado vs 15A máx."
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "3 × Panel 400W en serie (3S)",
+          "~123V (Seguro)",
+          "~102V",
+          "11.5A (Aprovecha todo el Imp)"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "4 × Panel 200W en serie (4S)",
+          "~96V (Muy seguro)",
+          "~76V",
+          "10.5A (Sin recorte de corriente)"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "6 × Panel 200W en 3S2P",
+          "~72V (Seguro)",
+          "~57V",
+          "21A (Se recorta a 15A en el MPPT)"
+        ],
+        [
+          "4 × Panel 400W en serie (4S)",
+          "~164V (Peligro)",
+          "~136V",
+          "Supera 150V y bloquea/daña el equipo"
         ]
-      ]
+      ],
+      "caption": "Ejemplo de dimensionamiento eléctrico para estaciones de 145V–150V (15A máx.)"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de 145V–150V (AC200L / DELTA Pro))"
+      "text": "Cómo calcular el techo real de tu arreglo de 145V–150V"
     },
     {
-      "type": "steps",
+      "type": "ol",
       "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado en estaciones de 145v–150v (ac200l / delta pro), mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
+        "Multiplica el **Voc** de un panel por la cantidad de módulos en serie y verifica que el total no exceda **130V** en climas templados o **120V** en zonas con heladas.",
+        "Comprueba que el **Vmp** total multiplicado por el **Imp** de una sola cadena no quede muy por debajo de la potencia objetivo, ya que el MPPT topa la corriente en **15A**.",
+        "Instala un interruptor magnetotérmico DC bipolar entre los paneles y la estación dimensionado al menos al **125 % del Isc** del arreglo.",
+        "Si planeas expandir paneles portátiles en frío intenso, revisa el riesgo en [estaciones compactas de 28V](/compatibilidad-solar-mppt-y-carga/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-estaciones-limite-28v/)."
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "callout",
+      "variant": "aviso",
+      "text": "En arreglos superiores a 100V DC, desconecta siempre el seccionador DC antes de separar los conectores MC4 bajo sol directo: abrir un circuito de alto voltaje en carga genera arco eléctrico sostenido.",
+      "title": "Seguridad en alto voltaje DC (100V–150V)"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Verifica la disponibilidad actual de estaciones de alta potencia y paneles compatibles en las tarjetas de Amazon de esta página, o diseña tu cadena solar paso a paso en nuestro [hub de compatibilidad solar](/compatibilidad-solar-mppt-y-carga/)."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de 145V–150V (AC200L / DELTA Pro))?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Puedo conectar 3 paneles de 48V Voc en serie a una EcoFlow DELTA Pro de 150V?",
+      "a": "No es recomendable. Aunque 144V parece menor a 150V, ese Voc se mide a 25 °C; apenas la temperatura baje a 10 °C o menos, el Voc subirá por encima de 152V y disparará la protección de sobretensión de la DELTA Pro."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Por qué conviene subir el Vmp cerca de 100V–120V en la AC200L?",
+      "a": "Porque al elevar el Vmp de 36V a 108V reduces la corriente (Imp) necesaria para entregar los mismos vatios. Con menos amperios en el cable, disminuye la caída de tensión y puedes usar tiradas de 10 o 15 metros sin perder potencia."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Por qué el Imp no se suma cuando conecto cuatro paneles en serie?",
+      "a": "La corriente Imp de un panel solar de 100W–200W ronda los 5.5A–11A. Si pones dos cadenas en paralelo superarías el límite de 15A, pero en serie el Imp no se suma y permanece por debajo de 15A."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-camper-y-techo/",
-    "/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-balcon-departamento/",
-    "/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-estaciones-limite-28v/"
+    "/compatibilidad-solar-mppt-y-carga/por-que-un-panel-de-200w-entrega-140w-a-165w-reales-paneles-200w/",
+    "/compatibilidad-solar-mppt-y-carga/por-que-un-panel-de-200w-entrega-140w-a-165w-reales-verano-y-calor/",
+    "/compatibilidad-solar-mppt-y-carga/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-estaciones-limite-28v/",
+    "/compatibilidad-solar-mppt-y-carga/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-paneles-100w/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-estaciones-limite-150v.webp"
 }

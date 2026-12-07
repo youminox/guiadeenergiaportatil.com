@@ -4,144 +4,122 @@
   "path": "/compatibilidad-solar-mppt-y-carga/cargar-estacion-por-solar-y-corriente-ac-al-mismo-tiempo-paneles-100w/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cargar estacion por solar y corriente ac al mismo tiempo paneles 100w",
   "title": "Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (con Paneles de 100W)",
-  "seoTitle": "Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (con Paneles de 100W) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (con Paneles de 100W): Análisis MPPT aplicado con paneles de 100w. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (con Paneles de 100W): Análisis MPPT aplicado con paneles de 100w (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (con Paneles de 100W), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado con paneles de 100w). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
-  "readingMinutes": 6,
-  "amazonProducts": [
-    "jackery-explorer-300-plus",
-    "jackery-solarsaga-100w",
-    "cable-mc4-dc7909-dc8020"
-  ],
+  "seoTitle": "Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (con Paneles de 100W) | guiadeenergiaportatil.com",
+  "metaDescription": "Cómo funciona la carga dual AC + Solar con paneles de 100W en EcoFlow, BLUETTI y Jackery, cuánta energía real ahorras y cómo configurarla sin desperdiciar…",
+  "excerpt": "Descubre si merece la pena conectar un panel de 100W junto al cable AC en EcoFlow, BLUETTI y Jackery, cuánta potencia real aporta y cómo configurarlo.",
+  "quickAnswer": "Con un panel de 100W (75W–85W reales), la carga dual AC + Solar solo genera ahorro si limitas la potencia de pared en la app de EcoFlow o BLUETTI (o activas reserva de respaldo). En Jackery, la toma AC anula por completo el aporte del panel de 100W.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Low-angle outdoor photograph looking across monocrystalline solar panels toward the station LCD: portable LiFePO4 power station and foldable solar setup demonstrating cargar estacion por solar y corriente ac al mismo tiempo paneles 100w highlighting cargar estacion por solar y corriente ac al mismo tiempo paneles 100w, on a sunny wooden mountain cabin porch facing afternoon sun, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "High-angle 45-degree workbench/tabletop perspective on 28mm lens: realistic scene illustrating 'Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (con Paneles de 100W)' (cargar estacion por solar y corriente ac al mismo tiempo paneles 100w) for guiadeenergiaportatil.com, featuring equipment in terracotta copper accent with matte slate body, on a matte dark-gray technical mat with measuring tools nearby, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (con Paneles de 100W)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (con Paneles de 100W)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado con paneles de 100w** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "Un panel solar portátil de **100W** suele entregar entre **70W y 85W** reales bajo sol pleno, una cifra modesta si la comparas con los **360W a 1440W** que entra por un enchufe de pared. Por eso, al combinar ambos cables en una estación **EcoFlow**, **BLUETTI** o **Jackery**, entender si esos **80W** solares realmente suman o se desperdician marca la diferencia. Si planeas ampliar después, revisa [qué pasa si superas amperios frente a voltios con paneles de 100W](/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-paneles-100w/)."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (con Paneles de 100W)"
+      "text": "El impacto real de 100W solares frente al rectificador AC"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado con paneles de 100w**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "La mayoría de paneles plegables de **100W** trabajan con un voltaje en circuito abierto (**Voc**) de **21V a 24V** y una corriente de unos **5A**, lo que los hace compatibles con prácticamente cualquier estación del mercado, desde una **EB3A** hasta una **DELTA 2**. Sin embargo, si dejas la carga **AC** sin limitar en una **BLUETTI AC180** (**1440W**) o **EcoFlow DELTA 2** (**1200W**), el panel de **100W** apenas cubrirá entre un **5 % y un 7 %** de la recarga total; en una **Jackery**, directamente quedará anulado mientras el cable de pared esté activo."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (con Paneles de 100W)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Estación Portátil",
+        "Aporte Real Panel 100W",
+        "Qué ocurre al enchufar AC + 100W Solar",
+        "Estrategia Recomendada"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "BLUETTI EB3A (268Wh)",
+          "75W – 85W reales",
+          "Suma al límite dual si el modo Turbo está activo",
+          "Útil en modo estándar (AC limitado) para suavizar carga"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "EcoFlow DELTA 2 (1024Wh)",
+          "75W – 85W reales",
+          "Prioriza los ~80W solares y reduce la toma de pared",
+          "Bajar AC a 200W en la app o usar Reserva de Respaldo"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Jackery Explorer 1000 v2",
+          "75W – 85W reales",
+          "La entrada AC de 1500W corta por completo el panel",
+          "Usar solo solar de día y enchufar AC únicamente de noche"
         ]
-      ]
+      ],
+      "caption": "Aprovechamiento de un panel de 100W en carga dual AC + Solar"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (con Paneles de 100W)"
+      "text": "Cómo sacarle partido en cargas continuas ligeras"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Ajusta la potencia AC al mínimo en la app",
+          "text": "En EcoFlow o BLUETTI, baja la carga de pared a 100W–200W para que el panel de 100W tenga protagonismo real durante las horas de sol."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado con paneles de 100w, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
+          "name": "Activa la reserva de respaldo (Backup Reserve)",
+          "text": "Fija un umbral del 30 % en la batería; así la estación usará primero la energía del panel de 100W para router o laptops USB-C y solo tomará corriente de la pared si cae por debajo."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Cuida la inclinación del panel",
+          "text": "Orienta el panel de 100W a unos 30°–40° hacia el sol; con potencias bajas, perder 20W por mala inclinación reduce casi a cero el ahorro."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Cuándo dar el salto a módulos de 200W"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "p",
+      "text": "Si notas que tu panel de **100W** apenas compensa las pérdidas del inversor en modo **AC**, probablemente necesites más superficie fotovoltaica o vigilar [los límites en estaciones de 28V](/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-estaciones-limite-28v/). Puedes evaluar cómo escalar tu sistema en nuestra guía de [conexión de paneles de 200W–220W en serie o paralelo](/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-paneles-200w/) o explorar las bases técnicas en el [hub de compatibilidad solar MPPT](/compatibilidad-solar-mppt-y-carga/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "En estaciones con inversor encendido todo el día (AC Output ON), el autoconsumo interno del inversor ronda los 15W–25W. Si tu panel de 100W está a la sombra entregando 20W, la ganancia neta será prácticamente nula.",
+      "title": "Pérdida oculta por autoconsumo del inversor"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Encuentra paneles plegables de 100W y estaciones compatibles revisando las tarjetas de Amazon de esta página, o consulta con nuestro Asesor IA si te conviene uno o dos módulos."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (con Paneles de 100W)?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Se nota la diferencia al sumar un panel de 100W a la carga de pared?",
+      "a": "Un panel de 100W entrega entre 75W y 85W en condiciones óptimas. Si el cable AC está cargando a 1200W–1500W, el aporte solar apenas acorta unos minutos la carga; el ahorro real ocurre al limitar el AC en la app."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Es seguro dejar un panel de 100W conectado mientras la estación está en modo UPS?",
+      "a": "Sí, siempre que la estación sea de 28V–60V. Un panel portátil de 100W tiene un Voc cercano a 22V, totalmente seguro para conectar de forma individual sin superar los límites del controlador MPPT."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Funciona la carga dual con un panel de 100W en todas las marcas?",
+      "a": "No en estaciones Jackery como la Explorer 1000 v2, ya que su circuito de carga da prioridad absoluta a la pared y desconecta el puerto solar en cuanto detecta corriente alterna."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/",
-    "/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-estaciones-limite-28v/",
-    "/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-estaciones-limite-50v-60v/"
+    "/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-paneles-200w/",
+    "/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-verano-y-calor/",
+    "/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-estaciones-limite-28v/",
+    "/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-paneles-100w/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/cargar-estacion-por-solar-y-corriente-ac-al-mismo-tiempo-paneles-100w.webp"
 }

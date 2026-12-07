@@ -4,144 +4,119 @@
   "path": "/compatibilidad-solar-mppt-y-carga/cargar-estacion-por-solar-y-corriente-ac-al-mismo-tiempo-estaciones-limite-50v-60v/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cargar estacion por solar y corriente ac al mismo tiempo estaciones limite 50v 60v",
   "title": "Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery))",
-  "seoTitle": "Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery)) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery)): Análisis MPPT aplicado en estaciones de 50v–60v (delta 2 / ac180 / jackery). Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery)): Análisis MPPT aplicado en estaciones de 50v–60v (delta 2 / ac180 / jackery) (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery)), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado en estaciones de 50v–60v (delta 2 / ac180 / jackery)). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery)) | guiadeenergiaportatil.com",
+  "metaDescription": "Descubre cómo operan DELTA 2, BLUETTI AC180 y Jackery 1000 v2 al cargar por AC y solar de 50V–60V al mismo tiempo y cuál prioriza la energía fotovoltaica.",
+  "excerpt": "Analizamos la carga simultánea AC + Solar en estaciones de 50V–60V (DELTA 2, AC180, Jackery 1000 v2 y Anker C1000), qué marca prioriza el sol y cómo configurarlo.",
+  "quickAnswer": "En estaciones de 50V–60V, EcoFlow DELTA 2 y Anker C1000 priorizan el aporte solar (500W–600W) y completan con AC; BLUETTI AC180 combina ambas entradas hasta 1440W, mientras Jackery Explorer 1000 v2 corta los paneles y carga exclusivamente por pared al detectar corriente alterna.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "jackery-explorer-1000-v2",
-    "jackery-solarsaga-200w",
-    "cable-mc4-dc7909-dc8020"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Eye-level realistic camping and residential backup action photograph: portable LiFePO4 power station and foldable solar setup demonstrating cargar estacion por solar y corriente ac al mismo tiempo estaciones limite 50v 60v highlighting cargar estacion por solar y corriente ac al mismo tiempo estaciones limite 50v 60v, in a modern kitchen beside a household refrigerator and espresso setup, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery))' (cargar estacion por solar y corriente ac al mismo tiempo estaciones limite 50v 60v) for guiadeenergiaportatil.com, featuring equipment in graphite gray with subtle amber indicator details, in a well-organized domestic utility area with natural plants nearby, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery))"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery))** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado en estaciones de 50v–60v (delta 2 / ac180 / jackery)** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "En el segmento estrella de **1 kWh** —donde compiten la **EcoFlow DELTA 2**, la **BLUETTI AC180**, la **Jackery Explorer 1000 v2** y la **Anker SOLIX C1000**— los controladores **MPPT de 50V a 60V** cambian por completo las reglas de la carga simultánea. Aquí ya no se trata solo de rellenar rápido la batería, sino de usar la energía fotovoltaica gratis mientras la toma **AC** actúa como respaldo. Antes de combinar fuentes, conviene conocer [qué pasa si superas amperios o voltios en MPPT de 50V–60V](/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-estaciones-limite-50v-60v/)."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery))"
+      "text": "Prioridad solar vs prioridad AC según cada fabricante"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado en estaciones de 50v–60v (delta 2 / ac180 / jackery)**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Aunque todas comparten rangos de entrada cercanos a los **60V**, cada marca programa su lógica de carga dual de forma distinta. La **EcoFlow DELTA 2** (**1024Wh**, MPPT **11–60V / 15A / 500W**) prioriza automáticamente la entrada solar cuando ambos cables están conectados y completa el resto con carga **AC X-Stream** hasta el límite configurado en la app. Por su parte, la **BLUETTI AC180** (**1152Wh**, **12–60V / 500W**) suma ambas fuentes hasta **1440W** totales, mientras la **Jackery Explorer 1000 v2** (**1070Wh**, doble puerto **DC8020 12–60V / 400W**) corta el aporte solar y prioriza el enchufe **AC de 1500W** apenas lo detecta."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery))",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Estación (1 kWh)",
+        "Ventana MPPT",
+        "Carga AC Máxima",
+        "Lógica Dual AC + Solar"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "EcoFlow DELTA 2",
+          "11–60V / 15A (500W)",
+          "1200W X-Stream",
+          "Prioriza solar (500W) y rellena el resto por AC"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "BLUETTI AC180",
+          "12–60V / 10A (500W)",
+          "1440W Turbo",
+          "Combina AC + Solar hasta el techo de 1440W"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Jackery Explorer 1000 v2",
+          "12–60V / 400W total",
+          "1500W Carga Rápida",
+          "Prioriza pared AC y desactiva entrada solar"
+        ],
+        [
+          "Anker SOLIX C1000",
+          "11–60V / 600W solar",
+          "1300W UltraFast",
+          "Prioriza solar y complementa con AC hasta 1300W"
         ]
-      ]
+      ],
+      "caption": "Gestión de carga simultánea AC + Solar en estaciones de 50V–60V"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery))"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado en estaciones de 50v–60v (delta 2 / ac180 / jackery), mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Cómo usar la app para ahorrar electricidad en casa"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "**Reserva de respaldo (Backup Reserve):** Fija un umbral del **20 %–30 %** en **DELTA 2** o **DELTA 3 Plus** (doble MPPT **1000W**) para que tus equipos usen energía solar y solo recurran al AC si baja de ese nivel.",
+        "**Limitación de amperaje AC:** Baja la carga de pared a **200W–400W** en la app para dejar margen térmico al controlador MPPT de 500W–600W.",
+        "**Modo silencioso (<30 dB):** Al limitar la entrada AC en **AC180** o **DELTA 3 Plus**, evitas que los ventiladores arranquen mientras cargas con sol."
       ]
     },
     {
+      "type": "h2",
+      "text": "Configuraciones de paneles y escenarios de uso óptimo"
+    },
+    {
+      "type": "p",
+      "text": "Para exprimir los **500W a 600W** de entrada solar mientras mantienes el cable **AC** conectado como red de seguridad, conviene elegir bien la topología de cableado según la sombra y el techo disponible. Revisa nuestra comparativa de [paneles en serie o paralelo para instalación fija de camper](/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-camper-y-techo/) o consulta la guía para [paneles de 350W–400W](/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-paneles-400w/) y el [hub de compatibilidad solar](/compatibilidad-solar-mppt-y-carga/)."
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "En Jackery Explorer 1000 v2, si dejas el cable de pared conectado en un día soleado, no aprovecharás tus paneles solares. Desconecta el cable AC o usa un temporizador inteligente de enchufe si deseas alternar fuentes.",
+      "title": "Dato clave del fabricante en Jackery 1000 v2"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Compara la disponibilidad actual de EcoFlow DELTA 2, BLUETTI AC180 y Jackery 1000 v2 en las tarjetas de Amazon de la página o consulta al Asesor IA para dimensionar tu sistema híbrido."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery))?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Qué estación de 1 kWh aprovecha mejor el sol mientras está enchufada a la pared?",
+      "a": "En EcoFlow DELTA 2, DELTA 3 Plus y Anker C1000 sí se prioriza la entrada solar automáticamente al conectar ambos cables. En BLUETTI AC180 se combinan ambas fuentes hasta 1440W, mientras que Jackery 1000 v2 da prioridad total a la pared AC."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Daña la batería dejar ambos cables conectados todo el día en modo UPS?",
+      "a": "No, las baterías LiFePO4 de DELTA 2, AC180 o C1000 superan los 3,000 a 4,000 ciclos y el BMS detiene la carga al llegar al 100 %, pasando la corriente en modo bypass/UPS sin desgastar las celdas."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Cómo fuerzo a que entre más energía solar que de la pared en carga dual?",
+      "a": "Con la aplicación móvil de EcoFlow o BLUETTI puedes bajar la potencia de carga AC a 200W–400W. Así el MPPT solar aporta hasta 500W limpios y la pared solo cubre picos o días sin sol."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/perdida-de-carga-solar-en-cables-largos-como-elegir-calibre-verano-y-calor/",
-    "/compatibilidad-solar-mppt-y-carga/perdida-de-carga-solar-en-cables-largos-como-elegir-calibre-camper-y-techo/",
-    "/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/"
+    "/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-estaciones-limite-150v/",
+    "/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-paneles-400w/",
+    "/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-camper-y-techo/",
+    "/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-estaciones-limite-50v-60v/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/cargar-estacion-por-solar-y-corriente-ac-al-mismo-tiempo-estaciones-limite-50v-60v.webp"
 }

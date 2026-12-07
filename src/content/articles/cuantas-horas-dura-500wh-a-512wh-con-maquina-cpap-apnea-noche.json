@@ -4,144 +4,120 @@
   "path": "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-500wh-a-512wh-con-maquina-cpap-apnea-noche/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cuantas horas dura 500wh a 512wh maquina cpap apnea noche",
   "title": "¿Cuántas Horas Dura una Estación de 500Wh–512Wh Alimentando una Máquina CPAP (con y sin humidificador) (35W–65W)?",
-  "seoTitle": "¿Cuántas Horas Dura una Estación de 500Wh–512Wh Alimentando una Máquina CPAP (con y sin humidificador) (35W–65W)? | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre ¿Cuántas Horas Dura una Estación de 500Wh–512Wh Alimentando una Máquina CPAP (con y sin humidificador) (35W–65W)?: Fórmula con pérdidas de inversor AC (85 %) frente a salida directa USB-C/12V (91 %) para una Máquina CPAP (con y sin humidificador). Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre ¿Cuántas Horas Dura una Estación de 500Wh–512Wh Alimentando una Máquina CPAP (con y sin humidificador) (35W–65W)?: Fórmula con pérdidas de inversor AC (85 %) frente a salida directa USB-C/12V (91 %) para una Máquina CPAP (con y sin humidificador) (Cálculo exacto de autonomía y recomendación de recarga solar para una Máquina CPAP (con y sin humidificador)).",
-  "quickAnswer": "Respecto a ¿Cuántas Horas Dura una Estación de 500Wh–512Wh Alimentando una Máquina CPAP (con y sin humidificador) (35W–65W)?, la clave práctica es Cálculo exacto de autonomía y recomendación de recarga solar para una Máquina CPAP (con y sin humidificador) (Fórmula con pérdidas de inversor AC (85 %) frente a salida directa USB-C/12V (91 %) para una Máquina CPAP (con y sin humidificador)). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "¿Cuántas Horas Dura una Estación de 500Wh–512Wh Alimentando una Máquina CPAP (con y sin humidificador) (35W–65W)? | guiadeenergiaportatil.com",
+  "metaDescription": "Descubre cuántas horas dura una estación de 500Wh–512Wh con un CPAP de 35W–65W, con y sin humidificador, y cómo exprimir hasta 12.5 horas por carga.",
+  "excerpt": "Analizamos la duración real de una estación de 500Wh–512Wh con máquinas CPAP de 35W–65W, mostrando cuándo alcanza con humidificador activo y cuántas noches cubre en DC.",
+  "quickAnswer": "Una estación de 500Wh–512Wh rinde entre 12 y 12.5 horas con un CPAP sin humidificador (35W) mediante cable DC directo. Si utilizas el enchufe AC con humidificador activo (65W), la autonomía se sitúa entre 5 y 7 horas reales según el nivel térmico elegido.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Three-quarter editorial product angle on an outdoor timber table (50mm lens): portable LiFePO4 power station and foldable solar setup demonstrating cuantas horas dura 500wh a 512wh maquina cpap apnea noche highlighting cuantas horas dura 500wh a 512wh con maquina cpap apnea noche, on a sunny wooden mountain cabin porch facing afternoon sun, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Three-quarter 50mm studio-natural close-up shot: realistic scene illustrating '¿Cuántas Horas Dura una Estación de 500Wh–512Wh Alimentando una Máquina CPAP (con y sin humidificador) (35W–65W)?' (cuantas horas dura 500wh a 512wh maquina cpap apnea noche) for guiadeenergiaportatil.com, featuring equipment in arctic white with warm stone-gray details, in a well-organized domestic utility area with natural plants nearby, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "¿Cuántas Horas Dura una Estación de 500Wh–512Wh Alimentando una Máquina CPAP (con y sin humidificador) (35W–65W)?"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **¿Cuántas Horas Dura una Estación de 500Wh–512Wh Alimentando una Máquina CPAP (con y sin humidificador) (35W–65W)?** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Fórmula con pérdidas de inversor AC (85 %) frente a salida directa USB-C/12V (91 %) para una Máquina CPAP (con y sin humidificador)** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Cálculo exacto de autonomía y recomendación de recarga solar para una Máquina CPAP (con y sin humidificador)**)."
+      "text": "Cuando una batería de 300Wh se queda justa al amanecer y cargar una unidad de 1 kWh resulta excesivo para el maletero, el rango de **500Wh a 512Wh** aparece como el punto de equilibrio más buscado por viajeros con apnea del sueño. Con apenas **6 kg** de peso y química **LiFePO4**, estas estaciones duplican la reserva nocturna sin sacrificar portabilidad."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: ¿Cuántas Horas Dura una Estación de 500Wh–512Wh Alimentando una Máquina CPAP (con y sin humidificador) (35W–65W)?"
+      "text": "Cálculo de horas en 500Wh–512Wh con y sin humidificador"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Fórmula con pérdidas de inversor AC (85 %) frente a salida directa USB-C/12V (91 %) para una Máquina CPAP (con y sin humidificador)**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Cálculo exacto de autonomía y recomendación de recarga solar para una Máquina CPAP (con y sin humidificador)",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Al aprovechar la salida directa de **12V/24V** (eficiencia del **85 %**), una estación de **512Wh** entrega unos **435Wh reales**. A **35W** constantes sin humidificador, obtienes entre **12 y 12.5 horas** de terapia continua, suficiente para una noche larga de descanso con reserva de seguridad o dos noches cortas de camping. Si en paralelo necesitas mantener tu oficina portátil operativa, revisa también cuánto rinde este tamaño en [laptops de trabajo y MacBook de 55W](/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-500wh-a-512wh-con-laptop-oficina-macbook/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a ¿Cuántas Horas Dura una Estación de 500Wh–512Wh Alimentando una Máquina CPAP (con y sin humidificador) (35W–65W)?",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Modo de operación CPAP",
+        "Potencia absorbida de batería",
+        "Puerto recomendado",
+        "Horas reales en 500Wh–512Wh"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Sin humidificador ni tubo térmico",
+          "30W–35W",
+          "Toma DC 12V / USB-C PD + adaptador",
+          "12.0 a 12.5 horas"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Sin humidificador en inversor AC",
+          "43W–48W",
+          "Enchufe AC 110V/220V",
+          "8.3 a 9.3 horas"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Humidificador nivel medio (sin tubo térmico)",
+          "55W–65W (con inversor)",
+          "Enchufe AC 110V/220V",
+          "6.2 a 7.2 horas"
+        ],
+        [
+          "Humidificador máximo + tubo calefactado",
+          "75W–85W (con inversor)",
+          "Enchufe AC 110V/220V",
+          "4.8 a 5.4 horas"
         ]
-      ]
+      ],
+      "caption": "Rendimiento práctico de una estación LiFePO4 de 500Wh–512Wh alimentando distintos perfiles de CPAP"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: ¿Cuántas Horas Dura una Estación de 500Wh–512Wh Alimentando una Máquina CPAP (con y sin humidificador) (35W–65W)?"
+      "text": "Cómo gestionar el humidificador en salidas de fin de semana"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Fórmula con pérdidas de inversor AC (85 %) frente a salida directa USB-C/12V (91 %) para una Máquina CPAP (con y sin humidificador), mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Cálculo exacto de autonomía y recomendación de recarga solar para una Máquina CPAP (con y sin humidificador))."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
+      "type": "p",
+      "text": "Si no puedes prescindir de la humedad por sequedad nasal, **512Wh** logra cubrir una noche estándar de **7 horas** siempre que reduzcas la temperatura del humidificador al nivel 1 o 2 y mantengas desactivado el tubo térmico. Para cortes eléctricos domésticos donde además quieras sostener conectividad, consulta nuestra comparativa de [500Wh–512Wh con router Wi-Fi y ONT de fibra](/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-500wh-a-512wh-con-router-wifi-fibra-ont/) o explora las opciones del [hub de autonomía y cálculo de horas](/autonomia-consumo-y-calculo-de-horas/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Antes de acostarte, verifica que el puerto DC de tu estación de 512Wh soporte al menos 10A (120W) continuos. Algunos CPAP de 24V demandan picos de corriente al inhalar que pueden disparar la protección de tomas de mechero limitadas a 8A si usas convertidores genéricos de baja eficiencia.",
+      "title": "Verifica el amperaje del puerto DC de 12V"
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Ventajas clave del segmento de 512Wh para terapia nocturna"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "**Peso manejable de ~6 kg**: cabe bajo el asiento del auto o en una mochila grande sin ocupar espacio de equipaje crítico.",
+        "**Soporta una noche completa en AC**: incluso sin cable DC, supera las 8 horas en modo seco gracias al margen extra frente a las baterías de 300Wh.",
+        "**Recarga solar rápida de día**: con un panel plegable de 100W a 200W recuperas el consumo nocturno en 3 a 5 horas de sol pleno.",
+        "**Celdas LiFePO4 de larga vida**: mantienen más del 80 % de capacidad tras miles de ciclos nocturnos diarios."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Quieres confirmar qué estación de 512Wh incluye salida DC estable y carga rápida para tus viajes? Consulta al Asesor IA del sitio o revisa disponibilidad y especificaciones en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor ¿Cuántas Horas Dura una Estación de 500Wh–512Wh Alimentando una Máquina CPAP (con y sin humidificador) (35W–65W)??",
-      "a": "El parámetro clave de referencia es Cálculo exacto de autonomía y recomendación de recarga solar para una Máquina CPAP (con y sin humidificador), considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Puedo usar una estación de 512Wh durante dos noches seguidas con mi CPAP?",
+      "a": "Alcanza para dos noches cortas de 6 horas si desconectas el humidificador, apagas el inversor AC y utilizas un cable adaptador DC directo (35W). Si duermes 8 horas por noche, cubrirás una noche completa con sobrado margen y te quedará cerca del 35 % de batería."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Es suficiente 500Wh–512Wh si necesito usar el humidificador toda la noche?",
+      "a": "Sí, pero ajustando la configuración. Con el humidificador en nivel bajo y el tubo calefactado apagado, el consumo en AC ronda los 55W–65W, permitiendo entre 6.2 y 7.2 horas de uso continuo antes de agotar la reserva útil."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Cuánto penaliza usar el enchufe AC en lugar del cable de 12V/24V?",
+      "a": "El consumo real sube porque el inversor consume unos 10W solo por estar encendido y pierde cerca del 15 % adicional al transformar corriente continua en alterna. Por eso 12 horas en DC se reducen a unas 8.5–9 horas en AC bajo la misma presión."
     }
   ],
   "related": [
-    "/autonomia-consumo-y-calculo-de-horas/",
-    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-768wh-con-maquina-cpap-apnea-noche/",
-    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-1000wh-a-1070wh-con-maquina-cpap-apnea-noche/",
-    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-1500wh-a-2000wh-con-maquina-cpap-apnea-noche/"
+    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-500wh-a-512wh-con-router-wifi-fibra-ont/",
+    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-1500wh-a-2000wh-con-router-wifi-fibra-ont/",
+    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-500wh-a-512wh-con-laptop-oficina-macbook/",
+    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-1500wh-a-2000wh-con-laptop-oficina-macbook/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/cuantas-horas-dura-500wh-a-512wh-con-maquina-cpap-apnea-noche.webp"
 }

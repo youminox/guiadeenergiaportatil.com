@@ -4,144 +4,132 @@
   "path": "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-carga-solar/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "error overload sobrecarga como reiniciar y evitarlo carga solar",
   "title": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga Solar)",
-  "seoTitle": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga Solar) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga Solar): Diagnóstico técnico paso a paso durante carga solar. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga Solar): Diagnóstico técnico paso a paso durante carga solar (Recuperación rápida y operación segura sin riesgos).",
-  "quickAnswer": "Respecto a Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga Solar), la clave práctica es Recuperación rápida y operación segura sin riesgos (Diagnóstico técnico paso a paso durante carga solar). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga Solar) | guiadeenergiaportatil.com",
+  "metaDescription": "Error Overload al cargar con paneles solares: descubre por qué salta en el MPPT o inversor, cómo resetear el BMS paso a paso y evitar futuros cortes.",
+  "excerpt": "Aprende a identificar si el error Overload durante la carga solar viene del voltaje Voc, del cableado serie/paralelo o del pass-through, y cómo resetear el BMS de forma segura.",
+  "quickAnswer": "El error **Overload** durante la carga solar aparece por superar el límite de voltaje (**Voc**) del controlador **MPPT**, por un pico de consumo **AC** en modo pass-through o por un cortocircuito en los adaptadores **MC4/XT60**. Para resetearlo, desconecta cargas y paneles, mantén pulsado el botón de encendido **10–15 segundos** y verifica que el cableado serie/paralelo respete el voltaje máximo admitido.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Overhead flat-lay knolling composition showcasing power station, foldable panel and MC4/XT60i cables (35mm lens): portable LiFePO4 power station and foldable solar setup demonstrating error overload sobrecarga como reiniciar y evitarlo carga solar highlighting error overload sobrecarga como reiniciar y evitarlo carga solar, at a pine forest campsite beside an open dome tent, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga Solar)' (error overload sobrecarga como reiniciar y evitarlo carga solar) for guiadeenergiaportatil.com, featuring equipment in arctic white with warm stone-gray details, on a clean stone countertop with neatly arranged accessories, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga Solar)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga Solar)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Diagnóstico técnico paso a paso durante carga solar** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Recuperación rápida y operación segura sin riesgos**)."
+      "text": "Conectar paneles portátiles al mediodía y ver el mensaje **Overload** en la pantalla suele ocurrir cuando la suma de corriente fotovoltaica y consumo AC simultáneo supera el umbral del controlador o del inversor. Antes de desconectar cables a tirones, conviene identificar si el bloqueo proviene de la entrada **MPPT** o de la salida de corriente alterna; en nuestro [hub de mantenimiento y seguridad eléctrica](/mantenimiento-errores-y-seguridad-electrica/) detallamos cómo leer cada protección."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga Solar)"
+      "text": "Por qué salta el error Overload al cargar con paneles solares"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Diagnóstico técnico paso a paso durante carga solar**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Recuperación rápida y operación segura sin riesgos",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Las estaciones modernas integran reguladores **MPPT** con límites estrictos de voltaje en circuito abierto (**Voc**) y amperaje. Por ejemplo, una **BLUETTI AC180** o una **Anker SOLIX C1000** aceptan hasta **600W** por puerto **XT60**, mientras que una **EcoFlow DELTA 3 Plus** divide **1000W** en dos entradas **XT60i** de **500W**. Si conectas paneles en serie superando el voltaje máximo en frío o utilizas el modo pass-through con cargas que exceden el inversor, el **BMS** corta la energía para proteger los MOSFET internos. Si el fallo persiste sin sol intenso, revisa también cómo actuar en [sobrecarga en equipos BLUETTI AC y EB](/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-bluetti-ac-eb/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga Solar)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Modelo de referencia",
+        "Entrada solar máxima",
+        "Conector / Canales",
+        "Causa frecuente de Overload solar"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "EcoFlow DELTA 3 Plus",
+          "1000W (2 × 500W)",
+          "Doble XT60i",
+          "Superar Voc en serie o carga AC simultánea >1800W"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "BLUETTI AC180",
+          "500W máx. solar",
+          "XT60 / MC4",
+          "Exceso de voltaje en mañanas frías con paneles rígidos"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Anker SOLIX C1000",
+          "600W solar",
+          "XT60",
+          "Cortocircuito en adaptador MC4 o carga mixta saturada"
+        ],
+        [
+          "Jackery Explorer 1000 Plus",
+          "800W solar",
+          "Doble DC8020",
+          "Desbalance entre entradas o pico inductivo en salida AC"
         ]
-      ]
+      ],
+      "caption": "Límites de entrada solar y protecciones habituales en estaciones de 1 kWh"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga Solar)"
+      "text": "Pasos para resetear la estación sin dañar el regulador MPPT"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Desconecta primero las cargas AC y DC",
+          "text": "Apaga los interruptores de salida y retira cualquier electrodoméstico enchufado para aislar el inversor."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Diagnóstico técnico paso a paso durante carga solar, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Recuperación rápida y operación segura sin riesgos)."
+          "name": "Retira el cable solar XT60 o DC8020",
+          "text": "Desenchufa la entrada fotovoltaica cubriendo antes un panel si hay radiación máxima para evitar arcos eléctricos en el conector."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Realiza un reinicio completo del BMS",
+          "text": "Mantén pulsado el botón de encendido principal entre 10 y 15 segundos hasta que la pantalla se apague por completo y vuelve a encender tras esperar 2 minutos."
+        },
+        {
+          "name": "Verifica el voltaje en vacío antes de reconectar",
+          "text": "Comprueba que la configuración serie/paralelo de tus paneles respete el rango de voltaje del fabricante y reconecta primero el sol y luego las cargas ligeras."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "type": "callout",
+      "variant": "tip",
+      "text": "En invierno o en altura, el voltaje en circuito abierto (**Voc**) de un panel solar sube respecto a su etiqueta nominal de 25 °C. Un arreglo en serie que funciona bien en verano puede disparar una alerta de sobretensión o **Overload** al amanecer; si necesitas más vatios, cablea en paralelo respetando el límite de amperios.",
+      "title": "Cuidado con el aumento de voltaje en mañanas frías"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "h2",
+      "text": "Ajustes prácticos para cargar al sol sin cortes intermitentes"
+    },
+    {
+      "type": "p",
+      "text": "Mantener la estación a la sombra mientras los paneles reciben radiación directa evita que la temperatura interna reduzca el límite de corriente del controlador, algo clave que ampliamos en la guía de [sobrecarga en climas calurosos](/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-alta-temperatura/). Asimismo, revisa que los conectores **MC4** y **XT60i** estén libres de humedad o polvo conductor y prioriza cargas escalonadas si usas inversores de **1800W** durante la recarga solar."
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Dudas sobre qué panel solar y cableado encajan con tu estación? Consulta al Asesor IA del sitio o revisa las especificaciones y disponibilidad actual en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (durante Carga Solar)?",
-      "a": "El parámetro clave de referencia es Recuperación rápida y operación segura sin riesgos, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Debo tapar los paneles solares antes de desconectarlos tras un error Overload?",
+      "a": "No es obligatorio si puedes desconectar el cable XT60 desde el lado de la estación con las cargas apagadas, pero cubrir parcialmente un panel antes de manipular conectores MC4 reduce el riesgo de chispas bajo sol directo y protege los pines de contacto."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Puede aparecer Overload por culpa de un aparato enchufado mientras cargo al sol?",
+      "a": "Sí. Aunque la entrada solar sea de 500W o 600W, si usas el modo pass-through con un aparato cuyo pico de arranque supere los 1500W o 1800W del inversor, la pantalla mostrará Overload y cortará tanto la salida AC como la gestión de carga."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Qué hago si el aviso de sobrecarga sigue en pantalla sin cables conectados?",
+      "a": "Si la alerta persiste sin ningún panel ni cable conectado tras esperar 5 minutos y hacer un reinicio de 15 segundos, puede existir un fallo en el relé interno o en el sensor de corriente. En ese caso, contacta al soporte oficial antes de volver a conectarla."
     }
   ],
   "related": [
-    "/mantenimiento-errores-y-seguridad-electrica/",
-    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-carga-vehiculo/",
-    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-bajo-consumo-router/",
-    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-alta-temperatura/"
+    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-bluetti-ac-eb/",
+    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-camping-exteriores/",
+    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-alta-temperatura/",
+    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-bluetti-ac-eb/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/error-overload-sobrecarga-como-reiniciar-y-evitarlo-carga-solar.webp"
 }

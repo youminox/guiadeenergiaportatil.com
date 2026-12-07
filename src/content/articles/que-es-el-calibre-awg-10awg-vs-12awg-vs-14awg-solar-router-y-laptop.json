@@ -3,145 +3,118 @@
   "pillar": "conectores-cables-inversores-y-voltaje",
   "path": "/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-router-y-laptop/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "que es el calibre awg 10awg vs 12awg vs 14awg solar router y laptop",
   "title": "Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (con Router y Laptop)",
-  "seoTitle": "Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (con Router y Laptop) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (con Router y Laptop): Compatibilidad eléctrica y de conectores con router y laptop. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (con Router y Laptop): Compatibilidad eléctrica y de conectores con router y laptop (Conexión limpia sin cuellos de botella ni pérdida térmica).",
-  "quickAnswer": "Respecto a Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (con Router y Laptop), la clave práctica es Conexión limpia sin cuellos de botella ni pérdida térmica (Compatibilidad eléctrica y de conectores con router y laptop). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (con Router y Laptop) | guiadeenergiaportatil.com",
+  "metaDescription": "Calibre solar 10AWG vs 12AWG vs 14AWG para router y laptop. Evita pérdidas en extensiones desde el balcón y maximiza la autonomía de tu estación portátil.",
+  "excerpt": "Optimiza el respaldo de tu router y laptop durante cortes de luz eligiendo el calibre solar adecuado (10AWG, 12AWG o 14AWG) para balcones, techos y pasaventanas.",
+  "quickAnswer": "Al alimentar un **router y una laptop** desde una estación portátil con paneles en balcón o techo, usa **10 AWG** para tiradas de **8 a 15 metros** y **12 AWG** para **3 a 5 metros**, evitando pasaventanas **14 AWG** que frenan la carga en días nublados. Combínalo con salida **USB-C PD de 100W** para no encender el inversor AC.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "cable-solar-mc4-xt60i",
-    "cable-mc4-dc7909-dc8020",
-    "ecoflow-delta-2"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Overhead flat-lay knolling composition showcasing power station, foldable panel and MC4/XT60i cables (35mm lens): portable LiFePO4 power station and foldable solar setup demonstrating que es el calibre awg 10awg vs 12awg vs 14awg solar router y laptop highlighting que es el calibre awg 10awg vs 12awg vs 14awg solar router y laptop, on a coastal beach camp table sheltered under a canvas awning, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Corner-framed architectural interior shot with warm ambient daylight: realistic scene illustrating 'Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (con Router y Laptop)' (que es el calibre awg 10awg vs 12awg vs 14awg solar router y laptop) for guiadeenergiaportatil.com, featuring equipment in arctic white with warm stone-gray details, on a light terrazzo surface in a contemporary living space, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (con Router y Laptop)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (con Router y Laptop)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Compatibilidad eléctrica y de conectores con router y laptop** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conexión limpia sin cuellos de botella ni pérdida térmica**)."
+      "text": "Trabajar en remoto durante un corte de luz prolongado o desde una cabaña aislada requiere mantener activos un **router Wi-Fi** (~10W–15W) y una **laptop** por **USB-C PD de 100W**. Aunque son cargas eficientes que una estación de 1 kWh como la **EcoFlow DELTA 2** o la **Anker SOLIX C1000** alimenta durante decenas de horas, en días nublados cada vatio que logres rescatar de tus paneles solares mediante un cable **AWG** bien dimensionado marca la diferencia."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (con Router y Laptop)"
+      "text": "Por qué el calibre solar importa incluso con cargas ligeras de oficina"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Compatibilidad eléctrica y de conectores con router y laptop**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
+      "text": "Cuando trabajas dentro de casa o de una van, la estación suele permanecer junto al escritorio mientras el panel solar se ubica en el patio, balcón o techo a **8 o 15 metros** de distancia. En días parcialmente nublados, un panel de **200W** entrega apenas **40W a 70W**. Si esa poca energía atraviesa una extensión **14 AWG** demasiado larga, las pérdidas resistivas y el bajo voltaje pueden impedir que el controlador MPPT mantenga la carga estable, obligando a la estación a consumir su reserva **LiFePO4**."
     },
     {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conexión limpia sin cuellos de botella ni pérdida térmica",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "type": "p",
+      "text": "Usar **10 AWG** para ese tendido largo desde el balcón hasta el escritorio garantiza que prácticamente el **98 %** de la energía captada llegue a la estación. Si además buscas proteger tu router ante microcortes de la red eléctrica mediante función **UPS <10 ms**, puedes combinar estas prácticas con lo explicado en nuestra [guía de calibre solar en Anker SOLIX](/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-anker-solix/) y nuestra [guía de calibre solar en EcoFlow](/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-ecoflow/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (con Router y Laptop)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Escenario de teletrabajo",
+        "Distancia panel–estación",
+        "Calibre solar óptimo",
+        "Autonomía típica en 1 kWh (sin sol)"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Balcón o terraza cercana al escritorio",
+          "3 a 5 metros",
+          "12 AWG",
+          "Router ~50 h / Laptop ~15 h (USB-C PD)"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Patio o techo desde planta baja",
+          "8 a 15 metros",
+          "10 AWG",
+          "Router + Laptop ~10–12 h continuas"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Kit ultraportátil en mesa exterior",
+          "1 a 2 metros",
+          "14 AWG",
+          "Ideal para mochilas y estaciones compactas"
         ]
-      ]
+      ],
+      "caption": "Rendimiento de cableado solar y carga USB-C para estación de trabajo con router y laptop"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (con Router y Laptop)"
+      "text": "Eficiencia en la salida: USB-C PD vs. inversor AC para tu laptop"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Compatibilidad eléctrica y de conectores con router y laptop, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conexión limpia sin cuellos de botella ni pérdida térmica)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
+      "type": "p",
+      "text": "Así como cuidas la caída de tensión en la entrada solar con **10 AWG** o **12 AWG**, evita desperdiciar energía en la salida. Conectar el cargador tradicional de tu laptop al enchufe **AC** enciende el inversor de la estación, consumiendo entre **15W y 25W** adicionales en vacío. Utilizar el puerto **USB-C PD de 100W** directo mantiene el inversor apagado y alarga la autonomía en un **20 % a 30 %**. Lo mismo aplica para el router si utilizas un adaptador **DC 12V** o **USB-C**."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Para meter el cable solar desde el balcón sin dejar la ventana abierta, existen pasamuros planos MC4. Muchos pasamuros económicos están fabricados en calibre 14 AWG o 16 AWG; elige siempre versiones certificadas en 12 AWG o 10 AWG para no arruinar tu extensión principal.",
+      "title": "Cables planos pasaventanas: el cuello de botella oculto"
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Pasos para montar un respaldo solar silencioso para tu oficina"
     },
     {
-      "type": "ul",
+      "type": "ol",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "Ubica la estación de energía (<30 dB en modo silencioso, como **DELTA 3 Plus** o **Anker SOLIX C1000**) en un lugar ventilado junto al router.",
+        "Tiende cable solar **10 AWG** (o **12 AWG** si son menos de 5 m) desde el panel exterior hasta la estación.",
+        "Conecta la laptop por **USB-C PD 100W** y desactiva el inversor AC cuando no lo necesites. Para escenarios móviles en ruta, revisa también nuestra [guía de calibre solar en carga desde auto o camper](/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-carga-vehiculo/)."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Explora el [hub de conectores, cables, inversores y voltaje](/conectores-cables-inversores-y-voltaje/) o consulta en las tarjetas de Amazon integradas las extensiones 10 AWG y cables USB-C PD 100W ideales para tu setup, con apoyo de nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (con Router y Laptop)?",
-      "a": "El parámetro clave de referencia es Conexión limpia sin cuellos de botella ni pérdida térmica, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Qué calibre solar uso si el panel está en el techo y mi estación en la oficina?",
+      "a": "Para distancias de 8 a 15 metros desde el techo hasta tu escritorio, el calibre 10 AWG es el más recomendable porque evita caídas de voltaje en días nublados cuando el panel entrega poca potencia."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Un cable solar delgado puede dañar mi router o laptop conectados a la estación?",
+      "a": "No existe riesgo para el router ni la laptop porque el controlador MPPT y el BMS de la estación aíslan y regulan las salidas DC/AC; el único efecto de un 14 AWG largo es perder velocidad de recarga solar."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Qué cable USB-C conviene usar entre la estación y la laptop?",
+      "a": "Siempre que el cable USB-C esté certificado para 100W (5A con chip E-Marker) y no supere los 2 o 3 metros de largo, cargará tu laptop sin pérdidas perceptibles ni calentamiento."
     }
   ],
   "related": [
-    "/conectores-cables-inversores-y-voltaje/",
-    "/conectores-cables-inversores-y-voltaje/diferencia-conector-dc7909-y-dc8020-en-jackery-bluetti/",
-    "/conectores-cables-inversores-y-voltaje/diferencia-conector-dc7909-y-dc8020-en-jackery-anker-solix/",
-    "/conectores-cables-inversores-y-voltaje/diferencia-conector-dc7909-y-dc8020-en-jackery-paneles-solares/"
+    "/conectores-cables-inversores-y-voltaje/puerto-anderson-powerpole-y-30a-nema-tt-30-para-que-sirven-carga-vehiculo/",
+    "/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-ecoflow/",
+    "/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-anker-solix/",
+    "/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-carga-vehiculo/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-router-y-laptop.webp"
 }

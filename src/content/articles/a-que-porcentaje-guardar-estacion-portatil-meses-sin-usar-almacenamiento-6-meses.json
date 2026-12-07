@@ -4,144 +4,122 @@
   "path": "/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-almacenamiento-6-meses/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "a que porcentaje guardar estacion portatil meses sin usar almacenamiento 6 meses",
   "title": "A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Almacenamiento Semestral)",
-  "seoTitle": "A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Almacenamiento Semestral) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Almacenamiento Semestral): Cuidado electroquímico y BMS aplicado en almacenamiento semestral. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Almacenamiento Semestral): Cuidado electroquímico y BMS aplicado en almacenamiento semestral (Conservación de hasta 10 años y miles de ciclos útiles).",
-  "quickAnswer": "Respecto a A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Almacenamiento Semestral), la clave práctica es Conservación de hasta 10 años y miles de ciclos útiles (Cuidado electroquímico y BMS aplicado en almacenamiento semestral). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Almacenamiento Semestral) | guiadeenergiaportatil.com",
+  "metaDescription": "A qué porcentaje guardar tu estación portátil durante 6 meses: cálculo de autodescarga LiFePO4, rango ideal 65–75 % y rutina para evitar el 0 %.",
+  "excerpt": "Cuánta batería pierde una estación LiFePO4 en 6 meses sin usar, por qué empezar entre 65 % y 75 % evita caer en sobredescarga y qué revisar a mitad de temporada.",
+  "quickAnswer": "Para un almacenamiento semestral de 6 meses, guarda tu estación LiFePO4 entre un 65 % y un 75 % de carga tras apagarla por completo. Considerando una autodescarga de 1 % a 3 % mensual, ese margen asegura que nunca caiga por debajo del 20 % ni sufra estrés químico por voltaje máximo.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Eye-level realistic camping and residential backup action photograph: portable LiFePO4 power station and foldable solar setup demonstrating a que porcentaje guardar estacion portatil meses sin usar almacenamiento 6 meses highlighting a que porcentaje guardar estacion portatil meses sin usar almacenamiento 6 meses, on a cedar picnic table next to camping mugs and camera batteries, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Almacenamiento Semestral)' (a que porcentaje guardar estacion portatil meses sin usar almacenamiento 6 meses) for guiadeenergiaportatil.com, featuring equipment in sleek titanium silver with carbon-gray texture, on a solid oak workbench in a tidy modern home space, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Almacenamiento Semestral)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Almacenamiento Semestral)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Cuidado electroquímico y BMS aplicado en almacenamiento semestral** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conservación de hasta 10 años y miles de ciclos útiles**)."
+      "text": "Si sabes desde hoy que tu estación portátil quedará guardada **6 meses seguidos** —por ejemplo, del final del verano hasta la próxima primavera—, el margen típico de **60–80 %** adquiere un matiz matemático importante. Una batería **LiFePO4** totalmente apagada pierde aproximadamente entre **1 % y 3 % mensual** por autodescarga química y consumo mínimo del **BMS**. En seis meses eso supone una caída acumulada de **6 % a 18 %**. Para entender cómo responde cada modelo de **EcoFlow**, **BLUETTI** o **Jackery** en este plazo, repasa también el [hub de baterías LiFePO4, ciclos y vida útil](/baterias-lifepo4-ciclos-y-vida-util/)."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Almacenamiento Semestral)"
-    },
-    {
-      "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Cuidado electroquímico y BMS aplicado en almacenamiento semestral**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conservación de hasta 10 años y miles de ciclos útiles",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Cálculo real de autodescarga en una pausa semestral de 6 meses"
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Almacenamiento Semestral)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Porcentaje inicial al guardar",
+        "Pérdida estimada en 6 meses",
+        "Nivel aproximado al despertar",
+        "Evaluación para celdas LiFePO4"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "80 %",
+          "-8 % a -18 %",
+          "62 % – 72 %",
+          "Seguro y con amplio margen ante imprevistos"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "60 %",
+          "-8 % a -18 %",
+          "42 % – 52 %",
+          "Punto dulce ideal: cero estrés químico y sin riesgo de 0 %"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "30 % (error común)",
+          "-8 % a -18 % (o más si hubo Wi-Fi)",
+          "12 % – 22 % o bloqueo BMS",
+          "Riesgoso: puede entrar en sobredescarga si se retrasa el chequeo"
         ]
-      ]
+      ],
+      "caption": "Proyección estimada de porcentaje tras 6 meses de almacenamiento total en reposo"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Almacenamiento Semestral)"
+      "text": "Protocolo semestral para guardar 6 meses sin deterioro"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Fija el punto de partida en 65–75 %",
+          "text": "Si la guardarás medio año sin tocarla, empezar en **65–75 %** te protege tanto del estrés de voltaje alto como de bajar del umbral crítico del **20 %**."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Cuidado electroquímico y BMS aplicado en almacenamiento semestral, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conservación de hasta 10 años y miles de ciclos útiles)."
+          "name": "Desconecta todo y confirma el apagado total",
+          "text": "Retira cables MC4, cargadores de pared y adaptadores 12V; asegúrate de que el inversor AC de **1800W** y el módulo Wi-Fi estén apagados."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Programa un recordatorio intermedio al mes 3",
+          "text": "Aunque **6 meses** es el límite superior tolerable sin recarga, encender la pantalla 10 segundos al tercer mes confirma que no hubo ningún consumo fantasma imprevisto."
+        },
+        {
+          "name": "Haz una carga de cortesía al despertar en el mes 6",
+          "text": "Al retomar la actividad, cárgala al **100 %** y úsala normalmente; si vas a usarla como respaldo doméstico, revisa nuestra guía de [almacenamiento como respaldo de emergencia en el hogar](/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-emergencia-hogar/)."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "type": "callout",
+      "variant": "tip",
+      "text": "El mayor peligro de un almacenamiento de **6 meses** no es la química **LiFePO4** en sí, sino guardar el equipo al **15–20 %** tras el último campamento con la idea de \"ya lo cargaré cuando vuelva\". Si el equipo cae al **0 %** real y pasa semanas en ese estado, el **BMS** puede bloquear la recarga por seguridad. Antes de recargar tras el invierno, consulta también [por qué las baterías LiFePO4 bloquean la carga bajo 0 °C en mantenimiento anual](/baterias-lifepo4-ciclos-y-vida-util/por-que-bateria-lifepo4-bloquea-carga-bajo-cero-grados-calibracion-anual/).",
+      "title": "Nunca guardes el equipo por debajo del 30 % por 6 meses"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "h2",
+      "text": "Diferencias entre marcas en el guardado semestral"
+    },
+    {
+      "type": "p",
+      "text": "Modelos como la **EcoFlow DELTA 2**, la **BLUETTI AC180** y la **Jackery Explorer 1000 v2** soportan perfectamente pausas de **6 meses** cuando se apagan de raíz entre **60 % y 75 %**. Si notas que al encenderla al sexto mes el porcentaje salta de golpe o parece impreciso, conviene aplicar el procedimiento de [almacenamiento y calibración anual](/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-calibracion-anual/) para reajustar el contador del **BMS** antes de tu próximo viaje."
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Explora la disponibilidad actual de estaciones LiFePO4 de 1 kWh en las tarjetas de Amazon de esta página o consulta al Asesor IA del sitio para planificar tu próximo equipo."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor A Qué Porcentaje (60–80 %) Debes Almacenar tu Estación Durante Meses (en Almacenamiento Semestral)?",
-      "a": "El parámetro clave de referencia es Conservación de hasta 10 años y miles de ciclos útiles, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Puedo dejar una estación LiFePO4 6 meses sin cargarla en absoluto?",
+      "a": "Si la guardas totalmente apagada al 65–75 %, lo normal es que al cabo de 6 meses siga entre el 50 % y el 65 %, aunque conviene hacer una rápida verificación visual al tercer mes por precaución."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Por qué 65–75 % es mejor que 80 % para un guardado de 6 meses?",
+      "a": "No necesariamente, pero es el límite donde el desgaste químico empieza a reducirse al mínimo. Empezar en 65–75 % te da un colchón amplio contra la autodescarga sin mantener el voltaje pico del 100 % durante medio año."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Qué hago si olvidé mi estación 6 meses y la encuentro en 0 %?",
+      "a": "Si cayó al 0 % pero el BMS aún responde, conéctala inmediatamente al cargador de pared AC a temperatura ambiente (15–25 °C). Algunas unidades tardan unos minutos en despertar la pantalla antes de iniciar la carga normal."
     }
   ],
   "related": [
-    "/baterias-lifepo4-ciclos-y-vida-util/",
-    "/baterias-lifepo4-ciclos-y-vida-util/como-funciona-el-sistema-bms-proteccion-cortocircuito-y-termica-jackery-v2-plus/",
-    "/baterias-lifepo4-ciclos-y-vida-util/como-funciona-el-sistema-bms-proteccion-cortocircuito-y-termica-ecoflow-delta-river/",
-    "/baterias-lifepo4-ciclos-y-vida-util/como-funciona-el-sistema-bms-proteccion-cortocircuito-y-termica-bluetti-ac-eb/"
+    "/baterias-lifepo4-ciclos-y-vida-util/por-que-bateria-lifepo4-bloquea-carga-bajo-cero-grados-calibracion-anual/",
+    "/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-emergencia-hogar/",
+    "/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-ecoflow-delta-river/",
+    "/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-calibracion-anual/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-almacenamiento-6-meses.webp"
 }

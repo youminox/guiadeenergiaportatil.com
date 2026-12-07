@@ -4,144 +4,137 @@
   "path": "/compatibilidad-solar-mppt-y-carga/perdida-de-carga-solar-en-cables-largos-como-elegir-calibre-estaciones-limite-50v-60v/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "perdida de carga solar en cables largos como elegir calibre estaciones limite 50v 60v",
   "title": "Cuánta Potencia Se Pierde en Cables Solares Largos (10 ft vs 30 ft) (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery))",
-  "seoTitle": "Cuánta Potencia Se Pierde en Cables Solares Largos (10 ft vs 30 ft) (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery)) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cuánta Potencia Se Pierde en Cables Solares Largos (10 ft vs 30 ft) (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery)): Análisis MPPT aplicado en estaciones de 50v–60v (delta 2 / ac180 / jackery). Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cuánta Potencia Se Pierde en Cables Solares Largos (10 ft vs 30 ft) (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery)): Análisis MPPT aplicado en estaciones de 50v–60v (delta 2 / ac180 / jackery) (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Cuánta Potencia Se Pierde en Cables Solares Largos (10 ft vs 30 ft) (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery)), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado en estaciones de 50v–60v (delta 2 / ac180 / jackery)). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Cuánta Potencia Se Pierde en Cables Solares Largos (10 ft vs 30 ft) (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery)) | guiadeenergiaportatil.com",
+  "metaDescription": "Pérdida solar en cables de 10 ft vs 30 ft para estaciones de 50V–60V (DELTA 2, AC180, Jackery): tablas por calibre AWG y trucos en serie.",
+  "excerpt": "Compara la pérdida real entre cables solares de 10 ft y 30 ft en estaciones de 50V–60V como DELTA 2, AC180 y Jackery 1000 v2 y elige el calibre AWG ideal.",
+  "quickAnswer": "En estaciones de **50V–60V** como **EcoFlow DELTA 2**, **BLUETTI AC180** o **Jackery 1000 v2**, un cable de **30 ft** en **12 AWG** pierde cerca de **5.8 %** con un panel de **18V**, pero si conectas dos paneles en serie a **38V**, la pérdida cae a **2.4 %**. Con calibre **10 AWG** bajarás por debajo del **1.7 %** incluso a plena carga.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "jackery-explorer-1000-v2",
-    "jackery-solarsaga-200w",
-    "cable-mc4-dc7909-dc8020"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Low-angle outdoor photograph looking across monocrystalline solar panels toward the station LCD: portable LiFePO4 power station and foldable solar setup demonstrating perdida de carga solar en cables largos como elegir calibre estaciones limite 50v 60v highlighting perdida de carga solar en cables largos como elegir calibre estaciones limite 50v 60v, inside a spacious SUV overland trunk next to a 12V compressor portable fridge, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Close-up ergonomic grip and control panel perspective in crisp daylight: realistic scene illustrating 'Cuánta Potencia Se Pierde en Cables Solares Largos (10 ft vs 30 ft) (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery))' (perdida de carga solar en cables largos como elegir calibre estaciones limite 50v 60v) for guiadeenergiaportatil.com, featuring equipment in deep navy blue with satin metallic trim, in a clean modern garage or studio corner with slate flooring, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cuánta Potencia Se Pierde en Cables Solares Largos (10 ft vs 30 ft) (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery))"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cuánta Potencia Se Pierde en Cables Solares Largos (10 ft vs 30 ft) (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery))** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado en estaciones de 50v–60v (delta 2 / ac180 / jackery)** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "Al pasar de una estación compacta a una de **1 kWh** con entrada MPPT de **50V–60V** como la **EcoFlow DELTA 2** (**60V / 15A**), la **BLUETTI AC180** (**60V / 10A**) o la **Jackery Explorer 1000 v2** (**60V / 10.5A** por puerto), el juego de los cables largos cambia por completo. Ahora dispones de margen de voltaje suficiente para reducir drásticamente las pérdidas en tiradas de **30 ft** sin gastar en cables excesivamente gruesos."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cuánta Potencia Se Pierde en Cables Solares Largos (10 ft vs 30 ft) (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery))"
+      "text": "La ventaja oculta de subir el voltaje frente a cables de 10 ft y 30 ft"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado en estaciones de 50v–60v (delta 2 / ac180 / jackery)**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Si conectas un solo panel de **200W** a **18V** (**11.1A**), un cable **12 AWG** de **30 ft** pierde alrededor de **11.7W** (un **5.8 %** de tu cosecha solar). En cambio, si conectas dos paneles de **100W** o **200W** en serie para trabajar cerca de **38V–40V**, puedes entregar **400W** usando casi los mismos **10A**. Con esa misma corriente, la pérdida absoluta en el cable sigue siendo de unos **9.5W** en **12 AWG**, pero sobre **400W** representa apenas el **2.4 %**. Puedes profundizar en estos límites en nuestro [hub de compatibilidad solar y MPPT](/compatibilidad-solar-mppt-y-carga/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cuánta Potencia Se Pierde en Cables Solares Largos (10 ft vs 30 ft) (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery))",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Configuración Solar",
+        "Voltaje / Corriente MPPT",
+        "Cable 12 AWG (30 ft)",
+        "Cable 10 AWG (30 ft)",
+        "Pérdida % con 10 AWG"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "1× 200W (18V nominal)",
+          "18V / 11.1A",
+          "11.7 W perdidos",
+          "7.4 W perdidos",
+          "3.7 %"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "2× 100W en Serie",
+          "36V / 5.5A",
+          "2.9 W perdidos",
+          "1.8 W perdidos",
+          "0.9 %"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "2× 200W en Serie (DELTA 2)",
+          "38V / 10.5A",
+          "10.5 W perdidos",
+          "6.6 W perdidos",
+          "1.7 %"
+        ],
+        [
+          "2× 200W en Paralelo (DELTA 2)",
+          "19V / 15A (clipeado)",
+          "21.4 W perdidos",
+          "13.5 W perdidos",
+          "4.7 %"
         ]
-      ]
+      ],
+      "caption": "Pérdida de potencia a 30 ft (60 ft ida y vuelta) en estaciones de 50V–60V según configuración"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cuánta Potencia Se Pierde en Cables Solares Largos (10 ft vs 30 ft) (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery))"
+      "text": "Serie vs paralelo al usar extensiones de 30 ft"
+    },
+    {
+      "type": "p",
+      "text": "En una **EcoFlow DELTA 2** (**500W** máx., **60V**), conectar dos paneles de **200W** en paralelo a **19V** dispara la corriente hasta el tope de **15A** del puerto **XT60i**, duplicando la caída de tensión en el cable de **30 ft** frente a una conexión en serie. Además, en paralelo pierdes potencia por recorte de amperaje si los paneles superan los **15A**, tema que cubrimos en [qué pasa al superar amperios vs voltios en estaciones de 150V](/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-estaciones-limite-150v/) y con [paneles de 350W–400W](/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-paneles-400w/)."
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "1. Verifica el Voc sumado en serie",
+          "text": "Suma el **Voc** de ambos paneles y confirma que quede al menos un **15 % por debajo de 60V** (máximo ~51V) para protegerte en mañanas frías."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado en estaciones de 50v–60v (delta 2 / ac180 / jackery), mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
+          "name": "2. Selecciona 10 AWG para 30 ft universales",
+          "text": "El calibre **10 AWG** soporta sin problemas **15A** en **30 ft** con menos de **2 %** de pérdida en configuraciones de **36V–42V**."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "3. Usa XT60i en EcoFlow y 8mm/DC8020 en Jackery",
+          "text": "Asegúrate de que el adaptador final hacia la estación tenga la misma sección de cobre (**12 AWG** o **10 AWG**) y el pin central correcto en **XT60i**."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Cuándo basta un cable de 10 ft y 12 AWG"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "p",
+      "text": "Si estacionas tu vehículo o colocas la **AC180** justo detrás de los paneles usando un tramo de **10 ft**, la resistencia total es tan baja (**0.032 Ω** en **12 AWG**) que incluso a **10A** solo pierdes **3.2W**. Guarda el cable grueso de **10 AWG** exclusivamente para cuando necesites esos **30 ft** de libertad para mantener la batería a la sombra dentro de la carpa o la furgoneta. Si quieres entender el rendimiento real antes de las pérdidas del cable, revisa [por qué un panel de 200W entrega entre 140W y 170W reales en estaciones de 50V–60V](/compatibilidad-solar-mppt-y-carga/por-que-un-panel-de-200w-entrega-140w-a-165w-reales-estaciones-limite-50v-60v/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "En estaciones con límite de **60V** como **DELTA 2**, **AC180** o **Explorer 1000 v2**, la conexión en serie de paneles portátiles de **18V–20V** es el truco más efectivo: duplica el voltaje, mantiene bajos los amperios y reduce el porcentaje de pérdida en el cable a la mitad.",
+      "title": "Regla de oro en estaciones de 50V–60V"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Explora las extensiones solares **10 AWG** y adaptadores **MC4** compatibles en las tarjetas de Amazon de esta página, o utiliza el Asesor IA del portal para validar el voltaje **Voc** exacto de tu arreglo en serie."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cuánta Potencia Se Pierde en Cables Solares Largos (10 ft vs 30 ft) (en Estaciones de 50V–60V (DELTA 2 / AC180 / Jackery))?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Cuántos vatios se pierden en un cable de 30 ft conectado a una DELTA 2 o AC180?",
+      "a": "Con un cable 10 AWG de 30 ft y dos paneles en serie (~38V, 10.5A), la pérdida se reduce a unos 6.6W (1.7 %). Si usas un solo panel de 200W a 18V y 11A con 12 AWG, perderás cerca de 11.7W (5.8 %)."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Conviene conectar dos paneles en serie si necesito usar una extensión de 30 ft?",
+      "a": "Sí, siempre que los cables sean de 10 AWG y la suma de los voltajes de circuito abierto (Voc) no supere los 60V de límite de la estación (idealmente por debajo de 51V–52V para tener margen en clima frío)."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Es suficiente el calibre 12 AWG si solo uso un cable de 10 ft?",
+      "a": "Sí. Si conectas un solo panel de 100W a 200W a solo 10 ft de distancia, un cable 12 AWG pierde menos de 4W, por lo que no necesitas cargar con el peso extra del cable 10 AWG."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-verano-y-calor/",
-    "/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-camper-y-techo/",
-    "/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-balcon-departamento/"
+    "/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-estaciones-limite-150v/",
+    "/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-paneles-400w/",
+    "/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-camper-y-techo/",
+    "/compatibilidad-solar-mppt-y-carga/por-que-un-panel-de-200w-entrega-140w-a-165w-reales-estaciones-limite-50v-60v/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/perdida-de-carga-solar-en-cables-largos-como-elegir-calibre-estaciones-limite-50v-60v.webp"
 }

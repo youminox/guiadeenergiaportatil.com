@@ -4,144 +4,126 @@
   "path": "/compatibilidad-solar-mppt-y-carga/carga-simultanea-pass-through-solar-mientras-usas-la-estacion-camper-y-techo/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "carga simultanea pass through solar mientras usas la estacion camper y techo",
   "title": "Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (en Instalación Fija de Camper)",
-  "seoTitle": "Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (en Instalación Fija de Camper) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (en Instalación Fija de Camper): Análisis MPPT aplicado en instalación fija de camper. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (en Instalación Fija de Camper): Análisis MPPT aplicado en instalación fija de camper (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (en Instalación Fija de Camper), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado en instalación fija de camper). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (en Instalación Fija de Camper) | guiadeenergiaportatil.com",
+  "metaDescription": "Pass-through solar en camper y techo fijo: cómo evitar la degradación al 100 %, ventilar la estación en muebles y elegir paneles rígidos seguros.",
+  "excerpt": "Cómo usar pass-through solar 24/7 en una camper sin degradar la batería: evita el 100 % permanente, ventila el mueble y coloca un interruptor DC de corte.",
+  "quickAnswer": "El pass-through solar continuo en una camper no daña la batería si evitas encajonar la estación sin ventilación y configuras un límite de carga del 85 %–90 % para no mantener las celdas al 100 % bajo calor. Instala además un interruptor DC de corte entre el techo y el puerto solar.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-220w-bifacial-solar",
-    "ecoflow-delta-2",
-    "cable-solar-mc4-xt60i"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Overhead flat-lay knolling composition showcasing power station, foldable panel and MC4/XT60i cables (35mm lens): portable LiFePO4 power station and foldable solar setup demonstrating carga simultanea pass through solar mientras usas la estacion camper y techo highlighting carga simultanea pass through solar mientras usas la estacion camper y techo, at a pine forest campsite beside an open dome tent, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (en Instalación Fija de Camper)' (carga simultanea pass through solar mientras usas la estacion camper y techo) for guiadeenergiaportatil.com, featuring equipment in terracotta copper accent with matte slate body, in a bright family home interior with clean architectural lines, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (en Instalación Fija de Camper)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (en Instalación Fija de Camper)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado en instalación fija de camper** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "En una **instalación fija de camper o van**, la estación portátil —como una **EcoFlow DELTA 2**, **DELTA 3 Plus** o **BLUETTI AC180**— deja de ser un equipo de emergencia para convertirse en el corazón eléctrico del vehículo. Los paneles rígidos del techo permanecen conectados las 24 horas al puerto solar mientras alimentas la nevera 12V, luces LED, bomba de agua y router o antena satelital. Este régimen de **pass-through continuo** funciona excelente, siempre que evites dos errores clásicos de camperización."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (en Instalación Fija de Camper)"
+      "text": "El problema del 100 % permanente y la ventilación en muebles cerrados"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado en instalación fija de camper**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
+      "text": "El primer error en campers es dejar que los paneles del techo mantengan la batería al **100 % de carga** día tras día mientras el vehículo está estacionado con poco consumo. Aunque las celdas **LiFePO4** soportan **3,000 a 4,000 ciclos**, permanecer semanas enteras al 100 % en un vehículo que alcanza altas temperaturas internas acelera la degradación calendárica. El segundo error es encajonar la estación dentro de un arcón o mueble sin extracción de aire: durante el **pass-through** con **400W** solares entrando y el compresor de la nevera funcionando, el aire caliente recircula y eleva la temperatura del equipo. Puedes revisar la teoría base en nuestro [hub de compatibilidad solar MPPT y carga](/compatibilidad-solar-mppt-y-carga/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Modo de uso en camper",
+        "Cargas típicas 24/7",
+        "Ajuste recomendado en app",
+        "Ventilación requerida"
+      ],
+      "rows": [
+        [
+          "Viaje activo diario",
+          "Nevera 12V + luces + USB-C",
+          "Límite de carga 90 %",
+          "Rejillas libres (mín. 15 cm)"
+        ],
+        [
+          "Teletrabajo en ruta",
+          "Nevera + laptop + router/antena",
+          "Límite 90 %; apagar AC si no se usa",
+          "Extracción activa en gabinete"
+        ],
+        [
+          "Camper estacionada sin uso",
+          "Cargas apagadas",
+          "Desconectar panel o fijar SoC en 60 %",
+          "Ambiente seco y sombreado"
+        ]
+      ],
+      "caption": "Escenarios típicos de pass-through fijo en techo de camper con 300W–400W solares"
+    },
+    {
+      "type": "h2",
+      "text": "Cuidados eléctricos al conectar paneles rígidos de techo al puerto MPPT"
+    },
+    {
+      "type": "p",
+      "text": "Muchos paneles rígidos diseñados para techos de furgonetas tienen voltajes en circuito abierto (**Voc**) de **22V a 45V**. Si instalas dos en serie sobre una estación con tope de **60V**, puedes quemar o bloquear el puerto solar en mañanas frías. Además, si planeas combinar el techo solar con la carga del alternador o de camping, conviene entender cómo interactúan ambas fuentes en [carga dual con paneles de 100W](/compatibilidad-solar-mppt-y-carga/cargar-estacion-por-solar-y-corriente-ac-al-mismo-tiempo-paneles-100w/) o revisar los límites en [estaciones de 28V](/compatibilidad-solar-mppt-y-carga/cargar-estacion-por-solar-y-corriente-ac-al-mismo-tiempo-estaciones-limite-28v/) y en [balcón de departamento](/compatibilidad-solar-mppt-y-carga/cargar-estacion-por-solar-y-corriente-ac-al-mismo-tiempo-balcon-departamento/)."
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "Instala un interruptor bipolar DC (breaker) accesible entre los paneles del techo y la estación portátil: te permitirá cortar la entrada solar al instante cuando estaciones la camper bajo techo o quieras almacenar la batería al 60 %.",
+      "title": "Corte rápido obligatorio en instalaciones fijas"
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
-    },
-    {
-      "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (en Instalación Fija de Camper)",
-      "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
-      ],
-      "rows": [
-        [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
-        ],
-        [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
-        ],
-        [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (en Instalación Fija de Camper)"
+      "text": "Configuración paso a paso para proteger tu estación en una camper"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Respeta el espacio de respiración lateral",
+          "text": "Deja al menos 15 cm libres en las entradas y salidas de aire de la estación; si va en un cajón, instala un ventilador de extracción de 12V."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado en instalación fija de camper, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
+          "name": "Fija el techo de carga entre 85 % y 90 %",
+          "text": "Evita la flotación constante al 100 % durante viajes largos y realiza una carga completa al 100 % solo una vez al mes para calibrar el BMS."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Usa el bloque de fusibles 12V sin exceder el puerto",
+          "text": "Verifica si la salida 12V de tu estación soporta 10A (120W) o 30A (como el puerto Anderson de algunas unidades) antes de cablear la nevera y la bomba juntas."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "p",
+      "text": "Con un interruptor DC de corte, buena ventilación en el mueble y un límite de carga al **90 %**, el **pass-through** desde el techo de tu camper ofrece años de autonomía fiable."
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Consulta la disponibilidad actual de estaciones portátiles de 1 kWh, conectores solares de techo y cables XT60 en las tarjetas de Amazon integradas, o pídele al Asesor IA que revise la compatibilidad de tus paneles rígidos."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Carga Simultánea (Pass-Through): ¿Daña la Batería Cargar por Sol Mientras Descargas? (en Instalación Fija de Camper)?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Puedo dejar los paneles del techo de mi camper conectados todo el año en pass-through?",
+      "a": "Sí, siempre que configures un límite de carga máxima (85 %–90 %) en la aplicación y garantices ventilación adecuada alrededor de la estación para que no acumule calor en el mueble."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Qué hago con el pass-through si no voy a usar la camper durante un mes?",
+      "a": "Si la camper estará estacionada semanas sin uso, es mejor apagar el interruptor solar y dejar la batería alrededor del 50 %–60 % de carga en lugar de mantenerla al 100 %."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Puedo cargar por el techo solar y por el alternador de la camper al mismo tiempo?",
+      "a": "No es recomendable si el alternador o el cargador superan el amperaje del puerto DC sin regulación. Lo ideal es usar un cargador DC-DC dedicado o alternar las entradas según la especificación de tu estación."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/como-combinar-paneles-de-distinta-potencia-o-marca-sin-perdidas-paneles-200w/",
-    "/compatibilidad-solar-mppt-y-carga/como-combinar-paneles-de-distinta-potencia-o-marca-sin-perdidas-paneles-400w/",
-    "/compatibilidad-solar-mppt-y-carga/como-combinar-paneles-de-distinta-potencia-o-marca-sin-perdidas-invierno-y-nubes/"
+    "/compatibilidad-solar-mppt-y-carga/cargar-estacion-por-solar-y-corriente-ac-al-mismo-tiempo-estaciones-limite-28v/",
+    "/compatibilidad-solar-mppt-y-carga/cargar-estacion-por-solar-y-corriente-ac-al-mismo-tiempo-paneles-100w/",
+    "/compatibilidad-solar-mppt-y-carga/cargar-estacion-por-solar-y-corriente-ac-al-mismo-tiempo-invierno-y-nubes/",
+    "/compatibilidad-solar-mppt-y-carga/cargar-estacion-por-solar-y-corriente-ac-al-mismo-tiempo-balcon-departamento/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/carga-simultanea-pass-through-solar-mientras-usas-la-estacion-camper-y-techo.webp"
 }

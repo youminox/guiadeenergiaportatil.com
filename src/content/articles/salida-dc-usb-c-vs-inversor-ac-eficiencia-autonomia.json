@@ -3,145 +3,131 @@
   "pillar": "conectores-cables-inversores-y-voltaje",
   "path": "/conectores-cables-inversores-y-voltaje/salida-dc-usb-c-vs-inversor-ac-eficiencia-autonomia/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "salida dc usb c vs inversor ac eficiencia autonomia",
   "title": "Salida DC / USB-C PD vs Inversor AC 120V: Por Qué la Diferencia Te Da Más Horas",
-  "seoTitle": "Salida DC / USB-C PD vs Inversor AC 120V: Por Qué la Diferencia Te Da Más Horas | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Salida DC / USB-C PD vs Inversor AC 120V: Por Qué la Diferencia Te Da Más Horas: Eficiencia de conversión directa DC (~91 %) frente a inversor sinusoidal puro AC (~85 % + 8–16W en vacío). Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Salida DC / USB-C PD vs Inversor AC 120V: Por Qué la Diferencia Te Da Más Horas: Eficiencia de conversión directa DC (~91 %) frente a inversor sinusoidal puro AC (~85 % + 8–16W en vacío) (+15 % a +30 % de autonomía real en cargas pequeñas).",
-  "quickAnswer": "Respecto a Salida DC / USB-C PD vs Inversor AC 120V: Por Qué la Diferencia Te Da Más Horas, la clave práctica es +15 % a +30 % de autonomía real en cargas pequeñas (Eficiencia de conversión directa DC (~91 %) frente a inversor sinusoidal puro AC (~85 % + 8–16W en vacío)). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Salida DC / USB-C PD vs Inversor AC 120V: Por Qué la Diferencia Te Da Más Horas | guiadeenergiaportatil.com",
+  "metaDescription": "Salida DC y USB-C PD vs inversor AC 120V: descubre por qué apagar el inversor duplica la autonomía real en estaciones EcoFlow, Jackery y BLUETTI.",
+  "excerpt": "Descubre por qué usar las salidas USB-C PD y 12V DC en lugar del inversor AC 120V puede duplicar las horas de autonomía de tu router, laptop y nevera portátil.",
+  "quickAnswer": "Usar las salidas **DC 12V** y **USB-C PD** en lugar del inversor **AC 120V** evita entre **15W y 30W** de autoconsumo continuo y elimina la doble pérdida de conversión. En una estación de **1 kWh**, esto extiende la autonomía de un router de **~25 h** a **~50+ h** y duplica las horas de una nevera portátil **12V**.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "cable-solar-mc4-xt60i",
-    "cable-mc4-dc7909-dc8020",
-    "ecoflow-delta-2"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Low-angle outdoor photograph looking across monocrystalline solar panels toward the station LCD: portable LiFePO4 power station and foldable solar setup demonstrating salida dc usb c vs inversor ac eficiencia autonomia highlighting salida dc usb c vs inversor ac eficiencia autonomia, on a neat workshop bench beside a digital wattmeter and 10AWG MC4 cables, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Salida DC / USB-C PD vs Inversor AC 120V: Por Qué la Diferencia Te Da Más Horas' (salida dc usb c vs inversor ac eficiencia autonomia) for guiadeenergiaportatil.com, featuring equipment in matte charcoal black with brushed aluminum accents, on a light terrazzo surface in a contemporary living space, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Salida DC / USB-C PD vs Inversor AC 120V: Por Qué la Diferencia Te Da Más Horas"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Salida DC / USB-C PD vs Inversor AC 120V: Por Qué la Diferencia Te Da Más Horas** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Eficiencia de conversión directa DC (~91 %) frente a inversor sinusoidal puro AC (~85 % + 8–16W en vacío)** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**+15 % a +30 % de autonomía real en cargas pequeñas**)."
+      "text": "Conectar el cargador de pared de tu laptop o el enchufe tradicional de una refrigeradora portátil **12V** a la toma **AC de 120V** de tu estación de energía es cómodo, pero es la forma más rápida de agotar la batería sin darte cuenta. Al encender el inversor AC en modelos como la **EcoFlow DELTA 2**, **Jackery Explorer 1000 v2** o **BLUETTI AC180**, activas un circuito de alta potencia que consume energía constante incluso antes de enchufar nada."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Salida DC / USB-C PD vs Inversor AC 120V: Por Qué la Diferencia Te Da Más Horas"
+      "text": "El doble impuesto del inversor AC: consumo en vacío y doble conversión"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Eficiencia de conversión directa DC (~91 %) frente a inversor sinusoidal puro AC (~85 % + 8–16W en vacío)**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: +15 % a +30 % de autonomía real en cargas pequeñas",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Un inversor de **1500W–1800W** tiene un consumo en vacío (*tare loss*) de entre **15W y 30W** continuos solo por mantener la onda senoidal pura activa, además de una pérdida de conversión DC-a-AC del **10 % al 15 %**. Si conectas un router **Wi-Fi** de **12W** por el enchufe **AC**, la estación termina drenando cerca de **35W–40W** reales de la batería **LiFePO4**. En cambio, alimentando dispositivos por **USB-C PD** o salida **12V DC**, la eficiencia sube al **90–95 %** con un autoconsumo inferior a **2W**. Revisa las bases de conectividad en nuestro [hub de conectores, cables, inversores y voltaje](/conectores-cables-inversores-y-voltaje/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Salida DC / USB-C PD vs Inversor AC 120V: Por Qué la Diferencia Te Da Más Horas",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Dispositivo / Carga Real",
+        "Consumo Total en Salida AC 120V",
+        "Autonomía en AC 120V",
+        "Consumo Total en DC / USB-C PD",
+        "Autonomía en DC / USB-C PD"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Router Wi-Fi (12W)",
+          "~36 W (incl. inversor)",
+          "~25 horas",
+          "~14 W (regulador DC)",
+          "~50–65 horas"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Laptop (45W promedio)",
+          "~72 W (inversor + ladrillo)",
+          "~12 horas",
+          "~49 W (USB-C PD 100W)",
+          "~18 horas"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Nevera 12V (40W compresor cíclico)",
+          "~48 W promedio continuo",
+          "~19 horas",
+          "~18 W promedio neto",
+          "~46 horas"
         ]
-      ]
+      ],
+      "caption": "Autonomía real estimada en una estación de 1024Wh (ej. EcoFlow DELTA 2 / DELTA 3 Plus) según salida usada"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Salida DC / USB-C PD vs Inversor AC 120V: Por Qué la Diferencia Te Da Más Horas"
+      "text": "Cómo aprovechar USB-C PD 100W y la toma DC 12V en tu estación portátil"
+    },
+    {
+      "type": "p",
+      "text": "Casi todas las estaciones modernas —desde la **EcoFlow DELTA 3 Plus** y **Anker SOLIX C1000** hasta la **Jackery Explorer 1000 v2**— integran puertos **USB-C PD de 100W** y tomas de mechero **12V / 10A** reguladas. Usar un cable **USB-C a USB-C de 100W** directo a tu laptop elimina por completo el ladrillo cargador **AC**, duplicando las recargas disponibles en viajes o cortes de luz. Si además usas cables de calidad para carga solar previa, recuerda revisar la [diferencia entre conector XT60 y XT60i en EcoFlow](/conectores-cables-inversores-y-voltaje/diferencia-fisica-y-electrica-entre-xt60-y-xt60i-ecoflow/)."
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "1. Cambia laptops y tablets a USB-C PD 100W",
+          "text": "Usa un cable **USB-C con chip E-Marker de 100W** conectado directamente al puerto **USB-C PD** de la estación y apaga el botón **AC**."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Eficiencia de conversión directa DC (~91 %) frente a inversor sinusoidal puro AC (~85 % + 8–16W en vacío), mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (+15 % a +30 % de autonomía real en cargas pequeñas)."
+          "name": "2. Conecta tu nevera portátil por cable 12V DC directo",
+          "text": "Utiliza el cable de mechero **12V** incluido con la refrigeradora; evita el adaptador de pared **AC** en campamentos o cortes prolongados."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "3. Adapta tu router Wi-Fi con cable USB-C a DC 12V (trigger PD)",
+          "text": "Un simple cable adaptador **USB-C PD a 12V DC5521** te permite alimentar el router de casa con el inversor **AC** apagado durante más de dos días seguidos."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Cuándo sigue siendo imprescindible encender el inversor AC 120V"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "p",
+      "text": "El inversor **AC** de **1500W–2000W** sigue siendo insustituible para electrodomésticos de alto consumo como cafeteras, microondas, secadores, herramientas o equipos médicos **CPAP** con humidificador térmico (si no tienes adaptador DC específico). También recuerda que si alimentas cargas sensibles en casa por **AC**, conviene conocer [qué es el neutro flotante y cómo solucionarlo en Jackery](/conectores-cables-inversores-y-voltaje/que-es-el-neutro-flotante-y-cuando-necesitas-grounding-plug-jackery/) o [al usar paneles solares conectados](/conectores-cables-inversores-y-voltaje/que-es-el-neutro-flotante-y-cuando-necesitas-grounding-plug-paneles-solares/)."
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Apaga siempre el botón físico de salida **AC** cuando no lo estés usando: dejarlo encendido por descuido durante una noche vacía entre un **15 % y un 25 %** de una batería de **1 kWh** aunque no haya nada conectado.",
+      "title": "El botón AC encendido consume batería en silencio"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Explora los cables **USB-C PD de 100W**, adaptadores **trigger 12V** para router y estaciones **DELTA 2**, **Jackery 1000 v2** o **BLUETTI AC180** disponibles en las tarjetas de Amazon de esta página, o consulta al Asesor IA para calcular tus horas reales en DC."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Salida DC / USB-C PD vs Inversor AC 120V: Por Qué la Diferencia Te Da Más Horas?",
-      "a": "El parámetro clave de referencia es +15 % a +30 % de autonomía real en cargas pequeñas, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Por qué el inversor AC gasta tanta batería con un router o laptop?",
+      "a": "Porque el inversor AC de 120V consume entre 15W y 30W constantes solo por estar encendido, además de perder un 10–15 % en la conversión. Para cargas pequeñas como un router, ese autoconsumo supera al consumo del propio aparato."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Puedo conectar mi router Wi-Fi sin usar el enchufe AC 120V?",
+      "a": "Sí. Con un cable adaptador USB-C PD a 12V DC (con conector DC5521) puedes alimentar la mayoría de routers de fibra óptica directamente con el inversor AC apagado, duplicando las horas de respaldo."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Conviene usar la toma 12V DC para una refrigeradora portátil?",
+      "a": "Es altamente recomendable. El cable directo de 12V a la toma de mechero de la estación evita la doble conversión y permite que el compresor cíclico no sufra el consumo en vacío del inversor mientras está en reposo."
     }
   ],
   "related": [
-    "/conectores-cables-inversores-y-voltaje/",
-    "/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-nevera-portatil-12v/",
-    "/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-router-y-laptop/",
-    "/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-carga-vehiculo/"
+    "/conectores-cables-inversores-y-voltaje/que-es-el-neutro-flotante-y-cuando-necesitas-grounding-plug-jackery/",
+    "/conectores-cables-inversores-y-voltaje/que-es-el-neutro-flotante-y-cuando-necesitas-grounding-plug-paneles-solares/",
+    "/conectores-cables-inversores-y-voltaje/que-es-el-neutro-flotante-y-cuando-necesitas-grounding-plug-carga-vehiculo/",
+    "/conectores-cables-inversores-y-voltaje/diferencia-fisica-y-electrica-entre-xt60-y-xt60i-ecoflow/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/salida-dc-usb-c-vs-inversor-ac-eficiencia-autonomia.webp"
 }

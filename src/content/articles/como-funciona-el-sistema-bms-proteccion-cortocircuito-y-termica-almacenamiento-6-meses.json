@@ -4,144 +4,118 @@
   "path": "/baterias-lifepo4-ciclos-y-vida-util/como-funciona-el-sistema-bms-proteccion-cortocircuito-y-termica-almacenamiento-6-meses/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como funciona el sistema bms proteccion cortocircuito y termica almacenamiento 6 meses",
   "title": "Cómo Actúa el Sistema BMS Frente a Sobrecargas, Cortos y Temperatura (en Almacenamiento Semestral)",
-  "seoTitle": "Cómo Actúa el Sistema BMS Frente a Sobrecargas, Cortos y Temperatura (en Almacenamiento Semestral) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cómo Actúa el Sistema BMS Frente a Sobrecargas, Cortos y Temperatura (en Almacenamiento Semestral): Cuidado electroquímico y BMS aplicado en almacenamiento semestral. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cómo Actúa el Sistema BMS Frente a Sobrecargas, Cortos y Temperatura (en Almacenamiento Semestral): Cuidado electroquímico y BMS aplicado en almacenamiento semestral (Conservación de hasta 10 años y miles de ciclos útiles).",
-  "quickAnswer": "Respecto a Cómo Actúa el Sistema BMS Frente a Sobrecargas, Cortos y Temperatura (en Almacenamiento Semestral), la clave práctica es Conservación de hasta 10 años y miles de ciclos útiles (Cuidado electroquímico y BMS aplicado en almacenamiento semestral). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Cómo Actúa el Sistema BMS Frente a Sobrecargas, Cortos y Temperatura (en Almacenamiento Semestral) | guiadeenergiaportatil.com",
+  "metaDescription": "Aprende cómo actúa el BMS durante 6 meses de almacenamiento: protección contra descarga profunda, reposo eléctrico, temperatura y reactivación segura en…",
+  "excerpt": "Descubre qué hace el BMS durante 6 meses de almacenamiento: modo deep sleep, corte por bajo voltaje, deriva del porcentaje SoC y cómo despertar la batería sin dañarla.",
+  "quickAnswer": "Durante 6 meses de almacenamiento, el BMS entra en modo deep sleep para minimizar su consumo propio y corta las salidas si alguna celda LiFePO4 se acerca al umbral crítico (<2.5V). Al reactivarla, verifica la temperatura (>0 °C) antes de permitir la recarga y recalibra el porcentaje SoC al alcanzar el 100 %.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Over-the-shoulder lifestyle photograph connecting a portable fridge or Wi-Fi router: portable LiFePO4 power station and foldable solar setup demonstrating como funciona el sistema bms proteccion cortocircuito y termica almacenamiento 6 meses highlighting como funciona el sistema bms proteccion cortocircuito y termica almacenamiento 6 meses, on a cedar picnic table next to camping mugs and camera batteries, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Cómo Actúa el Sistema BMS Frente a Sobrecargas, Cortos y Temperatura (en Almacenamiento Semestral)' (como funciona el sistema bms proteccion cortocircuito y termica almacenamiento 6 meses) for guiadeenergiaportatil.com, featuring equipment in terracotta copper accent with matte slate body, on a clean stone countertop with neatly arranged accessories, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Actúa el Sistema BMS Frente a Sobrecargas, Cortos y Temperatura (en Almacenamiento Semestral)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cómo Actúa el Sistema BMS Frente a Sobrecargas, Cortos y Temperatura (en Almacenamiento Semestral)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Cuidado electroquímico y BMS aplicado en almacenamiento semestral** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conservación de hasta 10 años y miles de ciclos útiles**)."
+      "text": "Guardaste tu estación portátil hace seis meses tras el último viaje de camping y, al sacarla del trastero antes de un apagón, temes que la batería se haya degradado o bloqueado. Durante medio año de inactividad, el **BMS (Battery Management System)** no está desconectado del mundo: ejecuta rutinas silenciosas de reposo profundo, vigila que ninguna celda **LiFePO4** caiga por debajo del voltaje crítico y prepara el paquete para aceptar carga segura al despertar. Revisa todos los fundamentos de cuidado en nuestro [hub de baterías LiFePO4, ciclos y vida útil](/baterias-lifepo4-ciclos-y-vida-util/)."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cómo Actúa el Sistema BMS Frente a Sobrecargas, Cortos y Temperatura (en Almacenamiento Semestral)"
+      "text": "Protección contra sobredescarga y consumo parásito durante 6 meses guardada"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Cuidado electroquímico y BMS aplicado en almacenamiento semestral**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conservación de hasta 10 años y miles de ciclos útiles",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "El mayor enemigo de una estación almacenada durante **6 meses** no es un cortocircuito externo, sino la descarga profunda por debajo de **2.5V por celda**, que provoca disolución del colector de cobre y pérdida irreversible de capacidad. Para impedirlo, cuando apagas por completo una **EcoFlow DELTA 2**, una **Jackery Explorer 1000 v2** o una **BLUETTI AC180**, el BMS entra en modo de sueño profundo (*deep sleep*), reduciendo su consumo propio a microamperios. Si la dejaste encendida por descuido, al bajar del umbral de seguridad el BMS abre los **MOSFET** de descarga y corta cualquier salida antes de que el paquete muera. Si quieres saber cómo recuperarla con precisión después, consulta nuestra guía de [mantenimiento y calibración anual](/baterias-lifepo4-ciclos-y-vida-util/como-funciona-el-sistema-bms-proteccion-cortocircuito-y-termica-calibracion-anual/) y cómo actúa si permanece como [respaldo de emergencia en el hogar](/baterias-lifepo4-ciclos-y-vida-util/como-funciona-el-sistema-bms-proteccion-cortocircuito-y-termica-emergencia-hogar/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cómo Actúa el Sistema BMS Frente a Sobrecargas, Cortos y Temperatura (en Almacenamiento Semestral)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Estado de carga al guardar",
+        "Consumo y vigilancia del BMS tras 6 meses",
+        "Riesgo de bloqueo o deriva de lectura"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "50 % – 60 % (recomendado)",
+          "Reposo profundo estable; pérdida ~5 %–12 % semestral",
+          "Nulo; despierta y acepta carga AC o solar al instante"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "100 % (carga completa)",
+          "Estabilidad química menor a largo plazo en calor",
+          "Bajo en frío, pero acelera el envejecimiento calendario en verano"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "<10 % (casi vacía)",
+          "Puede cruzar el corte por bajo voltaje en pocas semanas",
+          "Alto; el BMS bloquea salidas y exige carga lenta de recuperación"
         ]
-      ]
+      ],
+      "caption": "Comportamiento del BMS durante 6 meses de almacenamiento según nivel inicial"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cómo Actúa el Sistema BMS Frente a Sobrecargas, Cortos y Temperatura (en Almacenamiento Semestral)"
+      "text": "Reactivación segura, temperatura de trastero y lectura de porcentaje tras 6 meses"
+    },
+    {
+      "type": "p",
+      "text": "Las celdas **LiFePO4** tienen una curva de voltaje muy plana entre el **20 % y el 80 %**, por lo que tras seis meses de reposo el contador de culombios del BMS puede mostrar un porcentaje ligeramente impreciso (por ejemplo marcar **55 %** cuando quedan **42 %** reales). Al enchufarla de nuevo, los sensores **NTC** verifican primero que la temperatura del garaje o trastero esté por encima de **0 °C**; si el ambiente es frío, el BMS bloquea la recarga hasta que la unidad se aclimate en casa. Para evitar estrés innecesario al despertar, es útil revisar cómo influye la [carga rápida en almacenamiento semestral](/baterias-lifepo4-ciclos-y-vida-util/efecto-carga-rapida-ac-50-minutos-sobre-degradacion-celdas-calibracion-anual/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Nunca guardes la estación al 0 % después de un viaje; recárgala al 50 %–60 % antes de meterla en su caja",
+      "title": "Regla crítica antes del almacenamiento semestral"
+    },
+    {
+      "type": "h2",
+      "text": "Protocolo paso a paso para guardar y despertar tu estación cada 6 meses"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Ajusta el nivel al 50 %–60 %",
+          "text": "Deja la batería en la zona media de voltaje para minimizar la degradación química durante los meses sin uso."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Cuidado electroquímico y BMS aplicado en almacenamiento semestral, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conservación de hasta 10 años y miles de ciclos útiles)."
+          "name": "Apagado completo de hardware",
+          "text": "Mantén pulsado el botón de encendido principal hasta que la pantalla se apague por completo; no basta con apagar solo el botón AC."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Despertar con carga moderada y ciclo completo",
+          "text": "Al cumplir 6 meses, aclimata la unidad a temperatura ambiente, cárgala al **100 %** y descárgala parcialmente antes de volver a dejarla al **60 %** si seguirá guardada."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
-    },
-    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Buscas una estación LiFePO4 pensada para pasar meses lista sin perder fiabilidad? Consulta al Asesor IA del sitio o verifica disponibilidad actual en las tarjetas de Amazon integradas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cómo Actúa el Sistema BMS Frente a Sobrecargas, Cortos y Temperatura (en Almacenamiento Semestral)?",
-      "a": "El parámetro clave de referencia es Conservación de hasta 10 años y miles de ciclos útiles, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Qué hago si mi estación no enciende después de 6 meses guardada?",
+      "a": "Lo más probable es que el BMS haya entrado en protección por bajo voltaje para salvar las celdas de una sobredescarga irreversible. Conecta el cargador AC original en una habitación templada (20 °C) y déjala conectada 30–60 minutos para ver si inicia la precarga lenta de recuperación."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Se desgasta el BMS por estar 6 meses sin recibir corriente?",
+      "a": "No. Al estar guardada a temperatura ambiente estable, los sensores térmicos no tienen carga que disipar y el apagado completo deja el circuito en reposo profundo, protegiendo las celdas sin desgaste significativo."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Cada cuánto tiempo debo revisar una estación LiFePO4 guardada?",
+      "a": "Aproximadamente cada 3 a 6 meses conviene encenderla, comprobar el porcentaje real, recargarla hasta el 100 % para que el BMS recalibre su lectura y volver a dejarla alrededor del 60 % si no la vas a usar de inmediato."
     }
   ],
   "related": [
-    "/baterias-lifepo4-ciclos-y-vida-util/",
-    "/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-jackery-v2-plus/",
-    "/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-ecoflow-delta-river/",
-    "/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-bluetti-ac-eb/"
+    "/baterias-lifepo4-ciclos-y-vida-util/efecto-carga-rapida-ac-50-minutos-sobre-degradacion-celdas-calibracion-anual/",
+    "/baterias-lifepo4-ciclos-y-vida-util/como-funciona-el-sistema-bms-proteccion-cortocircuito-y-termica-emergencia-hogar/",
+    "/baterias-lifepo4-ciclos-y-vida-util/como-funciona-el-sistema-bms-proteccion-cortocircuito-y-termica-ecoflow-delta-river/",
+    "/baterias-lifepo4-ciclos-y-vida-util/como-funciona-el-sistema-bms-proteccion-cortocircuito-y-termica-calibracion-anual/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-funciona-el-sistema-bms-proteccion-cortocircuito-y-termica-almacenamiento-6-meses.webp"
 }

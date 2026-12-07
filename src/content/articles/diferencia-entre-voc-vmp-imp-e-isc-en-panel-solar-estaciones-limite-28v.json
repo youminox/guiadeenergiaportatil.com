@@ -4,144 +4,132 @@
   "path": "/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-estaciones-limite-28v/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "diferencia entre voc vmp imp e isc en panel solar estaciones limite 28v",
   "title": "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de Límite 28V (EB3A / Anker C300))",
-  "seoTitle": "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de Límite 28V (EB3A / Anker C300)) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de Límite 28V (EB3A / Anker C300)): Análisis MPPT aplicado en estaciones de límite 28v (eb3a / anker c300). Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de Límite 28V (EB3A / Anker C300)): Análisis MPPT aplicado en estaciones de límite 28v (eb3a / anker c300) (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de Límite 28V (EB3A / Anker C300)), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado en estaciones de límite 28v (eb3a / anker c300)). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de Límite 28V (EB3A / Anker C300)) | guiadeenergiaportatil.com",
+  "metaDescription": "Qué significan Voc, Vmp, Imp e Isc en tu panel solar y cómo evitar daños por sobretensión en estaciones portátiles con límite de 28V como EB3A o C300.",
+  "excerpt": "Aprende a leer Voc, Vmp, Imp e Isc en la etiqueta de tu panel solar para evitar bloqueos por sobretensión en estaciones de límite 28V como EB3A o C300.",
+  "quickAnswer": "En estaciones con tope de 28V (EB3A o Anker C300), el Voc indica el voltaje máximo en reposo y nunca debe superar 24.5V para conservar margen en frío. El Vmp (~18V–20V) y el Imp determinan la potencia real de carga, mientras que el Isc marca la corriente de cortocircuito para proteger el cableado.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-220w-bifacial-solar",
-    "ecoflow-delta-2",
-    "cable-solar-mc4-xt60i"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Side-profile studio view highlighting pure sine wave AC outlets, USB-C PD 100W and 12V DC ports: portable LiFePO4 power station and foldable solar setup demonstrating diferencia entre voc vmp imp e isc en panel solar estaciones limite 28v highlighting diferencia entre voc vmp imp e isc en panel solar estaciones limite 28v, on a sunlit urban apartment balcony with a compact foldable solar panel, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de Límite 28V (EB3A / Anker C300))' (diferencia entre voc vmp imp e isc en panel solar estaciones limite 28v) for guiadeenergiaportatil.com, featuring equipment in deep navy blue with satin metallic trim, on a warm walnut table beside a sunlit window, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de Límite 28V (EB3A / Anker C300))"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de Límite 28V (EB3A / Anker C300))** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado en estaciones de límite 28v (eb3a / anker c300)** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "Conectar un panel solar portátil sin revisar su etiqueta trasera puede disparar de inmediato la protección por sobretensión de una estación compacta con tope de **28V**, como la **BLUETTI EB3A** o la **Anker SOLIX C300**. Aunque muchos usuarios buscan únicamente los vatios totales en la caja, el controlador MPPT de entrada decide si acepta o bloquea la carga según cuatro siglas eléctricas impresas en el reverso del módulo: **Voc**, **Vmp**, **Imp** e **Isc**."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de Límite 28V (EB3A / Anker C300))"
+      "text": "Voltaje en circuito abierto (Voc) frente a voltaje de máxima potencia (Vmp)"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado en estaciones de límite 28v (eb3a / anker c300)**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "El **Voc** (*Open Circuit Voltage*) marca la tensión máxima que genera el panel cuando recibe sol pero todavía no está conectado a ninguna carga; en módulos portátiles de **12V nominales** suele ubicarse entre **21.6V y 24.5V**. Por el contrario, el **Vmp** (*Voltage at Maximum Power*) es el voltaje real al que trabaja el panel mientras entrega corriente a tu estación, bajando normalmente a **18V–20V**. En equipos con límite de **28V**, el **Voc** es la cifra crítica de seguridad: si el panel supera ese umbral en reposo —especialmente en madrugadas frías—, el MPPT corta la entrada o puede sufrir daños permanentes. Si necesitas entender cómo varía este margen en equipos de mayor capacidad, revisa nuestra guía sobre [paneles de 200W en estaciones de 145V–150V](/compatibilidad-solar-mppt-y-carga/por-que-un-panel-de-200w-entrega-140w-a-165w-reales-estaciones-limite-150v/)."
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Corriente de máxima potencia (Imp) y corriente de cortocircuito (Isc) en puertos de 8A a 10A"
+    },
+    {
+      "type": "p",
+      "text": "Mientras el voltaje define si el panel es seguro, la dupla **Imp** e **Isc** determina cuántos vatios reales absorberá la estación. El **Imp** (*Current at Maximum Power*) indica los amperios que circulan en el punto óptimo de carga; por ejemplo, un panel de **100W** con **Vmp de 18.5V** entrega un **Imp de 5.4A**. El **Isc** (*Short Circuit Current*) es la corriente máxima teórica si se unen positivo y negativo sin resistencia, situándose alrededor de **5.8A–6.2A**. Las estaciones de tope **28V** suelen limitar la entrada a **8.5A o 10A**; si conectas un panel cuyo **Imp** sea **11A**, el MPPT simplemente recortará el excedente sin quemarse, pero nunca aprovecharás la potencia completa. Consulta también cómo se comportan [los módulos de 350W–400W en campo real](/compatibilidad-solar-mppt-y-carga/por-que-un-panel-de-200w-entrega-140w-a-165w-reales-paneles-400w/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de Límite 28V (EB3A / Anker C300))",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Sigla en etiqueta",
+        "Qué mide exactamente",
+        "Rango típico en panel de 12V",
+        "Regla en estación de 28V"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Voc",
+          "Voltaje sin carga conectada",
+          "21.6V – 24.8V",
+          "Nunca superar 28V ni en frío extremo"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Vmp",
+          "Voltaje bajo carga solar activa",
+          "17.8V – 20.2V",
+          "Debe superar el mínimo MPPT (12V)"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Imp",
+          "Amperaje en punto máximo de potencia",
+          "5.2A – 9.8A",
+          "Define los vatios reales (Vmp × Imp)"
+        ],
+        [
+          "Isc",
+          "Amperaje máximo en cortocircuito",
+          "5.6A – 10.5A",
+          "Sirve para dimensionar fusibles y cables"
         ]
-      ]
+      ],
+      "caption": "Lectura práctica de la etiqueta STC para estaciones con entrada máxima de 28V"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de Límite 28V (EB3A / Anker C300))"
+      "text": "Cómo validar la etiqueta antes de enchufar el cable solar"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Verifica que el Voc sea inferior a 24.5V",
+          "text": "Un panel con Voc de 26V queda peligrosamente cerca del corte de 28V cuando baja la temperatura ambiente."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado en estaciones de límite 28v (eb3a / anker c300), mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
+          "name": "Descarta conexiones en serie",
+          "text": "Dos paneles de 22V Voc en serie suman 44V y superan al instante el límite de 28V de la EB3A o C300."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Compara el Imp con el tope de amperios del puerto",
+          "text": "Multiplica el Vmp del panel por el amperaje máximo que acepta tu estación para estimar el techo real de vatios."
+        },
+        {
+          "name": "Revisa el margen térmico invernal",
+          "text": "Si acampas bajo cero, consulta cuánto sube el Voc en invierno en [estaciones de 50V–60V](/compatibilidad-solar-mppt-y-carga/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-estaciones-limite-50v-60v/) para comparar tolerancias."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Jamás conectes un panel rígido residencial de 24V nominales (cuyo Voc ronda los 37V–49V) a una estación con límite de 28V: la sobretensión activa el bloqueo inmediato y puede averiar la etapa de entrada DC.",
+      "title": "Alerta de compatibilidad en puertos 28V"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Si buscas paneles plegables con **Voc** seguro por debajo de **24V** para tu estación compacta, consulta el stock y las opciones compatibles en las tarjetas de Amazon de esta página o pide una validación exacta al Asesor IA de nuestro [hub de compatibilidad solar](/compatibilidad-solar-mppt-y-carga/)."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Estaciones de Límite 28V (EB3A / Anker C300))?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Es seguro usar un panel con Voc de 25V en una estación de tope 28V?",
+      "a": "Si conectas un panel con Voc de 25V a una estación de límite 28V en verano funcionará bien, pero en una madrugada fría el voltaje puede subir entre 10 % y 14 %, rozando o superando los 28V y activando el error de sobretensión del MPPT."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Puedo conectar dos paneles de 100W en paralelo a una estación de 28V?",
+      "a": "No de forma directa, porque en paralelo mantienes el voltaje seguro (~22V Voc), pero sumas los amperios (Imp) de ambos paneles. Si superan los 8.5A o 10A del puerto, la estación recortará el excedente y aprovecharás menos de la mitad del segundo panel."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Por qué mi panel dice 100W si Vmp × Imp da menos bajo el sol?",
+      "a": "Porque la potencia comercial se mide multiplicando Vmp × Imp bajo condiciones de laboratorio STC (1000 W/m² a 25 °C). En uso real, el calor del sol reduce el Vmp y la atmósfera atenúa el Imp, bajando la entrega efectiva."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-invierno-y-nubes/",
-    "/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-verano-y-calor/",
-    "/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-camper-y-techo/"
+    "/compatibilidad-solar-mppt-y-carga/por-que-un-panel-de-200w-entrega-140w-a-165w-reales-estaciones-limite-150v/",
+    "/compatibilidad-solar-mppt-y-carga/por-que-un-panel-de-200w-entrega-140w-a-165w-reales-paneles-400w/",
+    "/compatibilidad-solar-mppt-y-carga/por-que-un-panel-de-200w-entrega-140w-a-165w-reales-camper-y-techo/",
+    "/compatibilidad-solar-mppt-y-carga/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-estaciones-limite-50v-60v/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-estaciones-limite-28v.webp"
 }

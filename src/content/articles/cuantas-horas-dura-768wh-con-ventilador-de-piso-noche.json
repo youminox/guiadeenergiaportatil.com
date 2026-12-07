@@ -4,144 +4,109 @@
   "path": "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-768wh-con-ventilador-de-piso-noche/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cuantas horas dura 768wh ventilador de piso noche",
   "title": "¿Cuántas Horas Dura una Estación de 768Wh Alimentando un Ventilador de Piso (45W)?",
-  "seoTitle": "¿Cuántas Horas Dura una Estación de 768Wh Alimentando un Ventilador de Piso (45W)? | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre ¿Cuántas Horas Dura una Estación de 768Wh Alimentando un Ventilador de Piso (45W)?: Fórmula con pérdidas de inversor AC (85 %) frente a salida directa USB-C/12V (91 %) para un Ventilador de Piso. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre ¿Cuántas Horas Dura una Estación de 768Wh Alimentando un Ventilador de Piso (45W)?: Fórmula con pérdidas de inversor AC (85 %) frente a salida directa USB-C/12V (91 %) para un Ventilador de Piso (Cálculo exacto de autonomía y recomendación de recarga solar para un Ventilador de Piso).",
-  "quickAnswer": "Respecto a ¿Cuántas Horas Dura una Estación de 768Wh Alimentando un Ventilador de Piso (45W)?, la clave práctica es Cálculo exacto de autonomía y recomendación de recarga solar para un Ventilador de Piso (Fórmula con pérdidas de inversor AC (85 %) frente a salida directa USB-C/12V (91 %) para un Ventilador de Piso). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
-  "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
+  "seoTitle": "¿Cuántas Horas Dura una Estación de 768Wh Alimentando un Ventilador de Piso (45W)? | guiadeenergiaportatil.com",
+  "metaDescription": "¿Cuántas horas dura una estación de 768Wh con un ventilador de piso (45W)? Rendimiento real nocturno, consumo con router y consejos de uso.",
+  "excerpt": "Calcula cuántas horas dura una estación de 768Wh con un ventilador de piso de 45W, incluso sumando un router Wi-Fi o carga de celulares durante la noche.",
+  "quickAnswer": "Una estación de **768Wh** alimenta un ventilador de piso de **45W** entre **11.5 y 12 horas** continuas en velocidad alta. En velocidad media (**35W**) alcanza **14 a 14.8 horas**, permitiendo cubrir una noche entera con router Wi-Fi incluido.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Wide editorial interior view of an apartment living space powered silently during a blackout: portable LiFePO4 power station and foldable solar setup demonstrating cuantas horas dura 768wh ventilador de piso noche highlighting cuantas horas dura 768wh con ventilador de piso noche, at a pine forest campsite beside an open dome tent, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Top-down flat-lay knolling arrangement with accessories: realistic scene illustrating '¿Cuántas Horas Dura una Estación de 768Wh Alimentando un Ventilador de Piso (45W)?' (cuantas horas dura 768wh ventilador de piso noche) for guiadeenergiaportatil.com, featuring equipment in olive sage green with anodized silver accents, on a warm walnut table beside a sunlit window, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "¿Cuántas Horas Dura una Estación de 768Wh Alimentando un Ventilador de Piso (45W)?"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **¿Cuántas Horas Dura una Estación de 768Wh Alimentando un Ventilador de Piso (45W)?** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Fórmula con pérdidas de inversor AC (85 %) frente a salida directa USB-C/12V (91 %) para un Ventilador de Piso** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Cálculo exacto de autonomía y recomendación de recarga solar para un Ventilador de Piso**)."
+      "text": "Quienes viven en departamentos cálidos o acampan en carpas familiares suelen encontrarse con un dilema: **500Wh** queda muy justo si quieren usar el ventilador y cargar equipos, mientras que **1000Wh** resulta más pesado de mover. El formato de **768Wh** cubre ese punto intermedio con holgura para una noche larga y parte de la mañana."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: ¿Cuántas Horas Dura una Estación de 768Wh Alimentando un Ventilador de Piso (45W)?"
+      "text": "Duración real de un ventilador de 45W con 768Wh"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Fórmula con pérdidas de inversor AC (85 %) frente a salida directa USB-C/12V (91 %) para un Ventilador de Piso**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Cálculo exacto de autonomía y recomendación de recarga solar para un Ventilador de Piso",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Descontando las pérdidas del inversor (**~85%** de eficiencia efectiva) y un autoconsumo aproximado de **10W** en la etapa AC, una estación de **768Wh** entrega alrededor de **650Wh útiles** para cargas de corriente alterna. Frente a un ventilador de piso de **45W** en velocidad alta (demanda real en batería de **~55W**), la autonomía se ubica entre **11.5 y 12 horas** continuas. Si ajustas el ventilador a velocidad media (**35W**), alcanzas **14 a 14.8 horas**, suficientes para dormir **9 horas** y mantener el aire circulando durante la tarde siguiente. Consulta más equivalencias en el [hub de autonomía y consumo real](/autonomia-consumo-y-calculo-de-horas/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a ¿Cuántas Horas Dura una Estación de 768Wh Alimentando un Ventilador de Piso (45W)?",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Escenario de consumo",
+        "Potencia AC + carga extra",
+        "Autonomía estimada en 768Wh"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Ventilador en velocidad alta (45W)",
+          "45W AC (~55W reales)",
+          "11.5 – 12.0 horas"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Ventilador en velocidad media (35W)",
+          "35W AC (~45W reales)",
+          "14.0 – 14.8 horas"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Ventilador alta + router Wi-Fi (12W)",
+          "57W AC (~67W reales)",
+          "9.5 – 10.0 horas"
         ]
-      ]
+      ],
+      "caption": "Rendimiento de una estación de 768Wh con ventilador de piso de 45W"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: ¿Cuántas Horas Dura una Estación de 768Wh Alimentando un Ventilador de Piso (45W)?"
+      "text": "Ventajas de 768Wh en cortes nocturnos con cargas adicionales"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Fórmula con pérdidas de inversor AC (85 %) frente a salida directa USB-C/12V (91 %) para un Ventilador de Piso, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Cálculo exacto de autonomía y recomendación de recarga solar para un Ventilador de Piso)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
+      "type": "p",
+      "text": "El verdadero beneficio de subir a **768Wh** es que no necesitas sacrificar comodidad: puedes mantener el ventilador en potencia máxima toda la noche, dejar el router Wi-Fi encendido y recargar dos teléfonos por USB-C sin quedarte sin batería al despertar. Si tu prioridad durante un apagón también incluye conservar alimentos, compara cómo rinde este mismo tamaño en nuestra guía de [estación de 768Wh con refrigeradora portátil 12V](/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-768wh-con-refrigeradora-portatil-12v/) o en el escenario exigente de [estación de 768Wh con refrigeradora doméstica](/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-768wh-con-refrigeradora-domestica-casa/)."
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Buenas prácticas para conservar silencio y eficiencia térmica"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "**Mantén el nivel de carga debajo de 800W:** en estaciones de **768Wh**, las cargas ligeras como **45W** apenas activan los ventiladores internos de la batería, manteniendo el ruido por debajo de **30 dB**.",
+        "**Usa velocidad media tras las primeras 2 horas:** permite extender la reserva para cubrir también la siesta del día siguiente.",
+        "**Desconecta regletas con luces piloto:** evita que regletas o cargadores en vacío mantengan consumos residuales innecesarios."
       ]
     },
     {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Muchas estaciones de **768Wh** con celdas **LiFePO4** recargan del 0 % al 100 % en unos **60 a 70 minutos** por pared, lo que permite recuperar la batería completa si la luz vuelve brevemente entre cortes intermitentes.",
+      "title": "Recuperación rápida entre apagones"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Revisa los modelos de 768Wh y su disponibilidad actual en las tarjetas de Amazon integradas en la página, o consulta al Asesor IA para confirmar compatibilidad con tus equipos."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor ¿Cuántas Horas Dura una Estación de 768Wh Alimentando un Ventilador de Piso (45W)??",
-      "a": "El parámetro clave de referencia es Cálculo exacto de autonomía y recomendación de recarga solar para un Ventilador de Piso, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Cuántas noches dura un ventilador de 45W en una estación de 768Wh?",
+      "a": "En velocidad alta (45W) alcanza entre 11.5 y 12 horas continuas. Si solo lo usas 8 horas al dormir, te sobrará aproximadamente un 30 % a 35 % de batería para usar al día siguiente."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Puedo conectar un ventilador de 45W y el router Wi-Fi al mismo tiempo en 768Wh?",
+      "a": "Sí. Sumando un ventilador de 45W y un router de 12W (57W AC en total), una estación de 768Wh entrega entre 9.5 y 10 horas continuas, cubriendo toda la noche sin problemas."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Hace ruido la estación de 768Wh al alimentar un ventilador durante la noche?",
+      "a": "Con una carga inferior a 100W, la mayoría de estaciones de 768Wh operan por debajo de 30 dB o con el ventilador interno completamente apagado, por lo que no molestan al dormir."
     }
   ],
   "related": [
-    "/autonomia-consumo-y-calculo-de-horas/",
-    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-1000wh-a-1070wh-con-ventilador-de-piso-noche/",
-    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-1500wh-a-2000wh-con-ventilador-de-piso-noche/",
-    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-3000wh-a-3600wh-con-ventilador-de-piso-noche/"
+    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-768wh-con-refrigeradora-portatil-12v/",
+    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-3000wh-a-3600wh-con-refrigeradora-portatil-12v/",
+    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-768wh-con-refrigeradora-domestica-casa/",
+    "/autonomia-consumo-y-calculo-de-horas/cuantas-horas-dura-3000wh-a-3600wh-con-refrigeradora-domestica-casa/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/cuantas-horas-dura-768wh-con-ventilador-de-piso-noche.webp"
 }

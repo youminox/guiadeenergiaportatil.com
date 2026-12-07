@@ -4,144 +4,133 @@
   "path": "/compatibilidad-solar-mppt-y-carga/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-estaciones-limite-150v/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cuanto sube el voltaje voc de un panel en clima frio estaciones limite 150v",
   "title": "Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (en Estaciones de 145V–150V (AC200L / DELTA Pro))",
-  "seoTitle": "Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (en Estaciones de 145V–150V (AC200L / DELTA Pro)) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (en Estaciones de 145V–150V (AC200L / DELTA Pro)): Análisis MPPT aplicado en estaciones de 145v–150v (ac200l / delta pro). Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (en Estaciones de 145V–150V (AC200L / DELTA Pro)): Análisis MPPT aplicado en estaciones de 145v–150v (ac200l / delta pro) (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (en Estaciones de 145V–150V (AC200L / DELTA Pro)), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado en estaciones de 145v–150v (ac200l / delta pro)). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
-  "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-220w-bifacial-solar",
-    "ecoflow-delta-2",
-    "cable-solar-mc4-xt60i"
-  ],
+  "seoTitle": "Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (en Estaciones de 145V–150V (AC200L / DELTA Pro)) | guiadeenergiaportatil.com",
+  "metaDescription": "Calcula cuánto sube el voltaje Voc en frío en cadenas para estaciones de 145V–150V (AC200L / DELTA Pro) y configura tu serie sin riesgo de sobretensión.",
+  "excerpt": "Aprende a calcular la subida de Voc en cadenas de alto voltaje para estaciones de 145V–150V (AC200L, DELTA Pro) y evita superar el límite en heladas.",
+  "quickAnswer": "En estaciones de 145V–150V como BLUETTI AC200L o EcoFlow DELTA Pro, el aumento de Voc del 8 % al 14 % en frío se multiplica por cada panel en serie. Para evitar superar el límite en madrugadas bajo cero, el Voc sumado a 25 °C no debe exceder 126V (límite 145V) o 130V (límite 150V).",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Wide editorial interior view of an apartment living space powered silently during a blackout: portable LiFePO4 power station and foldable solar setup demonstrating cuanto sube el voltaje voc de un panel en clima frio estaciones limite 150v highlighting cuanto sube el voltaje voc de un panel en clima frio estaciones limite 150v, at a pine forest campsite beside an open dome tent, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (en Estaciones de 145V–150V (AC200L / DELTA Pro))' (cuanto sube el voltaje voc de un panel en clima frio estaciones limite 150v) for guiadeenergiaportatil.com, featuring equipment in terracotta copper accent with matte slate body, in a bright family home interior with clean architectural lines, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (en Estaciones de 145V–150V (AC200L / DELTA Pro))"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (en Estaciones de 145V–150V (AC200L / DELTA Pro))** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado en estaciones de 145v–150v (ac200l / delta pro)** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "Las estaciones de gran formato con controladores **MPPT de 145V a 150V** —como la **BLUETTI AC200L** o la **EcoFlow DELTA Pro**— permiten armar cadenas en serie de tres o cuatro paneles rígidos para minimizar la sección del cable. Precisamente por trabajar con cadenas largas, un error de cálculo de **+12 %** en frío no suma **2V**, sino **15V o 18V** de golpe al amanecer, suficiente para cruzar la barrera de los **150V** en días de helada seca."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (en Estaciones de 145V–150V (AC200L / DELTA Pro))"
+      "text": "Por qué las cadenas largas multiplican el riesgo térmico"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado en estaciones de 145v–150v (ac200l / delta pro)**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "A diferencia de un panel portátil individual, en un arreglo en serie de **3 o 4 módulos** el coeficiente térmico negativo (**-0.28 %/°C a -0.34 %/°C**) se aplica sobre la suma total del **Voc**. Si instalas tres paneles de **41.5V Voc** en serie (**124.5V** en **STC**), a **-15 °C** el conjunto escala hasta **139.4V** (+12 %). En cambio, si sumas tres módulos de **45.5V** (**136.5V** nominales), a esa misma temperatura alcanzarán **152.9V**, superando el techo de **145V** de la **AC200L** y el límite de **150V** de la **DELTA Pro**. Puedes revisar los criterios base de dimensionamiento en el [hub de compatibilidad solar MPPT y carga](/compatibilidad-solar-mppt-y-carga/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (en Estaciones de 145V–150V (AC200L / DELTA Pro))",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Arreglo en serie",
+        "Voc STC (25 °C)",
+        "Voc a 0 °C (+7.5 %)",
+        "Voc a -15 °C (+12 %)",
+        "Margen en 145V / 150V"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "3x paneles 37.5V (60/120 celdas)",
+          "112.5V",
+          "120.9V",
+          "126.0V",
+          "Holgura excelente en ambos"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "3x paneles 45.0V (72/144 celdas)",
+          "135.0V",
+          "145.1V",
+          "151.2V",
+          "Supera 145V desde 0 °C y 150V bajo cero"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "4x paneles 31.0V (compactos)",
+          "124.0V",
+          "133.3V",
+          "138.9V",
+          "Seguro en 145V y 150V hasta -15 °C"
+        ],
+        [
+          "5x paneles 24.5V (portátiles 200W)",
+          "122.5V",
+          "131.7V",
+          "137.2V",
+          "Seguro si la cadena es de 5 unidades"
         ]
-      ]
+      ],
+      "caption": "Cadenas en serie de paneles residenciales frente a límites de 145V y 150V (coeficiente -0.30 %/°C)"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (en Estaciones de 145V–150V (AC200L / DELTA Pro))"
+      "text": "Pasos para dimensionar un string de alto voltaje sin sustos"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Obtén la mínima histórica de tu zona",
+          "text": "No uses la temperatura media invernal; busca el récord nocturno más bajo (por ejemplo **-10 °C** o **-20 °C**) porque el **Voc** responde al frío instantáneo del amanecer."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado en estaciones de 145v–150v (ac200l / delta pro), mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
+          "name": "Aplica un margen de seguridad mínimo del 15 %",
+          "text": "Divide el límite de tu estación (**145V** o **150V**) entre **1.15**. Eso fija tu techo real de **Voc en STC** en **126V** (para 145V) o **130V** (para 150V)."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Combina serie-paralelo (2S2P) si te pasas",
+          "text": "Con cuatro paneles de **45V**, en lugar de **4S** (**180V**), arma dos pares en serie conectados en paralelo (**2S2P**): tendrás **90V Voc** nominales (~**101V** a **-15 °C**) y aprovecharás el amperaje sin riesgo."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Efecto de la temperatura en el consumo simultáneo y paneles bifaciales"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "p",
+      "text": "En instalaciones de respaldo doméstico con **AC200L** o **DELTA Pro**, mantener el voltaje dentro de rango permite aprovechar la carga solar continua mientras alimentas electrodomésticos, tema que ampliamos en la guía de [pass-through solar con paneles de 200W–220W](/compatibilidad-solar-mppt-y-carga/carga-simultanea-pass-through-solar-mientras-usas-la-estacion-paneles-200w/). Además, si montas módulos de doble cara sobre grava clara o nieve, la reflexión trasera eleva la corriente de trabajo, como explicamos al evaluar [paneles bifaciales en estaciones de 28V](/compatibilidad-solar-mppt-y-carga/como-funciona-panel-bifacial-en-arena-concreto-y-cesped-estaciones-limite-28v/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Un voltaje superior a 150V en corriente continua genera arcos eléctricos difíciles de extinguir y puede destruir de forma irreversible la etapa de entrada DC de la estación. Jamás desconectes conectores MC4 bajo carga solar directa al mediodía.",
+      "title": "Seguridad en alta tensión DC"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Calcula tu cadena exacta de paneles antes de conectarlos usando nuestro Asesor IA o revisa las especificaciones de estaciones de 145V–150V disponibles en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (en Estaciones de 145V–150V (AC200L / DELTA Pro))?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Puedo poner cuatro paneles de 400W en serie en una BLUETTI AC200L de 145V?",
+      "a": "No, porque el límite de 145V es de circuito abierto (Voc) y nunca debe sobrepasarse. Si necesitas conectar cuatro paneles de 38V–45V, usa una configuración 2S2P en paralelo para mantener el Voc por debajo de 105V incluso en heladas extremas."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿El Vmp también sube en invierno o solo el Voc?",
+      "a": "Sí. A diferencia del Voc nominal, el voltaje en punto de máxima potencia (Vmp) también sube en frío, pero siempre se mantiene aproximadamente un 18 % a 22 % por debajo del Voc. Mientras el Voc total respete los 145V–150V, el Vmp trabajará en su zona óptima."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Todos los paneles tienen el mismo porcentaje de subida por cada grado menos?",
+      "a": "Sí. Los paneles solares tienen un coeficiente de temperatura ligeramente distinto según su tecnología (PERC, TOPCon o N-Type), oscilando entre -0.24 %/°C y -0.35 %/°C. Siempre revisa la hoja de datos del módulo específico."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/inclinacion-y-orientacion-exacta-del-panel-plegable-por-hora-camper-y-techo/",
-    "/compatibilidad-solar-mppt-y-carga/inclinacion-y-orientacion-exacta-del-panel-plegable-por-hora-balcon-departamento/",
-    "/compatibilidad-solar-mppt-y-carga/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-estaciones-limite-28v/"
+    "/compatibilidad-solar-mppt-y-carga/carga-simultanea-pass-through-solar-mientras-usas-la-estacion-paneles-200w/",
+    "/compatibilidad-solar-mppt-y-carga/carga-simultanea-pass-through-solar-mientras-usas-la-estacion-verano-y-calor/",
+    "/compatibilidad-solar-mppt-y-carga/como-funciona-panel-bifacial-en-arena-concreto-y-cesped-estaciones-limite-28v/",
+    "/compatibilidad-solar-mppt-y-carga/como-funciona-panel-bifacial-en-arena-concreto-y-cesped-paneles-100w/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-estaciones-limite-150v.webp"
 }

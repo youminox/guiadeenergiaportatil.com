@@ -4,144 +4,110 @@
   "path": "/baterias-lifepo4-ciclos-y-vida-util/cuanto-se-autodescarga-una-estacion-apagada-al-mes-anker-solix/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cuanto se autodescarga una estacion apagada al mes anker solix",
   "title": "Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Anker SOLIX)",
-  "seoTitle": "Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Anker SOLIX) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Anker SOLIX): Cuidado electroquímico y BMS aplicado en modelos anker solix. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Anker SOLIX): Cuidado electroquímico y BMS aplicado en modelos anker solix (Conservación de hasta 10 años y miles de ciclos útiles).",
-  "quickAnswer": "Respecto a Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Anker SOLIX), la clave práctica es Conservación de hasta 10 años y miles de ciclos útiles (Cuidado electroquímico y BMS aplicado en modelos anker solix). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Anker SOLIX) | guiadeenergiaportatil.com",
+  "metaDescription": "Calcula cuánta carga pierde una Anker SOLIX C1000 apagada al mes y aprende cómo apagarla y almacenarla para proteger sus celdas LiFePO4 y su garantía de 5 años.",
+  "excerpt": "Descubre cuánta carga pierde una Anker SOLIX C1000 apagada al mes, cómo evitar consumos fantasma de la app y qué nivel de batería usar para cuidar sus 5 años de garantía.",
+  "quickAnswer": "Una Anker SOLIX C1000 (1056Wh) completamente apagada pierde apenas entre 1 % y 2.5 % de batería al mes. Para evitar que el porcentaje caiga más rápido, desactiva todas las salidas, desconecta los cables y realiza un apagado maestro, guardándola entre el 60 % y el 80 % en un entorno fresco.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Overhead flat-lay knolling composition showcasing power station, foldable panel and MC4/XT60i cables (35mm lens): portable LiFePO4 power station and foldable solar setup demonstrating cuanto se autodescarga una estacion apagada al mes anker solix highlighting cuanto se autodescarga una estacion apagada al mes anker solix, on a coastal beach camp table sheltered under a canvas awning, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Low-angle dramatic hero perspective with soft background bokeh on 35mm lens: realistic scene illustrating 'Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Anker SOLIX)' (cuanto se autodescarga una estacion apagada al mes anker solix) for guiadeenergiaportatil.com, featuring equipment in warm sand beige with matte black hardware, on a light terrazzo surface in a contemporary living space, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Anker SOLIX)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Anker SOLIX)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Cuidado electroquímico y BMS aplicado en modelos anker solix** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conservación de hasta 10 años y miles de ciclos útiles**)."
+      "text": "La **Anker SOLIX C1000** (**1056Wh**, **1800W** con **2400W SurgePad**) destaca por su diseño unibody robusto, su recarga **UltraFast AC en 58 minutos** y sus **5 años de garantía del fabricante**. Cuando la guardas tras una escapada, sus celdas **LiFePO4** de larga duración presentan una **autodescarga mensual** muy baja, situada entre el **1 % y el 2.5 %**, siempre que el equipo quede completamente desconectado."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Anker SOLIX)"
+      "text": "Gestión energética y apagado real en Anker SOLIX C1000"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Cuidado electroquímico y BMS aplicado en modelos anker solix**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conservación de hasta 10 años y miles de ciclos útiles",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Al igual que ocurre en otras estaciones inteligentes, la **Anker SOLIX C1000** integra conectividad mediante aplicación móvil y puertos de salida controlados por botones independientes. Si únicamente apagas la pantalla mediante una pulsación breve, la electrónica interna y el enlace inalámbrico siguen activos, consumiendo energía de forma silenciosa día tras día. Al ejecutar el apagado completo manteniendo el botón principal, el **BMS** entra en estado de consumo mínimo, limitando la pérdida mensual por debajo del **2.5 %**. Si la usas de forma habitual con paneles de hasta **600W** por su entrada **XT60**, te interesará revisar también nuestra guía sobre [uso diario con panel solar](/baterias-lifepo4-ciclos-y-vida-util/cuanto-se-autodescarga-una-estacion-apagada-al-mes-uso-diario-ciclo-solar/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Anker SOLIX)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Nivel inicial de guardado",
+        "Tras 1 mes apagada",
+        "Tras 6 meses apagada"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "80 % (~845Wh)",
+          "78 % (~824Wh)",
+          "67 % a 70 % (~710Wh)"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "60 % (~634Wh)",
+          "58 % (~612Wh)",
+          "47 % a 50 % (~500Wh)"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "20 % (~211Wh)",
+          "18 % (~190Wh)",
+          "Riesgo de bajar al umbral crítico del BMS"
         ]
-      ]
+      ],
+      "caption": "Proyección de carga en Anker SOLIX C1000 apagada según estado de partida"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Anker SOLIX)"
+      "text": "Cómo conservar los 5 años de garantía y evitar la descalibración"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Cuidado electroquímico y BMS aplicado en modelos anker solix, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conservación de hasta 10 años y miles de ciclos útiles)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
+      "type": "p",
+      "text": "Para mantener intacta la salud de las celdas **LiFePO4** que respaldan los **5 años de garantía** de **Anker SOLIX**, evita dos extremos: dejar la estación descargada por debajo del **15 %** durante meses o almacenarla al **100 %** en un ambiente caluroso. Un nivel de **60 % a 80 %** en un lugar seco entre **15 °C y 25 °C** es el estándar ideal. Si planeas guardarla durante medio año seguido, revisa el protocolo específico en nuestra guía de [almacenamiento semestral](/baterias-lifepo4-ciclos-y-vida-util/cuanto-se-autodescarga-una-estacion-apagada-al-mes-almacenamiento-6-meses/)."
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Buenas prácticas al guardar tu Anker SOLIX C1000"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "Desactiva el modo **UltraFast AC** cuando no tengas prisa en la recarga previa al guardado para generar menos calor interno.",
+        "Comprueba que ningún puerto **AC**, **12V** o **USB-C** tenga indicadores luminosos encendidos ni cables conectados.",
+        "Apaga la unidad con pulsación larga y verifica en la app que no quede vinculada en espera activa.",
+        "Revisa el estado de carga cada **3 meses** o tras cambios bruscos de estación, como explicamos en el artículo de [calor extremo y almacenamiento de 6 meses](/baterias-lifepo4-ciclos-y-vida-util/temperatura-ideal-de-trabajo-calor-extremo-y-sol-directo-almacenamiento-6-meses/)."
       ]
     },
     {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Anker recomienda recargar sus estaciones SOLIX LiFePO4 al menos una vez cada 3 a 6 meses si permanecen sin uso, llevándolas nuevamente al 60 %–80 % tras verificar su porcentaje.",
+      "title": "Pauta oficial de mantenimiento"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Consulta el [hub de baterías LiFePO4, ciclos y vida útil](/baterias-lifepo4-ciclos-y-vida-util/) para comparar más modelos y revisa la disponibilidad actual de la Anker SOLIX C1000 en las tarjetas de Amazon integradas o consultando a nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cuánta Carga Pierde una Estación Portátil Apagada Cada Mes (Autodescarga) (en Modelos Anker SOLIX)?",
-      "a": "El parámetro clave de referencia es Conservación de hasta 10 años y miles de ciclos útiles, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Cuánta carga pierde una Anker SOLIX C1000 apagada cada mes?",
+      "a": "Totalmente apagada, la Anker SOLIX C1000 pierde entre 1 % y 2.5 % al mes, es decir, entre 10Wh y 26Wh de sus 1056Wh totales. Es una tasa muy estable si se guarda en un lugar fresco."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Puedo dejar la Anker SOLIX C1000 al 100 % si solo la uso dos veces al año?",
+      "a": "No es recomendable almacenarla al 100 % durante muchos meses seguidos; aunque las celdas LiFePO4 toleran bien el voltaje alto, guardarlas entre el 60 % y el 80 % reduce el estrés químico a largo plazo."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Es seguro dejar la Anker SOLIX C1000 sin encender durante 4 meses?",
+      "a": "Sí, si tu unidad permanece apagada con una carga entre 60 % y 80 %, puede pasar de 3 a 6 meses sin problemas. Al cabo de ese tiempo, basta con encenderla, comprobar el porcentaje y reponerla al 80 %."
     }
   ],
   "related": [
-    "/baterias-lifepo4-ciclos-y-vida-util/",
-    "/baterias-lifepo4-ciclos-y-vida-util/que-significa-3000-o-4000-ciclos-al-80-por-ciento-en-lifepo4-clima-calido-verano/",
-    "/baterias-lifepo4-ciclos-y-vida-util/que-significa-3000-o-4000-ciclos-al-80-por-ciento-en-lifepo4-jackery-v2-plus/",
-    "/baterias-lifepo4-ciclos-y-vida-util/que-significa-3000-o-4000-ciclos-al-80-por-ciento-en-lifepo4-ecoflow-delta-river/"
+    "/baterias-lifepo4-ciclos-y-vida-util/temperatura-ideal-de-trabajo-calor-extremo-y-sol-directo-almacenamiento-6-meses/",
+    "/baterias-lifepo4-ciclos-y-vida-util/cuanto-se-autodescarga-una-estacion-apagada-al-mes-uso-diario-ciclo-solar/",
+    "/baterias-lifepo4-ciclos-y-vida-util/cuanto-se-autodescarga-una-estacion-apagada-al-mes-jackery-v2-plus/",
+    "/baterias-lifepo4-ciclos-y-vida-util/cuanto-se-autodescarga-una-estacion-apagada-al-mes-almacenamiento-6-meses/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/cuanto-se-autodescarga-una-estacion-apagada-al-mes-anker-solix.webp"
 }

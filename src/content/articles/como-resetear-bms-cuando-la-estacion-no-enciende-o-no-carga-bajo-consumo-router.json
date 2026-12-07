@@ -4,144 +4,122 @@
   "path": "/mantenimiento-errores-y-seguridad-electrica/como-resetear-bms-cuando-la-estacion-no-enciende-o-no-carga-bajo-consumo-router/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como resetear bms cuando la estacion no enciende o no carga bajo consumo router",
   "title": "Reset Completo de BMS Cuando la Estación Queda Bloqueada en 0 % (con Cargas Bajas (Router/Nevera))",
-  "seoTitle": "Reset Completo de BMS Cuando la Estación Queda Bloqueada en 0 % (con Cargas Bajas (Router/Nevera)) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Reset Completo de BMS Cuando la Estación Queda Bloqueada en 0 % (con Cargas Bajas (Router/Nevera)): Diagnóstico técnico paso a paso con cargas bajas (router/nevera). Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Reset Completo de BMS Cuando la Estación Queda Bloqueada en 0 % (con Cargas Bajas (Router/Nevera)): Diagnóstico técnico paso a paso con cargas bajas (router/nevera) (Recuperación rápida y operación segura sin riesgos).",
-  "quickAnswer": "Respecto a Reset Completo de BMS Cuando la Estación Queda Bloqueada en 0 % (con Cargas Bajas (Router/Nevera)), la clave práctica es Recuperación rápida y operación segura sin riesgos (Diagnóstico técnico paso a paso con cargas bajas (router/nevera)). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Reset Completo de BMS Cuando la Estación Queda Bloqueada en 0 % (con Cargas Bajas (Router/Nevera)) | guiadeenergiaportatil.com",
+  "metaDescription": "Cómo resetear y recalibrar el BMS cuando tu estación portátil queda bloqueada en 0 % al alimentar un router Wi-Fi o nevera portátil 12 V.",
+  "excerpt": "Descubre por qué las cargas bajas como un router o nevera 12 V descalibran el BMS hasta bloquearlo en 0 % y cómo recalibrar una batería LiFePO4 correctamente.",
+  "quickAnswer": "Las cargas bajas continuas (8–15 W en routers o ciclos en reposo de neveras 12 V) provocan deriva en el medidor SOC de baterías LiFePO4 y bloquean el BMS en 0 %. Desconecta los equipos, reinicia manteniendo el botón 15 segundos y realiza un ciclo completo de carga AC hasta el 100 %.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "refrigeradora-portatil-12v-compresor",
-    "ecoflow-delta-2",
-    "ecoflow-220w-bifacial-solar"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): portable LiFePO4 power station and foldable solar setup demonstrating como resetear bms cuando la estacion no enciende o no carga bajo consumo router highlighting como resetear bms cuando la estacion no enciende o no carga bajo consumo router, on a minimalist home office desk powering a fiber Wi-Fi router and open laptop, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Reset Completo de BMS Cuando la Estación Queda Bloqueada en 0 % (con Cargas Bajas (Router/Nevera))' (como resetear bms cuando la estacion no enciende o no carga bajo consumo router) for guiadeenergiaportatil.com, featuring equipment in olive sage green with anodized silver accents, in a bright family home interior with clean architectural lines, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Reset Completo de BMS Cuando la Estación Queda Bloqueada en 0 % (con Cargas Bajas (Router/Nevera))"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Reset Completo de BMS Cuando la Estación Queda Bloqueada en 0 % (con Cargas Bajas (Router/Nevera))** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Diagnóstico técnico paso a paso con cargas bajas (router/nevera)** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Recuperación rápida y operación segura sin riesgos**)."
+      "text": "Mantener un router Wi-Fi de **10 W** o una nevera portátil **12 V** en modo reposo durante varios días seguidos es uno de los escenarios más engañosos para una batería **LiFePO4**. Al tratarse de consumos muy bajos o intermitentes —el compresor de la nevera alterna entre **45 W** y menos de **2 W** en espera—, el sensor de corriente del **BMS** acumula un error de lectura conocido como deriva del **SOC** (State of Charge). El resultado aparece de golpe: la pantalla cae del **15 %** al **0 %** y bloquea las salidas aunque todavía quede energía en las celdas, un problema frecuente que abordamos en la sección de [mantenimiento eléctrico y errores](/mantenimiento-errores-y-seguridad-electrica/)."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Reset Completo de BMS Cuando la Estación Queda Bloqueada en 0 % (con Cargas Bajas (Router/Nevera))"
-    },
-    {
-      "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Diagnóstico técnico paso a paso con cargas bajas (router/nevera)**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Recuperación rápida y operación segura sin riesgos",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Por qué las cargas bajas descalibran el porcentaje del BMS"
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Reset Completo de BMS Cuando la Estación Queda Bloqueada en 0 % (con Cargas Bajas (Router/Nevera))",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Tipo de carga conectada",
+        "Consumo típico",
+        "Efecto sobre el medidor del BMS"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Router Wi-Fi + ONT fibra",
+          "8 W – 16 W por DC/USB-C",
+          "Deriva gradual del SOC tras 30–50 horas continuas"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Nevera portátil 12 V (en espera)",
+          "1 W – 2 W entre ciclos de compresor",
+          "Riesgo de autoapagado por detección de carga nula"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Inversor AC encendido en vacío",
+          "15 W – 25 W de autoconsumo interno",
+          "Agotamiento silencioso de celdas sin registro exacto en pantalla"
         ]
-      ]
+      ],
+      "caption": "Impacto de consumos bajos en la precisión del BMS LiFePO4"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Reset Completo de BMS Cuando la Estación Queda Bloqueada en 0 % (con Cargas Bajas (Router/Nevera))"
+      "text": "Pasos para reiniciar y recalibrar el BMS tras un apagado en 0 %"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Desconecta el router o nevera 12 V",
+          "text": "Apaga el inversor AC y la salida DC, y retira todos los cables conectados para eliminar cualquier consumo parásito durante el reinicio."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Diagnóstico técnico paso a paso con cargas bajas (router/nevera), mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Recuperación rápida y operación segura sin riesgos)."
+          "name": "Pulsa el botón de encendido 15 segundos",
+          "text": "Mantén presionado el interruptor principal hasta que el display se reinicie por completo y borre la lectura congelada en **0 %**."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Carga ininterrumpida hasta el 100 %",
+          "text": "Conecta la estación a la pared **AC** (por ejemplo, en carga rápida de **1 hora** en una **EcoFlow DELTA 3 Plus** o **58 minutos** en una **Anker SOLIX C1000**) hasta que el equipo corte automáticamente al **100 %**."
+        },
+        {
+          "name": "Descarga continua con carga media",
+          "text": "Aplica una carga estable de **100 W a 300 W** hasta llevarla al **0 %** real y vuelve a cargarla al **100 %** para fijar los topes de voltaje **LiFePO4**."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "type": "p",
+      "text": "Si utilizas la estación como respaldo doméstico continuo para internet, conviene revisar qué hacer en [cortes de luz en casa](/mantenimiento-errores-y-seguridad-electrica/como-resetear-bms-cuando-la-estacion-no-enciende-o-no-carga-cortes-de-luz-hogar/) cuando el equipo permanece conectado días enteros. Del mismo modo, si notas un leve zumbido al reactivar el sistema en casa o en una unidad [Jackery Explorer](/mantenimiento-errores-y-seguridad-electrica/ruido-zumbido-electrico-coil-whine-en-inversor-es-normal-jackery-explorer/), comprueba cuándo se trata de un sonido operativo normal."
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "callout",
+      "variant": "tip",
+      "text": "La química LiFePO4 mantiene una curva de voltaje casi plana entre el 20 % y el 80 % de carga. Si el BMS pasa semanas alimentando solo 10 W sin llegar nunca al 100 % ni al 0 %, pierde la referencia exacta de capacidad y puede caer a 0 % de forma brusca.",
+      "title": "La curva plana de voltaje en baterías LiFePO4"
+    },
+    {
+      "type": "h2",
+      "text": "Cómo alimentar routers y neveras sin desajustar la estación"
+    },
+    {
+      "type": "p",
+      "text": "Evita usar el inversor **AC** para equipos que funcionan en corriente continua: alimentar un router por **USB-C PD** o toma **12 V** ahorra entre **15 W y 25 W** de autoconsumo del inversor y permite alcanzar unas **50 horas** reales en una estación de **1024 Wh** como la **EcoFlow DELTA 2**. Además, desactiva el temporizador de autoapagado en espera desde la app cuando conectes una nevera portátil, y programa una recarga completa mensual al **100 %** para mantener el **BMS** calibrado, especialmente si alternas con [carga en vehículo](/mantenimiento-errores-y-seguridad-electrica/como-resetear-bms-cuando-la-estacion-no-enciende-o-no-carga-carga-vehiculo/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Buscas optimizar la autonomía de tu router o nevera portátil sin sobresaltos? Pregunta al Asesor IA del portal o consulta la disponibilidad actual en las tarjetas de Amazon integradas en la página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Reset Completo de BMS Cuando la Estación Queda Bloqueada en 0 % (con Cargas Bajas (Router/Nevera))?",
-      "a": "El parámetro clave de referencia es Recuperación rápida y operación segura sin riesgos, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Por qué se apaga mi estación con el router conectado aunque marque batería?",
+      "a": "Porque el inversor AC consume energía interna solo por estar encendido y además muchas estaciones apagan sus salidas automáticamente si detectan menos de 5 W–10 W durante horas. Alimentar el router por DC o USB-C evita pérdidas y reduce los cortes inesperados."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Cada cuánto debo recalibrar el BMS si respaldo un router o nevera?",
+      "a": "Realizar un ciclo completo de calibración (0 % a 100 % y 100 % a 0 %) cada 2 o 3 meses si la usas a diario con cargas bajas continuas. Esto permite que el BMS vuelva a medir con precisión los amperios-hora reales del paquete LiFePO4."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Daña la batería LiFePO4 que el porcentaje caiga de golpe a 0 %?",
+      "a": "No daña las celdas mientras la estación no permanezca días en 0 % real sin recargar. El corte del BMS ocurre precisamente antes de que el voltaje individual de cada celda LiFePO4 baje a niveles críticos."
     }
   ],
   "related": [
-    "/mantenimiento-errores-y-seguridad-electrica/",
-    "/mantenimiento-errores-y-seguridad-electrica/ruido-zumbido-electrico-coil-whine-en-inversor-es-normal-alta-temperatura/",
-    "/mantenimiento-errores-y-seguridad-electrica/seguridad-electrica-nunca-abrir-baterias-litio-ni-mojar-ac-ecoflow-delta-river/",
-    "/mantenimiento-errores-y-seguridad-electrica/seguridad-electrica-nunca-abrir-baterias-litio-ni-mojar-ac-jackery-explorer/"
+    "/mantenimiento-errores-y-seguridad-electrica/como-resetear-bms-cuando-la-estacion-no-enciende-o-no-carga-cortes-de-luz-hogar/",
+    "/mantenimiento-errores-y-seguridad-electrica/como-resetear-bms-cuando-la-estacion-no-enciende-o-no-carga-carga-vehiculo/",
+    "/mantenimiento-errores-y-seguridad-electrica/ruido-zumbido-electrico-coil-whine-en-inversor-es-normal-jackery-explorer/",
+    "/mantenimiento-errores-y-seguridad-electrica/ruido-zumbido-electrico-coil-whine-en-inversor-es-normal-cortes-de-luz-hogar/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-resetear-bms-cuando-la-estacion-no-enciende-o-no-carga-bajo-consumo-router.webp"
 }

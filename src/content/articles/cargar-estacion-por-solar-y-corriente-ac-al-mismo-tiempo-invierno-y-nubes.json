@@ -4,144 +4,113 @@
   "path": "/compatibilidad-solar-mppt-y-carga/cargar-estacion-por-solar-y-corriente-ac-al-mismo-tiempo-invierno-y-nubes/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cargar estacion por solar y corriente ac al mismo tiempo invierno y nubes",
   "title": "Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Invierno y Días Nublados)",
-  "seoTitle": "Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Invierno y Días Nublados) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Invierno y Días Nublados): Análisis MPPT aplicado en invierno y días nublados. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Invierno y Días Nublados): Análisis MPPT aplicado en invierno y días nublados (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Invierno y Días Nublados), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado en invierno y días nublados). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Invierno y Días Nublados) | guiadeenergiaportatil.com",
+  "metaDescription": "Cómo usar la carga dual AC + Solar en invierno y días nublados en EcoFlow, BLUETTI y Jackery, evitando el bloqueo bajo 0 °C y picos de voltaje Voc en el MPPT.",
+  "excerpt": "Aprende cómo configurar la carga dual AC + Solar en invierno y días nublados, evitar el bloqueo térmico bajo 0 °C en baterías LiFePO4 y prevenir picos de Voc por frío.",
+  "quickAnswer": "En días nublados, la carga dual AC + Solar permite capturar 25W–60W residuales de los paneles mientras la pared sostiene el consumo si limitas el AC en la app. En invierno, mantén la estación sobre 0 °C para evitar el bloqueo LiFePO4 y deja 15 % de margen en el Voc.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "jackery-explorer-1000-v2",
-    "jackery-solarsaga-200w",
-    "cable-mc4-dc7909-dc8020"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): portable LiFePO4 power station and foldable solar setup demonstrating cargar estacion por solar y corriente ac al mismo tiempo invierno y nubes highlighting cargar estacion por solar y corriente ac al mismo tiempo invierno y nubes, on a minimalist home office desk powering a fiber Wi-Fi router and open laptop, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Wide environmental domestic interior shot on 24mm lens: realistic scene illustrating 'Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Invierno y Días Nublados)' (cargar estacion por solar y corriente ac al mismo tiempo invierno y nubes) for guiadeenergiaportatil.com, featuring equipment in terracotta copper accent with matte slate body, in a bright family home interior with clean architectural lines, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Invierno y Días Nublados)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Invierno y Días Nublados)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado en invierno y días nublados** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "En **invierno y días nublados**, un arreglo solar de **200W o 400W** puede desplomarse a apenas **25W–60W** reales durante horas. Es precisamente bajo cielos grises cuando la **carga dual AC + Solar** cobra mayor sentido: mantienes el mínimo goteo fotovoltaico disponible mientras la toma de pared evita que tus equipos críticos se apaguen. Para entender cómo cambia el voltaje con nubes, consulta [qué pasa si superas amperios o voltios en invierno y días nublados](/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-invierno-y-nubes/)."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Invierno y Días Nublados)"
+      "text": "Cómo responden EcoFlow, BLUETTI y Jackery con poca irradiancia"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado en invierno y días nublados**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Cuando el sol es débil, el voltaje del panel (**Vmp**) cae ligeramente, pero es la corriente (**amperios**) la que se desploma de forma drástica. Si tu estación es una **EcoFlow DELTA 2** o **BLUETTI AC180**, el controlador **MPPT** seguirá capturando esos **30W–50W** residuales siempre que el voltaje supere el umbral mínimo de arranque (**11V–12V**), mientras la carga **AC** limitada en la app cubre la diferencia. En cambio, en una **Jackery**, conectar la pared anulará de inmediato esa pequeña cosecha solar."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Invierno y Días Nublados)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Condición Climática",
+        "Efecto en el Panel Solar",
+        "Riesgo en el MPPT / Batería",
+        "Ajuste Recomendado en Carga Dual"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Nubes densas (10 %–20 % sol)",
+          "Baja drástica de amperios (25W–60W)",
+          "El MPPT no arranca si el Vmp cae bajo 11V–12V",
+          "Limitar carga AC a 200W–300W para sumar lo que entre de sol"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Frío intenso (<0 °C en celda)",
+          "Sube el Voc del panel (+0.3 %/°C)",
+          "BMS bloquea carga LiFePO4 bajo 0 °C (32 °F)",
+          "Mantener la estación dentro de casa y entrar solo cables solares"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Lluvia intermitente / claros",
+          "Picos súbitos de 30W a 250W",
+          "Oscilaciones rápidas de carga",
+          "Usar modo Backup Reserve para suavizar transiciones AC/Solar"
         ]
-      ]
+      ],
+      "caption": "Comportamiento de carga dual AC + Solar en días nublados y fríos"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Invierno y Días Nublados)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado en invierno y días nublados, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "El peligro oculto del frío: sobrevoltaje y bloqueo LiFePO4"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "**Estación en interior, paneles afuera:** Las celdas **LiFePO4** bloquean la carga bajo **0 °C (32 °F)**; pasa el cable solar por una ventana para que la estación trabaje a **15 °C–22 °C** dentro de casa.",
+        "**Aumenta el voltaje con nubes:** Si tienes dos paneles de **100W** y un MPPT de **50V–60V**, conéctalos en serie (~44V) para superar antes el umbral mínimo de arranque en días oscuros.",
+        "**Evita la descarga profunda:** En invierno, fija la reserva **AC** al **40 %** en la app para tener margen ante un corte de luz repentino tras varios días sin sol."
       ]
     },
     {
+      "type": "h2",
+      "text": "Cómo dimensionar paneles para climas invernales"
+    },
+    {
+      "type": "p",
+      "text": "Si vives en una zona con inviernos largos, depender de un solo módulo de **100W** en carga dual te obligará a tirar casi siempre de la red eléctrica. Evalúa cómo optimizar tu arreglo consultando nuestras guías sobre [qué pasa con paneles de 100W en MPPT](/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-paneles-100w/), [comparativa en verano a +35 °C](/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-verano-y-calor/) y el [hub de compatibilidad solar](/compatibilidad-solar-mppt-y-carga/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "En mañanas por debajo de 0 °C, el Voc de un panel puede subir entre un 8 % y un 12 % respecto a su etiqueta. Si tu estación tiene límite de 28V o 60V, deja siempre al menos un 15 % de margen de seguridad.",
+      "title": "Precaución térmica en invierno"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Consulta las tarjetas de Amazon de esta página para elegir cables de extensión solar y estaciones LiFePO4 preparadas para respaldo invernal, o pregunta a nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Invierno y Días Nublados)?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Vale la pena dejar los paneles conectados en un día totalmente nublado?",
+      "a": "Sí, el MPPT sigue recogiendo entre 20W y 60W si el voltaje supera los 11V–12V mínimos de arranque, pero debes limitar la carga AC en la app para que el sistema priorice ese pequeño aporte solar."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Por qué mi estación no carga ni por pared ni por solar cuando hace mucho frío?",
+      "a": "El BMS de las baterías LiFePO4 bloquea tanto la carga solar como la AC por debajo de 0 °C (32 °F) para proteger las celdas. Debes mantener la estación en un ambiente templado dentro de casa o el vehículo."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Es mejor conectar paneles en serie o paralelo en días nublados para carga dual?",
+      "a": "En invierno conviene conectar dos paneles de 100W en serie (en estaciones de 50V–60V) para sumar ~44V y arrancar el MPPT incluso con luz difusa, vigilando no superar el límite de voltaje por el frío."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-estaciones-limite-150v/",
-    "/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-paneles-100w/",
-    "/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-paneles-200w/"
+    "/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-verano-y-calor/",
+    "/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-estaciones-limite-28v/",
+    "/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-paneles-100w/",
+    "/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-invierno-y-nubes/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/cargar-estacion-por-solar-y-corriente-ac-al-mismo-tiempo-invierno-y-nubes.webp"
 }

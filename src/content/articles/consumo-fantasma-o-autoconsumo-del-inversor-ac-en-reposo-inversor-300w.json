@@ -4,144 +4,119 @@
   "path": "/potencia-pico-xboost-y-electrodomesticos/consumo-fantasma-o-autoconsumo-del-inversor-ac-en-reposo-inversor-300w/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "consumo fantasma o autoconsumo del inversor ac en reposo inversor 300w",
   "title": "Cuántos Wh Consume el Inversor AC Encendido sin Nada Conectado (en Inversores de 300W)",
-  "seoTitle": "Cuántos Wh Consume el Inversor AC Encendido sin Nada Conectado (en Inversores de 300W) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cuántos Wh Consume el Inversor AC Encendido sin Nada Conectado (en Inversores de 300W): Comportamiento de potencia y arranque en inversores de 300w. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cuántos Wh Consume el Inversor AC Encendido sin Nada Conectado (en Inversores de 300W): Comportamiento de potencia y arranque en inversores de 300w (Operación sin disparos de sobrecarga Overload).",
-  "quickAnswer": "Respecto a Cuántos Wh Consume el Inversor AC Encendido sin Nada Conectado (en Inversores de 300W), la clave práctica es Operación sin disparos de sobrecarga Overload (Comportamiento de potencia y arranque en inversores de 300w). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
-  "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
+  "seoTitle": "Cuántos Wh Consume el Inversor AC Encendido sin Nada Conectado (en Inversores de 300W) | guiadeenergiaportatil.com",
+  "metaDescription": "Cuánto consume un inversor AC de 300W en reposo sin nada conectado. Cifras reales en Wh, por qué drena la batería y cómo evitarlo usando puertos USB-C y 12V.",
+  "excerpt": "Descubre cuántos Wh consume un inversor de 300W encendido en vacío, por qué la pantalla marca 0W mientras drena la batería y cómo duplicar tu autonomía usando puertos DC.",
+  "quickAnswer": "Un inversor AC de **300W** encendido sin carga conectada consume entre **8Wh y 15Wh por cada hora** debido a su electrónica interna, drenando hasta la mitad de una batería de **300Wh** en una noche. Apaga siempre el botón **AC** cuando no lo uses y alimenta routers o laptops por **12V DC** o **USB-C PD**.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Eye-level realistic camping and residential backup action photograph: portable LiFePO4 power station and foldable solar setup demonstrating consumo fantasma o autoconsumo del inversor ac en reposo inversor 300w highlighting consumo fantasma o autoconsumo del inversor ac en reposo inversor 300w, on a cedar picnic table next to camping mugs and camera batteries, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Close-up ergonomic grip and control panel perspective in crisp daylight: realistic scene illustrating 'Cuántos Wh Consume el Inversor AC Encendido sin Nada Conectado (en Inversores de 300W)' (consumo fantasma o autoconsumo del inversor ac en reposo inversor 300w) for guiadeenergiaportatil.com, featuring equipment in warm sand beige with matte black hardware, on a clean stone countertop with neatly arranged accessories, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cuántos Wh Consume el Inversor AC Encendido sin Nada Conectado (en Inversores de 300W)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cuántos Wh Consume el Inversor AC Encendido sin Nada Conectado (en Inversores de 300W)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Comportamiento de potencia y arranque en inversores de 300w** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Operación sin disparos de sobrecarga Overload**)."
+      "text": "Dejas encendida una estación compacta de **300W** (de **256Wh a 300Wh**) toda la noche con el botón AC activado solo para mantener un router de **12W** o una lámpara LED pequeña. Al despertar, la batería está al **15 %** aunque el router apenas debía consumir la tercera parte de la capacidad: el culpable es el autoconsumo silencioso del inversor en reposo."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cuántos Wh Consume el Inversor AC Encendido sin Nada Conectado (en Inversores de 300W)"
+      "text": "Cuántos Wh consume realmente un inversor de 300W en vacío"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Comportamiento de potencia y arranque en inversores de 300w**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Operación sin disparos de sobrecarga Overload",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Mantener activo el circuito inversor de **120V AC** en una estación de **300W** requiere alimentar osciladores, circuitos de control y transformadores internos, lo que genera un consumo fantasma constante de entre **8W y 15W** cada hora (**8Wh a 15Wh por hora**), incluso sin absolutamente nada enchufado. En **10 horas** de noche, ese gasto en vacío consume entre **80Wh y 150Wh**, es decir, hasta la mitad de una batería de **300Wh**. Puedes contrastar este impacto con lo que ocurre en equipos medianos revisando el comportamiento de cargas en [inversores de 600W](/potencia-pico-xboost-y-electrodomesticos/factor-de-potencia-va-vs-watts-reales-en-inversores-inversor-600w/) y qué [electrodomésticos jamás conectar a estaciones de 300W](/potencia-pico-xboost-y-electrodomesticos/que-electrodomesticos-nunca-conectar-a-estacion-300w-o-600w-inversor-300w/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cuántos Wh Consume el Inversor AC Encendido sin Nada Conectado (en Inversores de 300W)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Escenario de uso (batería ~300Wh)",
+        "Consumo carga (W)",
+        "Autoconsumo inversor AC (W)",
+        "Autonomía real aproximada"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Botón AC encendido sin nada conectado",
+          "0W",
+          "10W–14W",
+          "Se agota en 20–28 horas sin usar nada"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Router 12W conectado por toma AC",
+          "12W",
+          "10W–14W + conversión",
+          "~10 a 12 horas reales"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Router 12W conectado por puerto DC 12V",
+          "12W",
+          "<1W (inversor apagado)",
+          "~21 a 23 horas reales"
+        ],
+        [
+          "Laptop 45W por USB-C PD (AC apagado)",
+          "45W",
+          "<1W (inversor apagado)",
+          "~5.5 a 6 horas reales"
         ]
-      ]
+      ],
+      "caption": "Impacto del autoconsumo AC en vacío frente al uso de puertos DC en una estación de 300Wh / 300W"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cuántos Wh Consume el Inversor AC Encendido sin Nada Conectado (en Inversores de 300W)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Comportamiento de potencia y arranque en inversores de 300w, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Operación sin disparos de sobrecarga Overload)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Cómo eliminar el consumo fantasma en estaciones portátiles de 300W"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "**Apaga siempre el botón AC cuando no lo uses:** las salidas AC, DC y USB tienen interruptores independientes; si la luz del botón AC sigue encendida, la batería sigue drenándose.",
+        "**Activa el apagado automático (AC Auto-Off):** configura desde la app o el panel el tiempo de espera (por ejemplo, **1 o 2 horas** sin carga) para que el inversor se desconecte solo si olvidas apagarlo.",
+        "**Sustituye cargadores de pared por cables USB-C PD o DC:** cargar celulares, tablets, drones o routers por los puertos nativos DC evita encender el inversor y duplica la autonomía en salidas de fin de semana."
       ]
     },
     {
+      "type": "h2",
+      "text": "Por qué la pantalla marca 0W mientras la batería sigue bajando"
+    },
+    {
+      "type": "p",
+      "text": "La mayoría de estaciones de **300W** filtran en su pantalla digital los consumos inferiores a **3W–5W** o excluyen el autoconsumo interno de la placa del inversor para mostrar únicamente la carga entregada al usuario. Por eso la pantalla indica **0W** de salida mientras el porcentaje de carga cae un **3 % a 5 % cada hora**. Para optimizar cada watt-hora de tus equipos portátiles, consulta nuestra biblioteca técnica de [potencia pico, X-Boost y electrodomésticos](/potencia-pico-xboost-y-electrodomesticos/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Si viajas con una estación compacta de 300W o de 99Wh para avión y solo alimentas laptops, cámaras y routers, mantén el inversor AC apagado todo el viaje: obtendrás hasta un 40 % más de energía utilizable por USB-C PD de 100W.",
+      "title": "Máxima autonomía en salidas de mochila"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Buscas una estación compacta **LiFePO4** de **300W** o **512Wh** con alta eficiencia en puertos **USB-C PD**? Consulta al Asesor IA o revisa disponibilidad actual en las tarjetas de Amazon integradas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cuántos Wh Consume el Inversor AC Encendido sin Nada Conectado (en Inversores de 300W)?",
-      "a": "El parámetro clave de referencia es Operación sin disparos de sobrecarga Overload, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Cuántos watts gasta un inversor de 300W encendido sin nada enchufado?",
+      "a": "Un inversor de 300W encendido en vacío suele consumir entre 8W y 15W por hora (8Wh a 15Wh cada hora), lo que equivale a perder entre un 3 % y un 5 % de una batería de 300Wh por hora sin conectar ningún aparato."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Es normal que la pantalla marque 0W pero la batería baje con el botón AC encendido?",
+      "a": "Sí. La pantalla suele mostrar únicamente la potencia que sale por los enchufes hacia tus dispositivos y omite el gasto interno de los circuitos del inversor, haciendo parecer que el consumo es cero mientras la batería se descarga."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Los puertos USB-C y 12V DC también tienen consumo fantasma alto?",
+      "a": "No. Cuando conectas equipos únicamente a los puertos USB-A, USB-C o la toma de 12V tipo encendedor, el inversor AC permanece completamente apagado y el autoconsumo interno cae a menos de 1W."
     }
   ],
   "related": [
-    "/potencia-pico-xboost-y-electrodomesticos/",
-    "/potencia-pico-xboost-y-electrodomesticos/funcionamiento-de-aire-acondicionado-portatil-en-bateria-2000wh-inversor-600w/",
-    "/potencia-pico-xboost-y-electrodomesticos/funcionamiento-de-aire-acondicionado-portatil-en-bateria-2000wh-inversor-1000w/",
-    "/potencia-pico-xboost-y-electrodomesticos/funcionamiento-de-aire-acondicionado-portatil-en-bateria-2000wh-inversor-1500w/"
+    "/potencia-pico-xboost-y-electrodomesticos/factor-de-potencia-va-vs-watts-reales-en-inversores-inversor-600w/",
+    "/potencia-pico-xboost-y-electrodomesticos/factor-de-potencia-va-vs-watts-reales-en-inversores-inversor-1800w/",
+    "/potencia-pico-xboost-y-electrodomesticos/factor-de-potencia-va-vs-watts-reales-en-inversores-motores-compresores/",
+    "/potencia-pico-xboost-y-electrodomesticos/que-electrodomesticos-nunca-conectar-a-estacion-300w-o-600w-inversor-300w/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/consumo-fantasma-o-autoconsumo-del-inversor-ac-en-reposo-inversor-300w.webp"
 }

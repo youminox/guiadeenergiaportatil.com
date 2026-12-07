@@ -4,144 +4,122 @@
   "path": "/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-balcon-departamento/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "diferencia entre voc vmp imp e isc en panel solar balcon departamento",
   "title": "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Balcón de Departamento)",
-  "seoTitle": "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Balcón de Departamento) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Balcón de Departamento): Análisis MPPT aplicado en balcón de departamento. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Balcón de Departamento): Análisis MPPT aplicado en balcón de departamento (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Balcón de Departamento), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado en balcón de departamento). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Balcón de Departamento) | guiadeenergiaportatil.com",
+  "metaDescription": "Voc, Vmp, Imp e Isc en paneles solares para balcón de departamento: cómo evitar caídas de corriente Imp por sombras parciales y elegir paralelo o serie.",
+  "excerpt": "Aprende cómo cambian Voc, Vmp, Imp e Isc al instalar paneles solares en el balcón de un departamento y por qué el cableado en paralelo resiste mejor las sombras urbanas.",
+  "quickAnswer": "En balcones con sombras parciales, conectar dos paneles en paralelo protege el Imp del módulo soleado y mantiene el Voc bajo (~22V–24V), mientras la serie colapsa la corriente ante cualquier sombra. El Isc (~6A–12A) define la capacidad segura del cable pasaventana hacia tu estación.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-220w-bifacial-solar",
-    "ecoflow-delta-2",
-    "cable-solar-mc4-xt60i"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Low-angle outdoor photograph looking across monocrystalline solar panels toward the station LCD: portable LiFePO4 power station and foldable solar setup demonstrating diferencia entre voc vmp imp e isc en panel solar balcon departamento highlighting diferencia entre voc vmp imp e isc en panel solar balcon departamento, on a neat workshop bench beside a digital wattmeter and 10AWG MC4 cables, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Close-up ergonomic grip and control panel perspective in crisp daylight: realistic scene illustrating 'Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Balcón de Departamento)' (diferencia entre voc vmp imp e isc en panel solar balcon departamento) for guiadeenergiaportatil.com, featuring equipment in sleek titanium silver with carbon-gray texture, on a light terrazzo surface in a contemporary living space, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Balcón de Departamento)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Balcón de Departamento)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado en balcón de departamento** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "Colgar o apoyar paneles solares en el **balcón de un departamento** para respaldar un router, una laptop o una refrigeradora portátil durante cortes de luz impone un reto eléctrico único: las barandas metálicas, los toldos y los edificios vecinos proyectan **sombras parciales** cambiantes a lo largo del día. Comprender cómo reaccionan **Voc**, **Vmp**, **Imp** e **Isc** ante esas sombras evita gastar en arreglos que rinden la mitad de lo esperado."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Balcón de Departamento)"
+      "text": "Por qué el paralelo protege tu Imp frente a las sombras de la baranda"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado en balcón de departamento**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "Si conectas dos paneles en serie en un balcón estrecho y la sombra de una columna tapa apenas el **20 %** de uno de ellos, el **Imp** de toda la serie cae al nivel del módulo sombreado, desplomando la carga de ambos paneles. En cambio, al conectarlos en **paralelo**, cada panel mantiene su propio **Imp** independiente: el módulo soleado entrega sus **5A–9A** completos mientras el sombreado aporta lo que puede, manteniendo el **Voc** y el **Vmp** bajos y seguros. Esta ventaja convierte al paralelo en el rey de los balcones, siempre que el **Imp** combinado quepa en tu estación (por ejemplo, **15A** en la **DELTA 2**). Revisa cómo afecta el frío en [estaciones de 50V–60V](/compatibilidad-solar-mppt-y-carga/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-estaciones-limite-50v-60v/)."
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Voc, Vmp e Isc al pasar el cable por la ventana hacia el interior"
+    },
+    {
+      "type": "p",
+      "text": "En departamentos se suelen usar cables planos pasaventana o extensiones de **3 a 5 metros** para dejar la estación protegida en la sala. Con un solo panel de **200W** (**Vmp ~19V**, **Imp ~10.5A**), el **Voc** ronda **22V–25V**, un voltaje completamente seguro para manipular dentro de casa. Además, el **Isc** (~**11.5A**) exige que el cable plano pasaventana sea de buena sección equivalente (idealmente **10 AWG** o **12 AWG** en el tramo largo) para que el calor en el marco de la ventana no desperdicie vatios. Si usas paneles de mayor tamaño, consulta el comportamiento de [200W–220W en frío](/compatibilidad-solar-mppt-y-carga/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-paneles-200w/) y en [verano a +35 °C](/compatibilidad-solar-mppt-y-carga/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-verano-y-calor/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Balcón de Departamento)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Configuración en balcón",
+        "Voc / Vmp resultante",
+        "Imp total con sombra parcial",
+        "Recomendación por tipo de estación"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "2 × 100W en serie",
+          "~44V Voc / ~36V Vmp",
+          "Cae a ~1.5A (todo el arreglo)",
+          "Evitar si hay sombras de barrotes o edificios"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "2 × 100W en paralelo",
+          "~22V Voc / ~18V Vmp",
+          "~5.4A + ~1.5A = ~6.9A útiles",
+          "Ideal para balcones y estaciones de 50V–60V (10A–15A)"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "1 × 200W independiente",
+          "~24V Voc / ~20V Vmp",
+          "Depende de los diodos bypass",
+          "Práctico si cabe horizontal en la baranda"
         ]
-      ]
+      ],
+      "caption": "Comportamiento eléctrico de 2 paneles de 100W en balcón con sombra parcial en uno de ellos"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Balcón de Departamento)"
+      "text": "Pasos para optimizar la etiqueta de tu panel en un balcón urbano"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Elige paneles con diodos bypass integrados",
+          "text": "Los diodos puentean una fila sombreada reduciendo el Vmp en lugar de anular todo el Imp del módulo."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado en balcón de departamento, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
+          "name": "Prioriza conexión en paralelo si usas dos módulos",
+          "text": "Mantienes el Voc seguro (~22V) y evitas que la sombra de la baranda bloquee el Imp del segundo panel."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Revisa el ángulo de inclinación en la baranda",
+          "text": "Montar el panel completamente vertical a 90° reduce el Imp al mediodía; inclinarlo 30°–45° mejora la cosecha como explicamos en [inclinación exacta en estaciones de 28V](/compatibilidad-solar-mppt-y-carga/inclinacion-y-orientacion-exacta-del-panel-plegable-por-hora-estaciones-limite-28v/)."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "En un balcón, incluso la sombra del espesor de una baranda metálica atravesando un panel puede activar el recorte de corriente Imp si el módulo carece de diodos bypass bien distribuidos.",
+      "title": "El impacto oculto de los barrotes del balcón"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Consulta paneles ligeros de **100W y 200W** y cables pasaventana MC4 en las tarjetas de Amazon de esta página, o planifica tu respaldo eléctrico doméstico en el [hub de compatibilidad solar](/compatibilidad-solar-mppt-y-carga/)."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (en Balcón de Departamento)?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Es mejor conectar dos paneles en serie o en paralelo en un balcón con sombras?",
+      "a": "En la mayoría de balcones conviene conectarlos en paralelo, ya que la sombra de barandas o edificios vecinos no tumba el Imp del panel que sigue al sol y el Voc se mantiene en unos seguros ~22V–24V."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Una sombra delgada de la baranda realmente afecta tanto al Imp?",
+      "a": "Sí, la sombra de un solo barrote puede reducir el Imp de toda una fila de celdas. Instalar el panel ligeramente inclinado por fuera o por encima de la baranda evita que los barrotes crucen las células."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Puedo usar un cable plano pasaventana con un panel de 200W de 11A de Imp?",
+      "a": "Un cable plano estándar sirve para 100W–200W (~5A–11A Imp) sin problema, pero asegúrate de que su sección soporte al menos el Isc del panel (~12A–15A) para evitar calentamientos en el marco de la ventana."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-paneles-400w/",
-    "/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-invierno-y-nubes/",
-    "/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-verano-y-calor/"
+    "/compatibilidad-solar-mppt-y-carga/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-estaciones-limite-50v-60v/",
+    "/compatibilidad-solar-mppt-y-carga/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-paneles-200w/",
+    "/compatibilidad-solar-mppt-y-carga/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-verano-y-calor/",
+    "/compatibilidad-solar-mppt-y-carga/inclinacion-y-orientacion-exacta-del-panel-plegable-por-hora-estaciones-limite-28v/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-balcon-departamento.webp"
 }

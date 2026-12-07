@@ -3,145 +3,119 @@
   "pillar": "conectores-cables-inversores-y-voltaje",
   "path": "/conectores-cables-inversores-y-voltaje/puerto-usb-a-carga-rapida-qc3-vs-usb-c-bidireccional-anker-solix/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "puerto usb a carga rapida qc3 vs usb c bidireccional anker solix",
   "title": "USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en Anker SOLIX)",
-  "seoTitle": "USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en Anker SOLIX) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en Anker SOLIX): Compatibilidad eléctrica y de conectores en anker solix. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en Anker SOLIX): Compatibilidad eléctrica y de conectores en anker solix (Conexión limpia sin cuellos de botella ni pérdida térmica).",
-  "quickAnswer": "Respecto a USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en Anker SOLIX), la clave práctica es Conexión limpia sin cuellos de botella ni pérdida térmica (Compatibilidad eléctrica y de conectores en anker solix). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en Anker SOLIX) | guiadeenergiaportatil.com",
+  "metaDescription": "USB-A vs USB-C bidireccional en Anker SOLIX: guía técnica de carga PD 3.1 de 140W en la C300, puertos de la C1000 y cables EPR recomendados.",
+  "excerpt": "Descubre cómo funciona el USB-C bidireccional de 140W PD 3.1 en Anker SOLIX C300 frente a los puertos USB-A y USB-C de salida en la SOLIX C1000.",
+  "quickAnswer": "Anker SOLIX ofrece puertos USB-A unidireccionales de 12W y, en modelos compactos como la SOLIX C300 (288Wh), integra puertos USB-C bidireccionales de hasta 140W PD 3.1 (280W combinados en la versión DC). La SOLIX C1000 (1056Wh), en cambio, reserva sus USB-C de 100W solo para salida.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "cable-solar-mc4-xt60i",
-    "cable-mc4-dc7909-dc8020",
-    "ecoflow-delta-2"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Eye-level realistic camping and residential backup action photograph: portable LiFePO4 power station and foldable solar setup demonstrating puerto usb a carga rapida qc3 vs usb c bidireccional anker solix highlighting puerto usb a carga rapida qc3 vs usb c bidireccional anker solix, in a cozy family living room next to a floor lamp and charging cables, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en Anker SOLIX)' (puerto usb a carga rapida qc3 vs usb c bidireccional anker solix) for guiadeenergiaportatil.com, featuring equipment in deep navy blue with satin metallic trim, on a solid oak workbench in a tidy modern home space, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en Anker SOLIX)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en Anker SOLIX)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Compatibilidad eléctrica y de conectores en anker solix** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conexión limpia sin cuellos de botella ni pérdida térmica**)."
+      "text": "Pocas marcas dominan la ingeniería de **USB Power Delivery** como **Anker**, y su división **SOLIX** lo demuestra llevando la carga **USB-C bidireccional** hasta los **140W (PD 3.1)** en modelos portátiles de viaje, mientras mantiene puertos **USB-A** para accesorios clásicos. Si dudas entre cargar una **Anker SOLIX C300 DC** con el cargador de tu MacBook o confiar en la **Anker SOLIX C1000** de **1056Wh** con carga **UltraFast AC**, conocer la dirección real de cada puerto evita sorpresas en ruta."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en Anker SOLIX)"
+      "text": "USB-A tradicional frente a USB-C bidireccional PD 3.1 en Anker SOLIX"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Compatibilidad eléctrica y de conectores en anker solix**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conexión limpia sin cuellos de botella ni pérdida térmica",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "En la gama **Anker SOLIX**, los puertos **USB-A** suelen operar a **12W (5V/2.4A)** o **18W QC3.0** exclusivamente como salida para sensores, relojes o teléfonos básicos. El salto tecnológico está en sus puertos **USB-C**: mientras la **SOLIX C1000** (**1056Wh / 1800W**, **2400W SurgePad**) ofrece dos puertos USB-C de salida (**100W** y **30W**) y recarga rápida por AC en **58 minutos**, la compacta **SOLIX C300 DC** (**288Wh**) incorpora puertos **USB-C bidireccionales de hasta 140W** bajo el estándar **PD 3.1 (28V/5A)**. Incluso permite combinar dos entradas USB-C de 140W para alcanzar **280W** de recarga total. Para comparar otras plataformas, visita el [hub de conectores, cables, inversores y voltaje](/conectores-cables-inversores-y-voltaje/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en Anker SOLIX)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Modelo Anker SOLIX",
+        "Puertos USB-A (Salida)",
+        "Puertos USB-C PD",
+        "Carga de la estación por USB-C"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "SOLIX C300 DC (288Wh)",
+          "2x USB-A 12W (solo salida)",
+          "2x 140W In/Out + 1x 100W Out + 1x 15W Out",
+          "Sí, hasta 140W (o 280W dual) bidireccional"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "SOLIX C300 AC (288Wh)",
+          "1x USB-A 12W (solo salida)",
+          "1x 140W In/Out + 1x 140W Out + 1x 15W Out",
+          "Sí, hasta 140W bidireccional PD 3.1"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "SOLIX C1000 (1056Wh)",
+          "2x USB-A 12W (solo salida)",
+          "1x 100W Out + 1x 30W Out",
+          "No (recarga AC UltraFast 1300W / Solar 600W)"
         ]
-      ]
+      ],
+      "caption": "Arquitectura de puertos USB en la línea Anker SOLIX"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en Anker SOLIX)"
+      "text": "Requisitos de cableado y cargadores para aprovechar los 140W bidireccionales"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Compatibilidad eléctrica y de conectores en anker solix, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conexión limpia sin cuellos de botella ni pérdida térmica)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "type": "p",
+      "text": "Para exprimir la recarga bidireccional de **140W** en una **Anker SOLIX C300**, un cable **USB-C de 100W (5A)** convencional no basta: el estándar **PD 3.1 (Extended Power Range - EPR)** requiere un cable certificado para **240W (48V/5A)** con chip E-Marker de nueva generación y un cargador **GaN de 140W**. Si conectas un cargador de 65W o 100W, la estación negociará sin problema a esa potencia inferior, pero tardará más tiempo en completar sus **288Wh**. Esta flexibilidad convierte a la C300 en una aliada ideal si también revisas nuestra guía de [USB-A QC3.0 vs USB-C bidireccional con paneles solares](/conectores-cables-inversores-y-voltaje/puerto-usb-a-carga-rapida-qc3-vs-usb-c-bidireccional-paneles-solares/)."
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "**Un solo cargador para todo el viaje**: lleva un adaptador GaN de 100W o 140W para cargar tanto tu portátil como tu SOLIX C300.",
+        "**Recarga dual de 280W**: en la C300 DC puedes enchufar dos cargadores de 140W a la vez y pasar del 0 % al 80 % en aproximadamente 1 hora sin toma AC.",
+        "**Cero ruido de ventilación**: en cargas USB-C de 65W–100W la estación opera de forma silenciosa, perfecta para mesas de noche o tiendas de campaña.",
+        "**Compatibilidad solar directa**: puedes recargar la C300 con paneles plegables que tengan salida USB-C PD integrada sin adaptadores XT60, aunque la entrada XT60 soporta hasta 100W solares con MPPT."
       ]
     },
     {
+      "type": "h2",
+      "text": "Cómo elegir entre carga USB-C bidireccional y carga UltraFast AC en campo"
+    },
+    {
+      "type": "p",
+      "text": "Si tu prioridad es alimentar una refrigeradora portátil de 12V o respaldar un router durante un apagón prolongado, la **Anker SOLIX C1000** (**1056Wh / 1800W**) y su entrada **AC UltraFast** en **58 minutos** resultan imbatibles, complementando con sus salidas USB-C de 100W para electrónica. En cambio, para mochileros, fotógrafos o viajeros en camper que buscan ligereza y recarga directa desde el alternador o cargadores GaN, el ecosistema **USB-C bidireccional** de la serie **C300** elimina la dependencia de enchufes pesados. Puedes ampliar cómo rinden estas conexiones en ruta en [50Hz vs 60Hz en carga desde auto o camper](/conectores-cables-inversores-y-voltaje/diferencia-frecuencia-50hz-vs-60hz-en-estaciones-portatiles-carga-vehiculo/) y comparar su comportamiento frente a [USB-A QC3.0 vs USB-C bidireccional en EcoFlow](/conectores-cables-inversores-y-voltaje/puerto-usb-a-carga-rapida-qc3-vs-usb-c-bidireccional-ecoflow/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Para alcanzar los 140W bidireccionales en Anker SOLIX C300 debes usar un cable USB-C certificado para 240W (PD 3.1 EPR). Un cable estándar de 100W limitará la velocidad máxima a 100W aunque tu cargador sea de 140W.",
+      "title": "Requisito de cable EPR para PD 3.1 (140W)"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Consulta disponibilidad actual y características completas de Anker SOLIX C1000, C300 y cables USB-C de 240W en las tarjetas de Amazon integradas en esta página, o pide ayuda al Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor USB-A QC3.0 vs USB-C Bidireccional: Cómo Cargar la Propia Estación por USB-C (en Anker SOLIX)?",
-      "a": "El parámetro clave de referencia es Conexión limpia sin cuellos de botella ni pérdida térmica, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Qué modelos de Anker SOLIX se pueden cargar por USB-C?",
+      "a": "La Anker SOLIX C300 DC y C300 AC integran puertos USB-C bidireccionales de hasta 140W. En contraste, la Anker SOLIX C1000 (1056Wh) utiliza sus puertos USB-C de 100W y 30W exclusivamente como salidas de energía."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Cuánto tarda en cargarse la Anker SOLIX C300 por USB-C?",
+      "a": "Con un cargador PD 3.1 de 140W y cable EPR, la SOLIX C300 (288Wh) tarda unas 2 horas y media. Si utilizas dos entradas USB-C de 140W simultáneas en la C300 DC (280W totales), se recarga en poco más de 1 hora."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Puedo usar un cargador de laptop de 65W en el puerto de 140W de Anker SOLIX?",
+      "a": "No es peligroso; el protocolo USB-C Power Delivery negocia automáticamente el voltaje y amperaje máximo seguro. Si usas un cargador de 65W, la estación tomará alrededor de 65W sin dañar la batería LiFePO4 ni el adaptador."
     }
   ],
   "related": [
-    "/conectores-cables-inversores-y-voltaje/",
-    "/conectores-cables-inversores-y-voltaje/que-es-salida-12v-regulada-vs-no-regulada-refrigeradoras-eeuu-120v/",
-    "/conectores-cables-inversores-y-voltaje/onda-sinusoidal-pura-vs-onda-modificada-equipos-sensibles-ecoflow/",
-    "/conectores-cables-inversores-y-voltaje/onda-sinusoidal-pura-vs-onda-modificada-equipos-sensibles-jackery/"
+    "/conectores-cables-inversores-y-voltaje/diferencia-frecuencia-50hz-vs-60hz-en-estaciones-portatiles-paneles-solares/",
+    "/conectores-cables-inversores-y-voltaje/diferencia-frecuencia-50hz-vs-60hz-en-estaciones-portatiles-carga-vehiculo/",
+    "/conectores-cables-inversores-y-voltaje/puerto-usb-a-carga-rapida-qc3-vs-usb-c-bidireccional-ecoflow/",
+    "/conectores-cables-inversores-y-voltaje/puerto-usb-a-carga-rapida-qc3-vs-usb-c-bidireccional-paneles-solares/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/puerto-usb-a-carga-rapida-qc3-vs-usb-c-bidireccional-anker-solix.webp"
 }

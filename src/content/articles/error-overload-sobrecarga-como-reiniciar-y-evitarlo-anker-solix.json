@@ -4,144 +4,122 @@
   "path": "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-anker-solix/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "error overload sobrecarga como reiniciar y evitarlo anker solix",
   "title": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Anker SOLIX)",
-  "seoTitle": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Anker SOLIX) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Anker SOLIX): Diagnóstico técnico paso a paso en anker solix. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Anker SOLIX): Diagnóstico técnico paso a paso en anker solix (Recuperación rápida y operación segura sin riesgos).",
-  "quickAnswer": "Respecto a Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Anker SOLIX), la clave práctica es Recuperación rápida y operación segura sin riesgos (Diagnóstico técnico paso a paso en anker solix). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Anker SOLIX) | guiadeenergiaportatil.com",
+  "metaDescription": "Soluciona el error Overload en Anker SOLIX: límites de 1800W y SurgePad de 2400W, efecto de la carga UltraFast y pasos para resetear la salida AC.",
+  "excerpt": "Aprende por qué aparece Overload en Anker SOLIX C1000 y modelos compactos, cómo actúa SurgePad hasta 2400W y los pasos seguros para resetear la salida AC.",
+  "quickAnswer": "En Anker SOLIX, el error Overload salta al rebasar la potencia continua (300W–1800W) o el techo SurgePad (hasta 2400W en C1000), o cuando un motor exige un pico superior. Desenchufa la carga, apaga y reenciende el botón AC y ejecuta un reinicio de 10 segundos si el bloqueo persiste.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Over-the-shoulder lifestyle photograph connecting a portable fridge or Wi-Fi router: portable LiFePO4 power station and foldable solar setup demonstrating error overload sobrecarga como reiniciar y evitarlo anker solix highlighting error overload sobrecarga como reiniciar y evitarlo anker solix, in a modern kitchen beside a household refrigerator and espresso setup, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Anker SOLIX)' (error overload sobrecarga como reiniciar y evitarlo anker solix) for guiadeenergiaportatil.com, featuring equipment in deep navy blue with satin metallic trim, in a clean modern garage or studio corner with slate flooring, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Anker SOLIX)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Anker SOLIX)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Diagnóstico técnico paso a paso en anker solix** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Recuperación rápida y operación segura sin riesgos**)."
+      "text": "Conectas un aparato exigente a tu **Anker SOLIX C1000** o a un modelo compacto de la serie **SOLIX**, escuchas un clic interno del relé y aparece la advertencia de **Overload** en el display frontal. Gracias a la arquitectura **SurgePad**, estas estaciones soportan picos muy por encima de su potencia nominal, pero cuando el consumo sostenido o la temperatura de trabajo superan la curva de seguridad, el inversor desconecta la salida **AC** para proteger los componentes internos."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Anker SOLIX)"
+      "text": "Cómo funciona SurgePad (2400W) en Anker SOLIX y cuándo dispara Overload"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Diagnóstico técnico paso a paso en anker solix**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
+      "text": "La **Anker SOLIX C1000** (**1056Wh**) entrega **1800W** continuos en **AC** y activa automáticamente **SurgePad** para sostener cargas de hasta **2400W** mediante ajuste controlado de tensión. El error **Overload** se dispara en dos escenarios concretos: primero, cuando conectas un equipo cuya demanda supera incluso los **2400W** (o una suma de aparatos por encima de ese techo); segundo, cuando una carga inductiva de alto arranque (como un compresor o bomba de agua) exige una corriente instantánea que excede la respuesta de **SurgePad**, o cuando la unidad trabaja en ambientes calurosos y reduce su margen de salida. Si también experimentas cortes en días de calor extremo mientras usas paneles, revisa nuestra guía sobre [0W con panel solar en climas calurosos](/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-alta-temperatura/) y las recomendaciones de [sobrecarga en BLUETTI AC y EB](/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-bluetti-ac-eb/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Modelo Anker SOLIX",
+        "Potencia AC nominal",
+        "Límite SurgePad",
+        "Motivo habitual de Overload"
+      ],
+      "rows": [
+        [
+          "SOLIX C300 / C800",
+          "300W / 1200W",
+          "600W / 1600W",
+          "Secadores, cafeteras o herramientas que superan el techo SurgePad"
+        ],
+        [
+          "SOLIX C1000 (1056Wh)",
+          "1800W continuos",
+          "2400W SurgePad",
+          "Dos electrodomésticos térmicos simultáneos o motor con pico >2400W"
+        ],
+        [
+          "Modo UPS / Carga AC rápida UltraFast",
+          "1800W salida / 1000W–1300W entrada",
+          "Según protección térmica interna",
+          "Carga pesada en AC mientras recarga a máxima velocidad en ambiente cálido"
+        ]
+      ],
+      "caption": "Umbrales de potencia, SurgePad y causas de corte en Anker SOLIX"
+    },
+    {
+      "type": "h2",
+      "text": "El botón de reset del inversor y la relación con el flujo de aire en SOLIX"
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Dato clave verificado: Recuperación rápida y operación segura sin riesgos",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "Un detalle clave del diseño unibody de **Anker SOLIX C1000** es que combina carga **UltraFast AC** en **58 minutos** con una salida de **1800W**: si exiges el máximo del inversor en un espacio cerrado mientras recargas desde la pared, el calor interno limita la capacidad de **SurgePad** y adelanta el corte por sobrecarga o temperatura. Si el problema te sucede al combinar carga fotovoltaica y consumo alto, conviene consultar el [hub de mantenimiento y seguridad eléctrica](/mantenimiento-errores-y-seguridad-electrica/).",
+      "title": "Deja respirar los laterales durante cargas >1500W"
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
-    },
-    {
-      "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Anker SOLIX)",
-      "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
-      ],
-      "rows": [
-        [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
-        ],
-        [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
-        ],
-        [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Anker SOLIX)"
+      "text": "Procedimiento para reiniciar la salida AC de Anker SOLIX tras Overload"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Desconecta las cargas de las tomas frontales AC",
+          "text": "Retira el enchufe del electrodoméstico o regleta que generó la alerta antes de reactivar el puerto."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Diagnóstico técnico paso a paso en anker solix, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Recuperación rápida y operación segura sin riesgos)."
+          "name": "Pulsa el botón AC para apagar y limpiar la advertencia",
+          "text": "Presiona el botón de salida AC para apagar el inversor, espera 10 segundos y vuelve a pulsarlo para comprobar si el icono desaparece."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Aplica un reinicio completo desde el botón de encendido / Reset",
+          "text": "Si el icono permanece bloqueado, mantén presionado el botón principal de encendido durante 10 segundos hasta que el display se apague por completo y reinicia tras 30 segundos."
+        },
+        {
+          "name": "Verifica alertas y temperatura en la app Anker",
+          "text": "Abre la aplicación móvil para confirmar si el corte fue por exceso de vatios puro o por reducción térmica de potencia y distribuye las cargas por turnos."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
-    },
-    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Buscas confirmar si la Anker SOLIX C1000 soporta tus herramientas o electrodomésticos de respaldo? Consulta al Asesor IA del sitio o revisa disponibilidad actual en las tarjetas de Amazon integradas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (en Anker SOLIX)?",
-      "a": "El parámetro clave de referencia es Recuperación rápida y operación segura sin riesgos, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Por qué mi Anker SOLIX C1000 marca Overload si el aparato dice 2000W y tiene SurgePad de 2400W?",
+      "a": "SurgePad permite sostener cargas resistivas de hasta 2400W en la SOLIX C1000, pero si el aparato supera ese techo o es un motor con un pico de arranque muy alto que no tolera ajuste de voltaje, el inversor corta por Overload."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Cómo quito la advertencia de sobrecarga en la pantalla de Anker SOLIX?",
+      "a": "Desenchufa todo, pulsa el botón AC para apagar la salida y, si la alerta sigue en pantalla, mantén pulsado el botón de encendido principal durante 10 segundos para hacer un reinicio completo."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Cómo evito que se repita el corte por Overload en una SOLIX C1000?",
+      "a": "Conecta cargas pesadas una a la vez, deja al menos 15 cm libres en las rejillas de ventilación y evita recargar en modo UltraFast AC en habitaciones muy calurosas mientras usas aparatos de más de 1500W."
     }
   ],
   "related": [
-    "/mantenimiento-errores-y-seguridad-electrica/",
-    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-cortes-de-luz-hogar/",
-    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-camping-exteriores/",
-    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-carga-solar/"
+    "/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-alta-temperatura/",
+    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-bluetti-ac-eb/",
+    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-carga-solar/",
+    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-alta-temperatura/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/error-overload-sobrecarga-como-reiniciar-y-evitarlo-anker-solix.webp"
 }

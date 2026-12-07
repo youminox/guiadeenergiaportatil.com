@@ -4,144 +4,122 @@
   "path": "/cortes-de-luz-y-respaldo-en-casa/mantener-acuario-oxigenador-y-calentador-en-corte-electrico-apagon-24-horas/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "mantener acuario oxigenador y calentador en corte electrico apagon 24 horas",
   "title": "Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Cortes de 24 Horas Completas)",
-  "seoTitle": "Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Cortes de 24 Horas Completas) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Cortes de 24 Horas Completas): Protocolo técnico práctico para en cortes de 24 horas completas. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Cortes de 24 Horas Completas): Protocolo técnico práctico para en cortes de 24 horas completas (Autonomía segura en interiores sin humos ni ruido).",
-  "quickAnswer": "Respecto a Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Cortes de 24 Horas Completas), la clave práctica es Autonomía segura en interiores sin humos ni ruido (Protocolo técnico práctico para en cortes de 24 horas completas). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
-  "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
+  "seoTitle": "Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Cortes de 24 Horas Completas) | guiadeenergiaportatil.com",
+  "metaDescription": "Cómo mantener tu acuario vivo en un apagón de 24 horas: reduce pérdidas del inversor AC, cicla el filtro biológico y dosifica el calentador en 1056Wh–1264Wh.",
+  "excerpt": "Supera un corte de luz de 24 horas en tu acuario evitando el autoconsumo del inversor AC. Aprende a ciclar el filtro, usar aireadores USB y proteger las bacterias.",
+  "quickAnswer": "Para sobrevivir 24 horas sin luz, elimina el autoconsumo del inversor AC (360Wh–528Wh diarios) usando un aireador USB 5V continuo y encendiendo el inversor solo por bloques para el calentador y ciclos de 15 minutos del filtro cada 2 horas. Así, una estación de 1056Wh–1264Wh cubre el día completo sin agotar la colonia bacteriana.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Eye-level realistic camping and residential backup action photograph: portable LiFePO4 power station and foldable solar setup demonstrating mantener acuario oxigenador y calentador en corte electrico apagon 24 horas highlighting mantener acuario oxigenador y calentador en corte electrico apagon 24 horas, in a cozy family living room next to a floor lamp and charging cables, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Cortes de 24 Horas Completas)' (mantener acuario oxigenador y calentador en corte electrico apagon 24 horas) for guiadeenergiaportatil.com, featuring equipment in warm sand beige with matte black hardware, in a clean modern garage or studio corner with slate flooring, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Cortes de 24 Horas Completas)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Cortes de 24 Horas Completas)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Protocolo técnico práctico para en cortes de 24 horas completas** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Autonomía segura en interiores sin humos ni ruido**)."
+      "text": "Mantener un acuario vivo durante **24 horas completas** sin electricidad exige cambiar de mentalidad: ya no se trata de encender todo y esperar, sino de derrotar al mayor ladrón invisible de energía en cualquier estación portátil, el **autoconsumo del inversor AC**. Si mantienes el inversor encendido las 24 horas para alimentar un aireador de 5W, desperdiciarás entre **360Wh y 550Wh** solo en electrónica interna antes de alimentar ningún equipo del tanque. Revisa otras configuraciones en nuestro [hub de cortes de luz y respaldo en casa](/cortes-de-luz-y-respaldo-en-casa/)."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Cortes de 24 Horas Completas)"
+      "text": "El Costo Oculto del Inversor AC en Ciclos de 24 Horas"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Protocolo técnico práctico para en cortes de 24 horas completas**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Autonomía segura en interiores sin humos ni ruido",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "En una **Anker SOLIX C1000 (1056Wh)** o una **Jackery Explorer 1000 Plus (1264Wh)**, encender la salida AC consume entre **15W y 22W** en vacío. Por eso, en apagones de un día completo conviene dividir los sistemas: oxigenación continua por **USB 5V o 12V DC** (inversor AC apagado) y activación del inversor únicamente por bloques horarios para el calentador y el filtro. Si vives en edificio, aplica además las pautas de [acuario en departamento urbano](/cortes-de-luz-y-respaldo-en-casa/mantener-acuario-oxigenador-y-calentador-en-corte-electrico-departamento-urbano/), y si el evento viene por clima severo, revisa cómo actuar en [temporadas de tormentas y lluvias](/cortes-de-luz-y-respaldo-en-casa/mantener-acuario-oxigenador-y-calentador-en-corte-electrico-tormentas-huracanes/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Cortes de 24 Horas Completas)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Estrategia de respaldo",
+        "Consumo DC / AC en 24 h",
+        "Autoconsumo inversor (24 h)",
+        "Capacidad total requerida"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Todo conectado 24/7 al inversor AC",
+          "Calentador 700Wh + Filtro 480Wh + Aireador 120Wh",
+          "~430Wh perdidos",
+          "~1,730Wh (requiere batería extra)"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Aireador USB 24/7 + Filtro 15 min c/2 h + Calentador por bloques",
+          "Aireador 96Wh + Filtro 60Wh + Calentador 450Wh",
+          "~140Wh (solo 8 h AC activo)",
+          "~746Wh (cabe en 1056Wh–1264Wh)"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Acuario de agua fría (sin calentador) + Aireador USB",
+          "Aireador 96Wh + Filtro 120Wh (ciclos)",
+          "~90Wh (solo 6 h AC activo)",
+          "~306Wh (sobra >70 % en 1 kWh)"
         ]
-      ]
+      ],
+      "caption": "Comparativa de estrategias energéticas para 24 horas en tanque de 200 litros"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Cortes de 24 Horas Completas)"
+      "text": "Rutina de Supervivencia Bacteriana y Alimentación en 24 Horas"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Suspende por completo la alimentación de los peces",
+          "text": "Los peces sanos resisten varios días sin comer; alimentar durante un corte de 24 horas genera desechos y amoníaco cuando la filtración biológica opera a menor ritmo."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Protocolo técnico práctico para en cortes de 24 horas completas, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Autonomía segura en interiores sin humos ni ruido)."
+          "name": "Cicla el filtro canister cada 2 horas durante 15–20 minutos",
+          "text": "Renovar el agua dentro del vaso del filtro mantiene vivas las bacterias aeróbicas sin gastar 480Wh continuos; nunca dejes el filtro sellado más de 3 horas sin circular."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Mueve el material filtrante al tanque si el filtro consume mucho",
+          "text": "Si tu filtro supera los 40W, saca las canastas con canutillos biológicos y colócalas directamente sobre la piedra difusora del oxigenador USB dentro del acuario."
+        },
+        {
+          "name": "Aprovecha ventanas solares si tienes paneles plegables",
+          "text": "Conecta paneles compatibles por XT60 (hasta 600W en Anker SOLIX C1000 o 800W en Jackery 1000 Plus) durante el mediodía para reponer lo gastado en la noche."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Por Qué Nunca Debes Dejar un Filtro Canister Apagado 24 Horas y Encenderlo de Golpe"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Si un filtro externo permanece detenido más de 4 horas, las bacterias consumen el oxígeno atrapado y empiezan a producir **ácido sulfhídrico y nitritos tóxicos**. Si luego arrancas el motor de golpe cuando vuelve la luz, inyectarás agua envenenada directo al tanque. Antes de encender un filtro que estuvo parado, enjuaga los materiales biológicos en un balde con agua del propio acuario.",
+      "title": "Riesgo mortal al reiniciar filtros detenidos por horas"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Consulta disponibilidad y especificaciones de las estaciones de 1056Wh a 1264Wh en las tarjetas de Amazon integradas en esta guía, o usa nuestro Asesor IA para diseñar tu cronograma de ciclos de 24 horas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cómo Salvar tu Acuario Durante un Corte de Luz Prolongado (Oxigenador vs Termostato) (en Cortes de 24 Horas Completas)?",
-      "a": "El parámetro clave de referencia es Autonomía segura en interiores sin humos ni ruido, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Cuánta energía gasta solo tener encendido el inversor AC durante 24 horas?",
+      "a": "En promedio entre 15W y 22W por hora en estaciones de 1 kWh, lo que equivale a 360Wh–528Wh en 24 horas antes de conectar cualquier carga. Por eso conviene apagar la salida AC cuando solo usas oxigenación USB."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Debo hacer cambios de agua durante un apagón de 24 horas?",
+      "a": "No es necesario mientras el agua se mantenga oxigenada y las bacterias del filtro reciban agua fresca cada 2 horas. Si el corte supera 24 horas sin luz solar para recargar, un cambio de agua del 20 % ayuda a diluir desechos."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Es suficiente una estación de 1000Wh–1264Wh para 24 horas completas?",
+      "a": "Sí, modelos como Jackery Explorer 1000 Plus (1264Wh) o Anker SOLIX C1000 (1056Wh) cubren 24 horas con facilidad si usas oxigenador USB, aíslas el vidrio y ciclas el filtro en lugar de dejarlo continuo."
     }
   ],
   "related": [
-    "/cortes-de-luz-y-respaldo-en-casa/",
-    "/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/",
+    "/cortes-de-luz-y-respaldo-en-casa/mantener-acuario-oxigenador-y-calentador-en-corte-electrico-departamento-urbano/",
+    "/cortes-de-luz-y-respaldo-en-casa/mantener-acuario-oxigenador-y-calentador-en-corte-electrico-tormentas-huracanes/",
     "/cortes-de-luz-y-respaldo-en-casa/diferencia-ups-10ms-vs-eps-30ms-cortes-de-luz-apagon-4-horas/",
-    "/cortes-de-luz-y-respaldo-en-casa/diferencia-ups-10ms-vs-eps-30ms-cortes-de-luz-apagon-12-horas/"
+    "/cortes-de-luz-y-respaldo-en-casa/diferencia-ups-10ms-vs-eps-30ms-cortes-de-luz-apagon-48-72-horas/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/mantener-acuario-oxigenador-y-calentador-en-corte-electrico-apagon-24-horas.webp"
 }

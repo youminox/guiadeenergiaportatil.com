@@ -3,145 +3,123 @@
   "pillar": "conectores-cables-inversores-y-voltaje",
   "path": "/conectores-cables-inversores-y-voltaje/que-es-salida-12v-regulada-vs-no-regulada-refrigeradoras-router-y-laptop/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "que es salida 12v regulada vs no regulada refrigeradoras router y laptop",
   "title": "Salida 12V Regulada (12.6V–13.6V) vs No Regulada para Refrigeradoras Portátiles (con Router y Laptop)",
-  "seoTitle": "Salida 12V Regulada (12.6V–13.6V) vs No Regulada para Refrigeradoras Portátiles (con Router y Laptop) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Salida 12V Regulada (12.6V–13.6V) vs No Regulada para Refrigeradoras Portátiles (con Router y Laptop): Compatibilidad eléctrica y de conectores con router y laptop. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Salida 12V Regulada (12.6V–13.6V) vs No Regulada para Refrigeradoras Portátiles (con Router y Laptop): Compatibilidad eléctrica y de conectores con router y laptop (Conexión limpia sin cuellos de botella ni pérdida térmica).",
-  "quickAnswer": "Respecto a Salida 12V Regulada (12.6V–13.6V) vs No Regulada para Refrigeradoras Portátiles (con Router y Laptop), la clave práctica es Conexión limpia sin cuellos de botella ni pérdida térmica (Compatibilidad eléctrica y de conectores con router y laptop). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Salida 12V Regulada (12.6V–13.6V) vs No Regulada para Refrigeradoras Portátiles (con Router y Laptop) | guiadeenergiaportatil.com",
+  "metaDescription": "Salida 12V regulada vs no regulada con router y laptop: evita reinicios, apaga el inversor AC y multiplica la autonomía de tu nevera portátil.",
+  "excerpt": "Aprende a alimentar tu nevera portátil, router Wi-Fi y laptop al mismo tiempo en corriente continua usando la salida 12V regulada y USB-C PD, sin desperdiciar energía en el inversor AC.",
+  "quickAnswer": "Para alimentar una nevera portátil, un router y una laptop sin desperdiciar batería, conecta la nevera al puerto **12V/10A regulado** (**12.6V–13.6V**) y la laptop y el router por **USB-C PD**. Así mantienes apagado el inversor AC (ahorrando **15W–25W** en vacío) y evitas que el pico de arranque del compresor reinicie el router.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "cable-solar-mc4-xt60i",
-    "cable-mc4-dc7909-dc8020",
-    "ecoflow-delta-2"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): portable LiFePO4 power station and foldable solar setup demonstrating que es salida 12v regulada vs no regulada refrigeradoras router y laptop highlighting que es salida 12v regulada vs no regulada refrigeradoras router y laptop, on a sunlit urban apartment balcony with a compact foldable solar panel, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Salida 12V Regulada (12.6V–13.6V) vs No Regulada para Refrigeradoras Portátiles (con Router y Laptop)' (que es salida 12v regulada vs no regulada refrigeradoras router y laptop) for guiadeenergiaportatil.com, featuring equipment in sleek titanium silver with carbon-gray texture, beside a neat storage shelf in a sunlit modern room, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Salida 12V Regulada (12.6V–13.6V) vs No Regulada para Refrigeradoras Portátiles (con Router y Laptop)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Salida 12V Regulada (12.6V–13.6V) vs No Regulada para Refrigeradoras Portátiles (con Router y Laptop)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Compatibilidad eléctrica y de conectores con router y laptop** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conexión limpia sin cuellos de botella ni pérdida térmica**)."
+      "text": "Trabajar en remoto desde una furgoneta o mantener la conectividad durante un apagón exige alimentar al mismo tiempo la refrigeradora portátil, el router Wi-Fi y la laptop. Si cometes el error de encender el inversor AC para todo el conjunto, puedes perder entre **20 % y 30 %** de la batería solo en conversiones térmicas; la clave está en combinar la salida **12V regulada** con los puertos **USB-C PD**."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Salida 12V Regulada (12.6V–13.6V) vs No Regulada para Refrigeradoras Portátiles (con Router y Laptop)"
+      "text": "Arquitectura 100 % DC: nevera en 12V regulado y laptop en USB-C PD 100W"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Compatibilidad eléctrica y de conectores con router y laptop**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conexión limpia sin cuellos de botella ni pérdida térmica",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Estaciones como la **EcoFlow DELTA 2** (**1024Wh**), la **EcoFlow DELTA 3 Plus** o la **Anker SOLIX C1000** (**1056Wh**) permiten mantener apagado el inversor de **1800W** mientras ejecutan una configuración totalmente en corriente continua. La nevera portátil se conecta a la toma auxiliar de **12V/10A** regulada (**12.6V** constantes), la laptop se alimenta por **USB-C PD** de **100W** y el router Wi-Fi (típicamente **12V / 1A–2A**) puede conectarse mediante un cable adaptador **USB-C a 12V DC5521** o un divisor regulado si no excede el límite de **120W** totales. Para profundizar en el comportamiento específico de las estaciones líderes, revisa nuestra guía sobre [salida 12V regulada en EcoFlow](/conectores-cables-inversores-y-voltaje/que-es-salida-12v-regulada-vs-no-regulada-refrigeradoras-ecoflow/) y la de [salida 12V regulada en Anker SOLIX](/conectores-cables-inversores-y-voltaje/que-es-salida-12v-regulada-vs-no-regulada-refrigeradoras-anker-solix/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Salida 12V Regulada (12.6V–13.6V) vs No Regulada para Refrigeradoras Portátiles (con Router y Laptop)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Equipo conectado",
+        "Puerto recomendado en estación",
+        "Consumo típico estimado",
+        "Ventaja de usar salida DC"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Refrigeradora portátil 12V",
+          "Toma coche 12V/10A regulada",
+          "45W pico / ~20W promedio",
+          "Sin cortes por caída de voltaje"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Laptop de trabajo",
+          "USB-C PD 100W",
+          "45W a 90W según carga",
+          "Elimina el ladrillo cargador AC"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Router Wi-Fi / ONT fibra",
+          "USB-C a 12V o puerto DC5521",
+          "8W a 15W continuos",
+          "Hasta 50 h en 1 kWh si es único uso"
         ]
-      ]
+      ],
+      "caption": "Reparto óptimo de puertos en corriente continua para nevera, router y laptop"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Salida 12V Regulada (12.6V–13.6V) vs No Regulada para Refrigeradoras Portátiles (con Router y Laptop)"
+      "text": "Por qué evitar compartir una salida 12V no regulada entre nevera y router"
+    },
+    {
+      "type": "p",
+      "text": "Si conectas un router de **12V** y una nevera de compresor al mismo divisor de mechero en una estación **no regulada**, el pico de arranque del compresor (**7A–9A**) genera una caída de tensión súbita que puede reiniciar el router Wi-Fi justo cuando estás en una videollamada. En cambio, en una estación con salida **12V regulada** —y mejor aún si el router va por **USB-C PD** con cable disparador a **12V**— ambos circuitos quedan desacoplados. Consulta también el [hub de conectores, cables, inversores y voltaje](/conectores-cables-inversores-y-voltaje/) para elegir cables adaptadores seguros."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Un inversor de 1800W encendido consume unos 15W–25W propios en vacío. En 24 horas, ese desperdicio equivale a 360Wh–600Wh perdidos: prácticamente el consumo completo de un día de tu nevera y tu router juntos.",
+      "title": "No uses inversores AC para un router de 10W y una nevera de 45W"
+    },
+    {
+      "type": "h2",
+      "text": "Pasos para montar tu oficina móvil sin encender el inversor AC"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Conecta la nevera al puerto de mechero 12V/10A regulado",
+          "text": "Asegura que el compresor tenga prioridad en la toma de 120W sin compartirla con otros accesorios de alto consumo."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Compatibilidad eléctrica y de conectores con router y laptop, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conexión limpia sin cuellos de botella ni pérdida térmica)."
+          "name": "Alimenta la laptop directamente por USB-C PD 100W",
+          "text": "Usa un cable USB-C certificado para 100W (5A con chip E-Marker) para obtener carga rápida sin usar la toma AC."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Lleva el router por USB-C o salida DC5521 independiente",
+          "text": "Verifica el voltaje exacto en la etiqueta del router (9V o 12V) y la polaridad positiva al centro antes de conectarlo."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
-    },
-    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Si quieres simular cuántas horas de trabajo y frío simultáneo te dará tu estación portátil, consulta a nuestro Asesor IA o revisa el stock y precios actuales en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Salida 12V Regulada (12.6V–13.6V) vs No Regulada para Refrigeradoras Portátiles (con Router y Laptop)?",
-      "a": "El parámetro clave de referencia es Conexión limpia sin cuellos de botella ni pérdida térmica, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Puedo alimentar una nevera portátil, un router y una laptop sin encender el inversor AC?",
+      "a": "Sí, siempre que conectes la nevera a la salida 12V regulada y el router y la laptop a puertos USB-C PD independientes, evitando compartir el mismo enchufe de mechero para no provocar reinicios del router."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Cuántas horas dura una estación de 1 kWh con nevera, router y laptop?",
+      "a": "Una estación de 1024Wh a 1152Wh trabajando 100 % en DC puede sostener una nevera portátil (~20W medios), un router (~10W) y una laptop de uso moderado durante aproximadamente 14 a 20 horas continuas."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Por qué el arranque de la nevera ya no reinicia mi router en estaciones modernas?",
+      "a": "Porque la estación mantiene el voltaje en 12.6V constantes y si separas el router hacia el puerto USB-C PD, los picos de arranque de la nevera no afectan en absoluto a la conexión de internet."
     }
   ],
   "related": [
-    "/conectores-cables-inversores-y-voltaje/",
-    "/conectores-cables-inversores-y-voltaje/diferencia-frecuencia-50hz-vs-60hz-en-estaciones-portatiles-bluetti/",
-    "/conectores-cables-inversores-y-voltaje/diferencia-frecuencia-50hz-vs-60hz-en-estaciones-portatiles-anker-solix/",
-    "/conectores-cables-inversores-y-voltaje/diferencia-frecuencia-50hz-vs-60hz-en-estaciones-portatiles-paneles-solares/"
+    "/conectores-cables-inversores-y-voltaje/diferencia-conector-dc7909-y-dc8020-en-jackery-carga-vehiculo/",
+    "/conectores-cables-inversores-y-voltaje/que-es-salida-12v-regulada-vs-no-regulada-refrigeradoras-ecoflow/",
+    "/conectores-cables-inversores-y-voltaje/que-es-salida-12v-regulada-vs-no-regulada-refrigeradoras-anker-solix/",
+    "/conectores-cables-inversores-y-voltaje/que-es-salida-12v-regulada-vs-no-regulada-refrigeradoras-carga-vehiculo/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/que-es-salida-12v-regulada-vs-no-regulada-refrigeradoras-router-y-laptop.webp"
 }

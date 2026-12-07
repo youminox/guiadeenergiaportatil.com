@@ -3,145 +3,115 @@
   "pillar": "cortes-de-luz-y-respaldo-en-casa",
   "path": "/cortes-de-luz-y-respaldo-en-casa/como-medir-consumo-real-hogar-antes-de-comprar-respaldo-apagon-12-horas/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "como medir consumo real hogar antes de comprar respaldo apagon 12 horas",
   "title": "Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes Nocturnos de 12 Horas)",
-  "seoTitle": "Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes Nocturnos de 12 Horas) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes Nocturnos de 12 Horas): Protocolo técnico práctico para en cortes nocturnos de 12 horas. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes Nocturnos de 12 Horas): Protocolo técnico práctico para en cortes nocturnos de 12 horas (Autonomía segura en interiores sin humos ni ruido).",
-  "quickAnswer": "Respecto a Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes Nocturnos de 12 Horas), la clave práctica es Autonomía segura en interiores sin humos ni ruido (Protocolo técnico práctico para en cortes nocturnos de 12 horas). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes Nocturnos de 12 Horas) | guiadeenergiaportatil.com",
+  "metaDescription": "Cómo medir los watts reales de tu casa para cortes nocturnos de 12 horas: autoconsumo del inversor, lectura de nevera y capacidad LiFePO4 exacta.",
+  "excerpt": "Mide con precisión el consumo nocturno de 12 horas (incluyendo pérdidas en vacío del inversor y ciclos reales de nevera) antes de elegir entre 1 kWh o sistema expandible.",
+  "quickAnswer": "Para dimensionar un **corte nocturno de 12 horas**, mide tus cargas esenciales de noche con un wattímetro y suma entre **180 Wh y 300 Wh** de autoconsumo del inversor AC. Si el total no supera **850 Wh**, **BLUETTI AC180** (**1152Wh**) o **EcoFlow DELTA 3 Plus** (**<30 dB**) bastan; si pasa de **950 Wh**, elige **Jackery Explorer 1000 Plus** expandible.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Side-profile studio view highlighting pure sine wave AC outlets, USB-C PD 100W and 12V DC ports: portable LiFePO4 power station and foldable solar setup demonstrating como medir consumo real hogar antes de comprar respaldo apagon 12 horas highlighting como medir consumo real hogar antes de comprar respaldo apagon 12 horas, on a sunlit urban apartment balcony with a compact foldable solar panel, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes Nocturnos de 12 Horas)' (como medir consumo real hogar antes de comprar respaldo apagon 12 horas) for guiadeenergiaportatil.com, featuring equipment in warm sand beige with matte black hardware, in a bright family home interior with clean architectural lines, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes Nocturnos de 12 Horas)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes Nocturnos de 12 Horas)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Protocolo técnico práctico para en cortes nocturnos de 12 horas** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Autonomía segura en interiores sin humos ni ruido**)."
+      "text": "Un **corte nocturno de 12 horas** —por ejemplo de 7:00 p.m. a 7:00 a.m.— cambia por completo las matemáticas respecto a un apagón breve de tarde. Durante doce horas continuas, el **autoconsumo en vacío del inversor AC** (entre **15 W y 25 W** constantes aunque no haya carga conectada) consume por sí solo entre **180 Wh y 300 Wh** antes de alimentar siquiera un foco o un ventilador."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes Nocturnos de 12 Horas)"
+      "text": "El consumo invisible de 12 horas nocturnas: autoconsumo AC y ciclos de nevera"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Protocolo técnico práctico para en cortes nocturnos de 12 horas**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
+      "text": "Al medir tu hogar para una noche completa de 12 horas, debes registrar dos variables que casi nadie anota: cuántas horas reales funciona el compresor de la nevera durante la noche (cuando nadie abre la puerta, su consumo cae notablemente) y qué dispositivos puedes pasar a **DC / USB-C** para apagar el inversor AC antes de dormir. Un router de **15 W** encendido 12 horas consume **180 Wh** en línea, pero si dejas el inversor AC encendido solo para él, el gasto real de la estación sube a **~400 Wh**. Consulta también nuestra guía de [emergencias de 48 a 72 horas](/cortes-de-luz-y-respaldo-en-casa/como-medir-consumo-real-hogar-antes-de-comprar-respaldo-apagon-48-72-horas/) y si conviene [dejar la estación siempre enchufada como UPS](/cortes-de-luz-y-respaldo-en-casa/dejar-estacion-enchufada-siempre-como-ups-degrada-bateria-apagon-4-horas/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Dispositivos nocturnos (12 h)",
+        "Consumo medido en pared",
+        "Pérdida inversor AC (12 h)",
+        "Capacidad LiFePO4 requerida"
+      ],
+      "rows": [
+        [
+          "Router + 2 celulares + 2 luces LED",
+          "240 Wh",
+          "~220 Wh (si usas AC)",
+          "500 Wh – 1024 Wh (mejor usar DC/USB)"
+        ],
+        [
+          "Router + ventilador dormitorio + TV (3 h)",
+          "680 Wh",
+          "~240 Wh",
+          "1024Wh – 1152Wh (BLUETTI AC180 / DELTA 2)"
+        ],
+        [
+          "Nevera grande + router + CPAP sin calor",
+          "1,150 Wh",
+          "~260 Wh",
+          "1264Wh + batería extra (Jackery 1000 Plus)"
+        ]
+      ],
+      "caption": "Medición real de consumo nocturno de 12 horas según perfil de hogar"
+    },
+    {
+      "type": "h2",
+      "text": "Cómo interpretar tu medición para elegir entre 1 kWh o sistema expandible"
+    },
+    {
+      "type": "p",
+      "text": "Si tu medidor registra menos de **750 Wh** en una noche de 12 horas, modelos de **1 kWh** como **BLUETTI AC180** (**1152Wh / 1800W**, que entrega **12 % más capacidad real** frente a rivales de 1024Wh) o **EcoFlow DELTA 3 Plus** (**1024Wh**, **<30 dB** para dormir sin ruido) resuelven la noche con margen. En cambio, si el refrigerador y la climatización (ventiladores) elevan tu lectura nocturna por encima de **950 Wh–1,100 Wh**, ninguna estación individual de 1 kWh llegará a las 7:00 a.m.: en ese caso da el salto directo a **Jackery Explorer 1000 Plus** (**1264Wh** expandible hasta **5 kWh**). Visita el [hub de respaldo en casa](/cortes-de-luz-y-respaldo-en-casa/) para comparar arquitecturas."
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Dato clave verificado: Autonomía segura en interiores sin humos ni ruido",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "Al medir una nevera durante 12 horas nocturnas, conecta el wattímetro a las 8:00 p.m. y léelo a las 8:00 a.m. sin haber abierto la puerta de madrugada: verás exactamente cuánto consume en modo reposo frente al uso diurno.",
+      "title": "Mide la nevera de noche con las puertas cerradas"
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
-    },
-    {
-      "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes Nocturnos de 12 Horas)",
-      "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
-      ],
-      "rows": [
-        [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
-        ],
-        [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
-        ],
-        [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes Nocturnos de 12 Horas)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Protocolo técnico práctico para en cortes nocturnos de 12 horas, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Autonomía segura en interiores sin humos ni ruido)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Checklist de medición nocturna antes de comprar tu estación"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "**Registra 12 horas completas** en el wattímetro para cada equipo crítico (nevera, ventilador de pedestal, router, equipo médico).",
+        "**Descarta el autoconsumo AC** si vas a usar solo router y celulares de noche: busca estaciones con salidas **USB-C 100W** y **12V DC** reguladas.",
+        "**Verifica el ruido en dB** si la estación dormirá en la habitación; prioriza **Jackery Explorer 1000 v2** o **EcoFlow DELTA 3 Plus** (**30 dB / <30 dB**).",
+        "**Suma un 20 % de colchón** sobre el total medido para cubrir pérdidas de conversión y envejecimiento futuro de la batería."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Revisa disponibilidad actual de **BLUETTI AC180**, **EcoFlow DELTA 3 Plus** y **Jackery Explorer 1000 Plus** en las tarjetas de Amazon integradas, o pide al Asesor IA calcular cuántas horas nocturnas cubrirán tus aparatos medidos."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cómo Medir los Watts Reales de tu Casa Antes de Elegir Capacidad de Respaldo (en Cortes Nocturnos de 12 Horas)?",
-      "a": "El parámetro clave de referencia es Autonomía segura en interiores sin humos ni ruido, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Cuánta batería gasta el inversor AC encendido toda la noche?",
+      "a": "En 12 horas nocturnas, el inversor AC de una estación de 1 kWh consume por sí solo entre **180 Wh y 300 Wh** solo por mantenerse encendido. Apagar el botón AC cuando solo usas puertos USB o 12V DC ahorra esa energía íntegra."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Qué estación de 1 kWh rinde más horas en un corte nocturno de 12 horas?",
+      "a": "**BLUETTI AC180** ofrece **1152Wh** reales (un **12 % más** que modelos de 1024Wh) y **Anker SOLIX C1000** entrega **1056Wh**, dando ese margen extra clave para llegar al amanecer con router, ventilador y nevera pequeña."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Cuánto consume un ventilador de dormitorio durante toda la noche?",
+      "a": "En promedio, un ventilador de pedestal consume entre **35 W y 55 W** en velocidad media, lo que equivale a **420 Wh–660 Wh** en 12 horas continuas. Medirlo previamente evita sorpresas al amanecer."
     }
   ],
   "related": [
-    "/cortes-de-luz-y-respaldo-en-casa/",
-    "/cortes-de-luz-y-respaldo-en-casa/como-medir-consumo-real-hogar-antes-de-comprar-respaldo-tormentas-huracanes/",
-    "/cortes-de-luz-y-respaldo-en-casa/como-medir-consumo-real-hogar-antes-de-comprar-respaldo-zona-cortes-frecuentes/",
-    "/cortes-de-luz-y-respaldo-en-casa/dejar-estacion-enchufada-siempre-como-ups-degrada-bateria-apagon-4-horas/"
+    "/cortes-de-luz-y-respaldo-en-casa/como-medir-consumo-real-hogar-antes-de-comprar-respaldo-apagon-48-72-horas/",
+    "/cortes-de-luz-y-respaldo-en-casa/como-medir-consumo-real-hogar-antes-de-comprar-respaldo-oficina-remota/",
+    "/cortes-de-luz-y-respaldo-en-casa/dejar-estacion-enchufada-siempre-como-ups-degrada-bateria-apagon-4-horas/",
+    "/cortes-de-luz-y-respaldo-en-casa/dejar-estacion-enchufada-siempre-como-ups-degrada-bateria-apagon-48-72-horas/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-medir-consumo-real-hogar-antes-de-comprar-respaldo-apagon-12-horas.webp"
 }

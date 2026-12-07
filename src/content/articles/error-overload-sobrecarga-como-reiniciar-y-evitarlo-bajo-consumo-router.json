@@ -4,144 +4,132 @@
   "path": "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-bajo-consumo-router/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "error overload sobrecarga como reiniciar y evitarlo bajo consumo router",
   "title": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (con Cargas Bajas (Router/Nevera))",
-  "seoTitle": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (con Cargas Bajas (Router/Nevera)) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (con Cargas Bajas (Router/Nevera)): Diagnóstico técnico paso a paso con cargas bajas (router/nevera). Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (con Cargas Bajas (Router/Nevera)): Diagnóstico técnico paso a paso con cargas bajas (router/nevera) (Recuperación rápida y operación segura sin riesgos).",
-  "quickAnswer": "Respecto a Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (con Cargas Bajas (Router/Nevera)), la clave práctica es Recuperación rápida y operación segura sin riesgos (Diagnóstico técnico paso a paso con cargas bajas (router/nevera)). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (con Cargas Bajas (Router/Nevera)) | guiadeenergiaportatil.com",
+  "metaDescription": "Error Overload con router o nevera pequeña: descubre el impacto de los picos de arranque inductivos, cómo reiniciar el inversor y qué puerto usar.",
+  "excerpt": "Averigua por qué un router o una nevera de bajo consumo provocan error Overload por picos de arranque o fallos en el adaptador, y cómo aislar el puerto afectado.",
+  "quickAnswer": "Que una nevera o un router disparen **Overload** suele deberse al pico de arranque inductivo del compresor (**5–8 veces** su consumo nominal en AC) o a un cortocircuito en el adaptador de corriente. Para resolverlo, desconecta los equipos, reinicia el sistema manteniendo el botón **10–15 segundos**, prueba con otra carga y prioriza la salida **12V DC** directa.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "refrigeradora-portatil-12v-compresor",
-    "ecoflow-delta-2",
-    "ecoflow-220w-bifacial-solar"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Side-profile studio view highlighting pure sine wave AC outlets, USB-C PD 100W and 12V DC ports: portable LiFePO4 power station and foldable solar setup demonstrating error overload sobrecarga como reiniciar y evitarlo bajo consumo router highlighting error overload sobrecarga como reiniciar y evitarlo bajo consumo router, on a minimalist home office desk powering a fiber Wi-Fi router and open laptop, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Eye-level 35mm editorial documentary photograph: realistic scene illustrating 'Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (con Cargas Bajas (Router/Nevera))' (error overload sobrecarga como reiniciar y evitarlo bajo consumo router) for guiadeenergiaportatil.com, featuring equipment in olive sage green with anodized silver accents, in a bright family home interior with clean architectural lines, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (con Cargas Bajas (Router/Nevera))"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (con Cargas Bajas (Router/Nevera))** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Diagnóstico técnico paso a paso con cargas bajas (router/nevera)** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Recuperación rápida y operación segura sin riesgos**)."
+      "text": "Ver el mensaje **Overload** cuando solo tienes conectado un router Wi-Fi de **12W** o una nevera compacta de **55W** resulta desconcertante. En la mayoría de los casos no se trata de un defecto de la batería **LiFePO4**, sino de picos instantáneos de arranque o de fallos en los adaptadores externos; en el [hub de mantenimiento y seguridad eléctrica](/mantenimiento-errores-y-seguridad-electrica/) reunimos los códigos más comunes."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (con Cargas Bajas (Router/Nevera))"
+      "text": "Por qué una carga aparentemente baja dispara la sobrecarga"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Diagnóstico técnico paso a paso con cargas bajas (router/nevera)**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Recuperación rápida y operación segura sin riesgos",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Un refrigerador doméstico o una mininevera **AC** con compresor convencional consume entre **45W y 80W** en régimen estable, pero durante el primer segundo de arranque exige un pico inductivo de **5 a 8 veces** su potencia nominal. En estaciones con inversor de **1500W** como la **Jackery Explorer 1000 v2** suele pasar desapercibido si la batería está cargada, pero en modelos compactos o con otras cargas enchufadas puede superar el límite momentáneo. En el caso de un router, el aviso **Overload** casi siempre apunta a un cortocircuito en el transformador de pared o a saturar un único puerto **USB-C** o **12V** con ladrones múltiples; consulta también qué ocurre en [sobrecarga durante cortes de luz en casa](/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-cortes-de-luz-hogar/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (con Cargas Bajas (Router/Nevera))",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Dispositivo conectado",
+        "Consumo continuo real",
+        "Pico de arranque / riesgo",
+        "Puerto recomendado en la estación"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Router Wi-Fi + ONT fibra",
+          "10W – 20W",
+          "Cortocircuito en fuente AC o cable pelado",
+          "Salida 12V DC directa o inversor AC dedicado"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Nevera portátil 12V compresor",
+          "40W – 60W",
+          "Pico de 120W–180W al arrancar compresor",
+          "Toma 12V regulada (evita pérdidas del inversor)"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Mininevera doméstica AC",
+          "60W – 90W",
+          "Pico inductivo de 500W–900W en 0.5 s",
+          "Enchufe AC en estación de 1500W–1800W"
+        ],
+        [
+          "Concentrador USB múltiple",
+          "15W – 45W",
+          "Sobrecorriente en un solo puerto USB-A/C",
+          "Repartir dispositivos entre varios puertos independientes"
         ]
-      ]
+      ],
+      "caption": "Diferencia entre consumo nominal y pico real en cargas pequeñas de hogar y camping"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (con Cargas Bajas (Router/Nevera))"
+      "text": "Cómo diagnosticar y resetear la estación paso a paso"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Aísla el puerto afectado",
+          "text": "Desenchufa el router o la nevera y apaga por separado el botón AC y el botón DC para comprobar cuál de los dos circuitos mantiene la alerta."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Diagnóstico técnico paso a paso con cargas bajas (router/nevera), mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Recuperación rápida y operación segura sin riesgos)."
+          "name": "Reinicia el controlador de salida",
+          "text": "Con todos los puertos vacíos, mantén presionado el botón principal durante 10–15 segundos para limpiar el registro temporal de sobrecarga en el BMS."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Prueba el equipo con una carga resistiva conocida",
+          "text": "Enchufa una lámpara LED o un cargador de laptop de 65W; si funciona sin errores, el problema reside en el compresor de la nevera o en la fuente del router."
+        },
+        {
+          "name": "Revisa la ventilación y los filtros de entrada",
+          "text": "Un inversor con flujo de aire restringido se protege antes frente a pequeños picos; verifica las rejillas siguiendo la guía de ventiladores en Jackery Explorer."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "type": "callout",
+      "variant": "tip",
+      "text": "Si conectas una nevera portátil de **12V** mediante su adaptador de pared al enchufe **AC** de la estación, desperdicias hasta un **20 %** de energía en la doble conversión y sometes al inversor a picos innecesarios. Úsala siempre con el cable directo de **12V** para duplicar la autonomía real. Para más detalles sobre limpieza en respaldo doméstico, revisa [flujo de aire durante cortes de luz en casa](/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-cortes-de-luz-hogar/).",
+      "title": "Usa 12V DC directo para neveras portátiles y routers compatibles"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "h2",
+      "text": "Configuración estable para respaldo continuo sin falsas alarmas"
+    },
+    {
+      "type": "p",
+      "text": "Si necesitas mantener un router encendido **50 horas** con una **EcoFlow DELTA 2** o **Anker SOLIX C1000**, desactiva funciones de ahorro automático que apagan la salida AC por bajo consumo, o alimenta el router con un cable elevador **USB-C PD** a **12V** para prescindir del inversor. Cuando la nevera doméstica comparta circuito con otros equipos, activa el modo **X-Boost** o **Power Lifting** solo en cargas resistivas compatibles, nunca en electrónica sensible ni compresores delicados. También conviene comprobar que las rejillas estén despejadas como explicamos en [limpieza de ventiladores en Jackery Explorer](/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-jackery-explorer/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Quieres calcular cuántas horas reales aguanta tu router o nevera? Usa el Asesor IA del sitio o consulta las especificaciones y disponibilidad actual en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Error Overload / Sobrecarga en Pantalla: Qué Lo Causa y Cómo Resetearlo (con Cargas Bajas (Router/Nevera))?",
-      "a": "El parámetro clave de referencia es Recuperación rápida y operación segura sin riesgos, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿El modo Eco de bajo consumo puede mostrar el mensaje Overload?",
+      "a": "No. El modo Eco apaga la salida tras unas horas de consumo mínimo para ahorrar batería, pero no muestra Overload. Si ves Overload con un router, suele haber un cortocircuito en el cargador del router o un fallo puntual en el inversor."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Es seguro conectar el router directamente a la salida 12V DC de la estación?",
+      "a": "Sí. Muchos routers domésticos funcionan a 12V y 1A o 2A; con un cable adaptador de conector de barril adecuado desde la salida 12V DC o USB-C PD de 12V ahorras el consumo en vacío del inversor AC."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Cuántas horas dura una nevera portátil en una estación de 1 kWh?",
+      "a": "Una nevera portátil 12V conectada por DC funciona unas 40 a 46 horas con una batería de ~1024Wh a 1152Wh en temperatura templada, dependiendo del aislamiento y de cuántas veces abras la tapa."
     }
   ],
   "related": [
-    "/mantenimiento-errores-y-seguridad-electrica/",
-    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-alta-temperatura/",
-    "/mantenimiento-errores-y-seguridad-electrica/error-baja-o-alta-temperatura-bloqueo-termico-en-carga-ecoflow-delta-river/",
-    "/mantenimiento-errores-y-seguridad-electrica/error-baja-o-alta-temperatura-bloqueo-termico-en-carga-jackery-explorer/"
+    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-cortes-de-luz-hogar/",
+    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-carga-vehiculo/",
+    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-jackery-explorer/",
+    "/mantenimiento-errores-y-seguridad-electrica/ventiladores-hacen-ruido-constante-limpieza-y-flujo-de-aire-cortes-de-luz-hogar/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/error-overload-sobrecarga-como-reiniciar-y-evitarlo-bajo-consumo-router.webp"
 }

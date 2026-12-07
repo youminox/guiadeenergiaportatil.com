@@ -4,144 +4,118 @@
   "path": "/mantenimiento-errores-y-seguridad-electrica/error-baja-o-alta-temperatura-bloqueo-termico-en-carga-carga-solar/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "error baja o alta temperatura bloqueo termico en carga carga solar",
   "title": "Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (durante Carga Solar)",
-  "seoTitle": "Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (durante Carga Solar) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (durante Carga Solar): Diagnóstico técnico paso a paso durante carga solar. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (durante Carga Solar): Diagnóstico técnico paso a paso durante carga solar (Recuperación rápida y operación segura sin riesgos).",
-  "quickAnswer": "Respecto a Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (durante Carga Solar), la clave práctica es Recuperación rápida y operación segura sin riesgos (Diagnóstico técnico paso a paso durante carga solar). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (durante Carga Solar) | guiadeenergiaportatil.com",
+  "metaDescription": "Soluciona el bloqueo térmico e icono de termómetro al cargar tu estación portátil con paneles solares. Umbrales LiFePO4, pasos seguros y prevención.",
+  "excerpt": "Aprende por qué salta el icono de termómetro al cargar con paneles solares y cómo recuperar la entrada MPPT sin dañar las celdas LiFePO4.",
+  "quickAnswer": "El icono de termómetro durante la carga solar indica que las celdas LiFePO4 salieron del rango seguro de carga (0 °C a 45 °C) debido al sol directo o al calor del regulador MPPT. Desconecta el cable XT60/XT60i, traslada la estación a la sombra con ventilación libre y espera de 15 a 25 minutos para que el BMS reanude la carga automáticamente.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Wide editorial interior view of an apartment living space powered silently during a blackout: portable LiFePO4 power station and foldable solar setup demonstrating error baja o alta temperatura bloqueo termico en carga carga solar highlighting error baja o alta temperatura bloqueo termico en carga carga solar, on a coastal beach camp table sheltered under a canvas awning, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Low-angle dramatic hero perspective with soft background bokeh on 35mm lens: realistic scene illustrating 'Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (durante Carga Solar)' (error baja o alta temperatura bloqueo termico en carga carga solar) for guiadeenergiaportatil.com, featuring equipment in olive sage green with anodized silver accents, in a bright family home interior with clean architectural lines, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (durante Carga Solar)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (durante Carga Solar)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Diagnóstico técnico paso a paso durante carga solar** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Recuperación rápida y operación segura sin riesgos**)."
+      "text": "Conectar tus paneles solares plegables al mediodía y ver el **icono de termómetro** parpadear mientras la carga cae a **0 W** es uno de los bloqueos más frecuentes en campo. Aunque la estación funcione bien descargando, el sistema de gestión de batería (**BMS**) de las celdas **LiFePO4** corta la entrada fotovoltaica en cuanto los sensores detectan menos de **0 °C** o más de **45 °C** para evitar daños irreversibles en el electrolito."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (durante Carga Solar)"
-    },
-    {
-      "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Diagnóstico técnico paso a paso durante carga solar**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Recuperación rápida y operación segura sin riesgos",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Por qué el controlador MPPT dispara el bloqueo térmico al sol"
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (durante Carga Solar)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Parámetro operativo",
+        "Rango térmico seguro",
+        "Comportamiento del BMS al excederlo"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Carga solar (MPPT)",
+          "0 °C a 45 °C",
+          "Corta entrada XT60/XT60i y muestra alerta térmica"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Descarga AC y DC",
+          "-10 °C a 45 °C",
+          "Mantiene salidas activas salvo calor extremo"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Almacenamiento prolongado",
+          "10 °C a 30 °C",
+          "Minimiza degradación química de los ciclos"
         ]
-      ]
+      ],
+      "caption": "Umbrales térmicos típicos de carga y descarga en estaciones LiFePO4 bajo carga solar"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (durante Carga Solar)"
+      "text": "Cómo enfriar o templar la estación sin perder horas de sol"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Desconecta el cable solar XT60 o XT60i",
+          "text": "Retira la entrada fotovoltaica de inmediato para detener el calor generado por el regulador MPPT interno, especialmente en cargas altas de **500 W** a **1000 W** como en la **EcoFlow DELTA 3 Plus** o **BLUETTI AC180**."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Diagnóstico técnico paso a paso durante carga solar, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Recuperación rápida y operación segura sin riesgos)."
+          "name": "Reubica la estación a la sombra ventilada",
+          "text": "Deja los paneles al sol usando un cable de extensión MC4 a XT60, pero coloca la estación debajo de una mesa, toldo o lona elevada con al menos **15 cm** libres en sus rejillas laterales."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Apaga el inversor AC si no lo necesitas",
+          "text": "Mantener salidas **120 V** activas suma calor residual innecesario; si solo alimentas una nevera **12 V**, usa la salida directa DC como explicamos en nuestra guía sobre [calentamiento del puerto 12V en BLUETTI](/mantenimiento-errores-y-seguridad-electrica/puerto-12v-auto-no-entrega-corriente-o-se-calienta-enchufe-bluetti-ac-eb/)."
+        },
+        {
+          "name": "Espera la recuperación automática del BMS",
+          "text": "Tras **15 a 25 minutos** de ventilación, el icono desaparecerá y la carga se reanudará sola; evita reiniciar a la fuerza mientras las celdas sigan calientes."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "type": "callout",
+      "variant": "tip",
+      "text": "Si acampas en altura y la estación amaneció bajo cero, no intentes forzar la carga solar al salir el sol. Conecta una carga suave de **40 W–60 W** durante unos minutos para que las celdas **LiFePO4** superen los **2 °C** antes de abrir la entrada MPPT, o consulta [qué hacer ante bloqueos térmicos en camping](/mantenimiento-errores-y-seguridad-electrica/error-baja-o-alta-temperatura-bloqueo-termico-en-carga-camping-exteriores/).",
+      "title": "Arranque seguro en mañanas bajo cero"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "h2",
+      "text": "Configuración preventiva para aprovechar paneles de 400 W a 1000 W"
+    },
+    {
+      "type": "p",
+      "text": "Modelos como **EcoFlow DELTA 2** (**500 W** solares), **Jackery Explorer 1000 v2** o **Anker SOLIX C1000** (**600 W** por **XT60**) disipan bastante calor cuando trabajan cerca de su límite de corriente. En días muy despejados, reducir temporalmente el límite de entrada o evitar la carga simultánea AC + solar evita picos térmicos; revisa también nuestras pautas para [climas calurosos extremos](/mantenimiento-errores-y-seguridad-electrica/error-baja-o-alta-temperatura-bloqueo-termico-en-carga-alta-temperatura/) y el [hub de seguridad eléctrica](/mantenimiento-errores-y-seguridad-electrica/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Dudas sobre qué cable de extensión solar o estación con doble MPPT soporta mejor tu ruta? Consulta al Asesor IA del portal o revisa la disponibilidad actual en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (durante Carga Solar)?",
-      "a": "El parámetro clave de referencia es Recuperación rápida y operación segura sin riesgos, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Por qué se bloquea la carga solar en una mañana fría si la estación sí entrega energía?",
+      "a": "Sí, el BMS bloquea la carga en celdas LiFePO4 cuando detecta temperaturas internas iguales o inferiores a 0 °C para evitar el depósito de litio metálico en el ánodo. En cambio, la estación suele permitir descargar energía sin problemas hasta -10 °C o -20 °C según el modelo."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Sirve usar un cable de extensión MC4 para alejar la estación del sol?",
+      "a": "Es una de las mejores soluciones preventivas. Un cable de extensión solar de calibre 10 AWG o 12 AWG permite dejar los paneles plegables al sol directo mientras la estación permanece a la sombra ventilada, reduciendo entre 8 °C y 12 °C la temperatura del chasis."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿La alerta de alta temperatura durante la carga solar daña la batería de forma permanente?",
+      "a": "No, las baterías LiFePO4 admiten carga segura hasta unos 45 °C de temperatura de celda. Una vez que el chasis y los sensores bajan de ese umbral mediante ventilación natural, el controlador MPPT reanuda la carga automáticamente sin perder ciclos de vida útil."
     }
   ],
   "related": [
-    "/mantenimiento-errores-y-seguridad-electrica/",
-    "/mantenimiento-errores-y-seguridad-electrica/puerto-12v-auto-no-entrega-corriente-o-se-calienta-enchufe-carga-vehiculo/",
-    "/mantenimiento-errores-y-seguridad-electrica/puerto-12v-auto-no-entrega-corriente-o-se-calienta-enchufe-bajo-consumo-router/",
-    "/mantenimiento-errores-y-seguridad-electrica/puerto-12v-auto-no-entrega-corriente-o-se-calienta-enchufe-alta-temperatura/"
+    "/mantenimiento-errores-y-seguridad-electrica/error-baja-o-alta-temperatura-bloqueo-termico-en-carga-bluetti-ac-eb/",
+    "/mantenimiento-errores-y-seguridad-electrica/error-baja-o-alta-temperatura-bloqueo-termico-en-carga-camping-exteriores/",
+    "/mantenimiento-errores-y-seguridad-electrica/error-baja-o-alta-temperatura-bloqueo-termico-en-carga-alta-temperatura/",
+    "/mantenimiento-errores-y-seguridad-electrica/puerto-12v-auto-no-entrega-corriente-o-se-calienta-enchufe-bluetti-ac-eb/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/error-baja-o-alta-temperatura-bloqueo-termico-en-carga-carga-solar.webp"
 }

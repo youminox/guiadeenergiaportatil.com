@@ -4,144 +4,118 @@
   "path": "/mantenimiento-errores-y-seguridad-electrica/error-baja-o-alta-temperatura-bloqueo-termico-en-carga-bajo-consumo-router/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "error baja o alta temperatura bloqueo termico en carga bajo consumo router",
   "title": "Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (con Cargas Bajas (Router/Nevera))",
-  "seoTitle": "Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (con Cargas Bajas (Router/Nevera)) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (con Cargas Bajas (Router/Nevera)): Diagnóstico técnico paso a paso con cargas bajas (router/nevera). Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (con Cargas Bajas (Router/Nevera)): Diagnóstico técnico paso a paso con cargas bajas (router/nevera) (Recuperación rápida y operación segura sin riesgos).",
-  "quickAnswer": "Respecto a Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (con Cargas Bajas (Router/Nevera)), la clave práctica es Recuperación rápida y operación segura sin riesgos (Diagnóstico técnico paso a paso con cargas bajas (router/nevera)). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (con Cargas Bajas (Router/Nevera)) | guiadeenergiaportatil.com",
+  "metaDescription": "Alerta térmica al cargar con cargas bajas como router o nevera 12V. Descubre por qué se recalienta el BMS y cómo estabilizar la carga.",
+  "excerpt": "Descubre por qué salta el icono de termómetro al cargar mientras alimentas un router o nevera 12V y cómo bajar la temperatura sin desconectar tus equipos.",
+  "quickAnswer": "Aunque un router (12 W) o una nevera 12V (45 W) consuman poco, la carga rápida simultánea (pass-through), un inversor AC encendido sin necesidad o la cercanía al compresor de la nevera elevan la temperatura por encima de 45 °C. Reduce la potencia de carga en la app, usa salidas DC directas y ventila la estación.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "refrigeradora-portatil-12v-compresor",
-    "ecoflow-delta-2",
-    "ecoflow-220w-bifacial-solar"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): portable LiFePO4 power station and foldable solar setup demonstrating error baja o alta temperatura bloqueo termico en carga bajo consumo router highlighting error baja o alta temperatura bloqueo termico en carga bajo consumo router, on alpine granite rocks during a hiking basecamp setup, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Top-down flat-lay knolling arrangement with accessories: realistic scene illustrating 'Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (con Cargas Bajas (Router/Nevera))' (error baja o alta temperatura bloqueo termico en carga bajo consumo router) for guiadeenergiaportatil.com, featuring equipment in arctic white with warm stone-gray details, inside a bright contemporary apartment with minimalist decor, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (con Cargas Bajas (Router/Nevera))"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (con Cargas Bajas (Router/Nevera))** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Diagnóstico técnico paso a paso con cargas bajas (router/nevera)** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Recuperación rápida y operación segura sin riesgos**)."
+      "text": "Resulta desconcertante ver la **alerta de temperatura** cuando tu estación apenas alimenta un **router Wi-Fi** de **12 W** o una **refrigeradora portátil 12V** de **45 W**. El problema casi nunca proviene de ese pequeño consumo, sino del calor acumulado por la etapa de carga simultánea (**pass-through**) o por haber dejado activo el inversor **AC** dentro de un mueble cerrado."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (con Cargas Bajas (Router/Nevera))"
-    },
-    {
-      "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Diagnóstico técnico paso a paso con cargas bajas (router/nevera)**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Recuperación rápida y operación segura sin riesgos",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Por qué una carga mínima puede disparar el sensor térmico"
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (con Cargas Bajas (Router/Nevera))",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Escenario típico",
+        "Consumo aparente",
+        "Causa real del bloqueo térmico"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Router conectado al enchufe AC + recarga rápida",
+          "10 W – 15 W",
+          "Inversor AC encendido suma calor a la carga AC de 1440 W"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Nevera 12V en esquina cerrada detrás de sofá",
+          "40 W – 55 W",
+          "Salida de aire del compresor de la nevera apunta a la estación"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Carga en modo turbo continua en gabinete de TV",
+          "20 W – 60 W",
+          "Rectificador AC-DC trabaja sin convección de aire fresco"
         ]
-      ]
+      ],
+      "caption": "Fuentes de calor ocultas al alimentar cargas bajas mientras recargas la estación"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (con Cargas Bajas (Router/Nevera))"
+      "text": "Ajustes para eliminar el calor con router o nevera conectada"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Reduce la velocidad de carga AC en la aplicación",
+          "text": "En modelos como **EcoFlow DELTA 2**, **BLUETTI AC180** o **Anker SOLIX C1000**, baja la potencia de carga de pared a **300 W–500 W** para que los ventiladores trabajen suaves y el pack no supere los **40 °C**."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Diagnóstico técnico paso a paso con cargas bajas (router/nevera), mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Recuperación rápida y operación segura sin riesgos)."
+          "name": "Apaga el inversor AC cuando uses equipos DC",
+          "text": "Alimenta la nevera por la toma **12 V** y el router por **USB-C** o adaptador **DC** en lugar de usar el enchufe de pared; así eliminas el calor de conversión del inversor."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Separa la estación del compresor de la nevera",
+          "text": "Mantén al menos **30 cm** entre la rejilla trasera de tu nevera portátil y la toma de aire de la estación para que no aspire aire caliente."
+        },
+        {
+          "name": "Revisa el cableado 12 V si el calor está en el enchufe",
+          "text": "Si el calentamiento se concentra en la clavija y no en el chasis, sigue nuestra guía de [enchufe 12V caliente en Jackery Explorer](/mantenimiento-errores-y-seguridad-electrica/puerto-12v-auto-no-entrega-corriente-o-se-calienta-enchufe-jackery-explorer/)."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "type": "callout",
+      "variant": "tip",
+      "text": "Cuando respaldes tu router en modo **UPS** (**<10 ms** en **EcoFlow DELTA 3 Plus** o **BLUETTI AC180**), deja la estación sobre una superficie dura y abierta, nunca sobre alfombras gruesas ni dentro de armarios sin ventilación trasera. Consulta también qué hacer durante [cortes de luz prolongados en casa](/mantenimiento-errores-y-seguridad-electrica/error-baja-o-alta-temperatura-bloqueo-termico-en-carga-cortes-de-luz-hogar/).",
+      "title": "Ubicación correcta en respaldo doméstico"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "h2",
+      "text": "Cuándo revisar los conectores y el flujo de aire en conjunto"
+    },
+    {
+      "type": "p",
+      "text": "Si ya bajaste la potencia de carga y liberaste las rejillas pero la estación sigue cortando al alimentar cargas bajas, comprueba que no exista falso contacto en la toma de mechero revisando nuestro protocolo de [enchufes 12V durante apagones](/mantenimiento-errores-y-seguridad-electrica/puerto-12v-auto-no-entrega-corriente-o-se-calienta-enchufe-cortes-de-luz-hogar/) y visita el [hub de mantenimiento y seguridad eléctrica](/mantenimiento-errores-y-seguridad-electrica/) para descartar fallos de firmware."
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Quieres saber qué estación mantiene tu router o nevera 12V más fría y silenciosa? Consulta al Asesor IA o revisa disponibilidad actual en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Icono de Termómetro o Alerta Térmica: Qué Hacer si Se Bloquea la Carga (con Cargas Bajas (Router/Nevera))?",
-      "a": "El parámetro clave de referencia es Recuperación rápida y operación segura sin riesgos, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Dejar encendido el botón AC para un router pequeño calienta la estación?",
+      "a": "Sí. Aunque el router consuma 12 W, tener el inversor AC encendido mantiene activos sus circuitos internos generando calor constante. Si además estás recargando la estación en modo rápido AC, ambas fuentes de calor se suman dentro del chasis."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Qué potencia de carga AC conviene configurar para evitar bloqueos térmicos con carga simultánea?",
+      "a": "Bajar la carga AC desde la app a un rango de 300 W a 500 W reduce drásticamente el estrés térmico sobre las celdas LiFePO4 y el rectificador, permitiendo cargar de forma continua mientras alimentas cargas bajas."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Debo apagar la nevera 12V si aparece la alerta térmica mientras cargo?",
+      "a": "No hace falta desconectar la nevera de inmediato salvo que el chasis esté muy caliente; basta con pausar la entrada de carga unos 15 minutos, separar la estación de la rejilla de la nevera y reanudar a menor potencia."
     }
   ],
   "related": [
-    "/mantenimiento-errores-y-seguridad-electrica/",
-    "/mantenimiento-errores-y-seguridad-electrica/puerto-12v-auto-no-entrega-corriente-o-se-calienta-enchufe-alta-temperatura/",
-    "/mantenimiento-errores-y-seguridad-electrica/actualizacion-de-firmware-por-app-cuando-conviene-hacerla-ecoflow-delta-river/",
-    "/mantenimiento-errores-y-seguridad-electrica/actualizacion-de-firmware-por-app-cuando-conviene-hacerla-jackery-explorer/"
+    "/mantenimiento-errores-y-seguridad-electrica/error-baja-o-alta-temperatura-bloqueo-termico-en-carga-cortes-de-luz-hogar/",
+    "/mantenimiento-errores-y-seguridad-electrica/error-baja-o-alta-temperatura-bloqueo-termico-en-carga-carga-vehiculo/",
+    "/mantenimiento-errores-y-seguridad-electrica/puerto-12v-auto-no-entrega-corriente-o-se-calienta-enchufe-jackery-explorer/",
+    "/mantenimiento-errores-y-seguridad-electrica/puerto-12v-auto-no-entrega-corriente-o-se-calienta-enchufe-cortes-de-luz-hogar/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/error-baja-o-alta-temperatura-bloqueo-termico-en-carga-bajo-consumo-router.webp"
 }

@@ -3,145 +3,124 @@
   "pillar": "conectores-cables-inversores-y-voltaje",
   "path": "/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-eeuu-120v/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "que es el calibre awg 10awg vs 12awg vs 14awg solar eeuu 120v",
   "title": "Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Redes de 110V–120V)",
-  "seoTitle": "Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Redes de 110V–120V) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Redes de 110V–120V): Compatibilidad eléctrica y de conectores en redes de 110v–120v. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Redes de 110V–120V): Compatibilidad eléctrica y de conectores en redes de 110v–120v (Conexión limpia sin cuellos de botella ni pérdida térmica).",
-  "quickAnswer": "Respecto a Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Redes de 110V–120V), la clave práctica es Conexión limpia sin cuellos de botella ni pérdida térmica (Compatibilidad eléctrica y de conectores en redes de 110v–120v). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Redes de 110V–120V) | guiadeenergiaportatil.com",
+  "metaDescription": "Calibre solar 10AWG vs 12AWG vs 14AWG en redes de 110V–120V. Dimensiona extensiones solares DC y alargadores AC de 1800W sin caídas de tensión.",
+  "excerpt": "Guía de calibre 10 AWG, 12 AWG y 14 AWG para redes de 110V–120V. Aprende a dimensionar tanto tus extensiones solares DC como los alargadores AC de hasta 1800W.",
+  "quickAnswer": "En entornos de **110V–120V**, usa **10 AWG** para extensiones solares de **6 a 15 metros** y para salidas AC de **30A (TT-30)**. En alargadores AC domésticos de **1500W–1800W** (**12.5A–15A**), elige mínimo **12 AWG**, reservando el **14 AWG** solo para cargas ligeras (<300W) o cables solares cortos menores a **3 metros**.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "cable-solar-mc4-xt60i",
-    "cable-mc4-dc7909-dc8020",
-    "ecoflow-delta-2"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Low-angle outdoor photograph looking across monocrystalline solar panels toward the station LCD: portable LiFePO4 power station and foldable solar setup demonstrating que es el calibre awg 10awg vs 12awg vs 14awg solar eeuu 120v highlighting que es el calibre awg 10awg vs 12awg vs 14awg solar eeuu 120v, on a sunny wooden mountain cabin porch facing afternoon sun, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Redes de 110V–120V)' (que es el calibre awg 10awg vs 12awg vs 14awg solar eeuu 120v) for guiadeenergiaportatil.com, featuring equipment in graphite gray with subtle amber indicator details, on a matte dark-gray technical mat with measuring tools nearby, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Redes de 110V–120V)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Redes de 110V–120V)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Compatibilidad eléctrica y de conectores en redes de 110v–120v** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conexión limpia sin cuellos de botella ni pérdida térmica**)."
+      "text": "En redes domésticas de **110V–120V** (Estados Unidos, Canadá y parte de América), el mismo consumo de **1800W** que en 220V exige **8.2A** duplica su intensidad a **15 amperios** en la salida **AC**. Si a eso sumas la carga solar de alta potencia en estaciones como la **EcoFlow DELTA 3 Plus** o la **Anker SOLIX C1000**, elegir bien entre **10 AWG, 12 AWG y 14 AWG** es vital tanto en el tendido fotovoltaico como en las regletas y cables de extensión AC."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Redes de 110V–120V)"
+      "text": "Doble exigencia en 110V–120V: amperaje en paneles y amperaje en AC"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Compatibilidad eléctrica y de conectores en redes de 110v–120v**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
+      "text": "En el lado solar DC, las estaciones de **1 kWh** reciben hasta **500W–600W** por puerto (**10A a 15A** entre **11V y 60V**), por lo que una extensión mayor a **5 metros** pide **10 AWG** para no perder vatios por resistencia. Paralelamente, en el lado **AC de 120V**, conectar un microondas, cafetera o calefactor de **1500W–1800W** a través de un alargador **14 AWG** largo provoca caída de voltaje y calentamiento en los enchufes **NEMA 5-15**, siendo obligatorio el **12 AWG** o **10 AWG** para cargas pesadas continuas."
     },
     {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conexión limpia sin cuellos de botella ni pérdida térmica",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "type": "p",
+      "text": "Si estás configurando un sistema completo en 120V, puedes revisar cómo gestionar la entrada solar por marca en nuestra [guía de calibre solar en EcoFlow](/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-ecoflow/) y nuestra [guía de calibre solar en Anker SOLIX](/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-anker-solix/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Redes de 110V–120V)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Aplicación en entorno 120V",
+        "Corriente aproximada",
+        "Distancia típica",
+        "Calibre AWG recomendado"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Extensión solar MC4 (paneles 200W–500W)",
+          "10 A – 15 A (DC)",
+          "6 a 15 metros",
+          "10 AWG"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Extensión solar MC4 corta",
+          "8 A – 12 A (DC)",
+          "3 a 5 metros",
+          "12 AWG"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Alargador AC 120V para cargas de 1500W–1800W",
+          "12.5 A – 15 A (AC)",
+          "5 a 15 metros",
+          "12 AWG o 10 AWG"
+        ],
+        [
+          "Alargador AC 120V para router/laptop (< 300W)",
+          "< 2.5 A (AC)",
+          "3 a 10 metros",
+          "14 AWG"
         ]
-      ]
+      ],
+      "caption": "Guía de calibre AWG para sistemas solares y cargas AC en redes de 110V–120V"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Redes de 110V–120V)"
+      "text": "Frecuencia 60Hz, enchufes NEMA y protección contra sobrecalentamiento"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Compatibilidad eléctrica y de conectores en redes de 110v–120v, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conexión limpia sin cuellos de botella ni pérdida térmica)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
+      "type": "p",
+      "text": "En redes de **110V–120V a 60Hz**, las normativas **UL** y **NEC** recomiendan no superar el **80 %** de la capacidad continua de un circuito. Un alargador **14 AWG** tiene un límite nominal de **15A**, pero operarlo a **15A** continuos durante una hora con una **EcoFlow DELTA 2** al máximo de su inversor genera caída de tensión notable. Pasar a **12 AWG** (20A) o **10 AWG** (30A) mantiene las clavijas frías y evita disparos térmicos. Para entender cómo influye la frecuencia de la red en tus aparatos, revisa nuestra guía sobre [50Hz vs 60Hz en estaciones portátiles EcoFlow](/conectores-cables-inversores-y-voltaje/diferencia-frecuencia-50hz-vs-60hz-en-estaciones-portatiles-ecoflow/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Muchos cables domésticos económicos para lámparas son 16 AWG (13A máx.). Conectar cargas de 1500W–1800W a 120V en un cable 16 AWG puede derretir el aislamiento. Usa mínimo 12 AWG para herramientas, cafeteras o respaldo de nevera doméstica.",
+      "title": "Nunca uses alargadores 16 AWG en estaciones de 1800W a 120V"
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Lista de verificación para cableado seguro en 110V–120V"
     },
     {
-      "type": "ul",
+      "type": "ol",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "Asigna **10 AWG** a tus extensiones solares exteriores de más de **5 metros** para maximizar el MPPT.",
+        "Utiliza alargadores **12 AWG** con enchufe **NEMA 5-15** para alimentar electrodomésticos de **1200W–1800W** desde la estación.",
+        "Reserva el **14 AWG** únicamente para tramos solares muy cortos (<3 m) o cargas ligeras como iluminación y electrónica; consulta más detalles en nuestra [guía de calibre solar con router y laptop](/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-router-y-laptop/) y en el [hub de conectores, cables, inversores y voltaje](/conectores-cables-inversores-y-voltaje/)."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Revisa la disponibilidad de cables solares 10 AWG y alargadores AC de trabajo pesado 12 AWG en las tarjetas de Amazon integradas, o consulta a nuestro Asesor IA para armar tu kit de 120V sin riesgos."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Guía de Calibre Solar: 10AWG vs 12AWG vs 14AWG y Caída de Tensión (en Redes de 110V–120V)?",
-      "a": "El parámetro clave de referencia es Conexión limpia sin cuellos de botella ni pérdida térmica, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Por qué en redes de 120V necesito cables AC más gruesos que en 220V?",
+      "a": "Porque en 120V la corriente para una misma potencia (1800W = 15A) es el doble que en 220V (8.2A). Un cable 14 AWG largo trabajando cerca de 15A se calienta y sufre caída de tensión, por lo que conviene subir a 12 AWG."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Puedo usar un alargador AC de 12 AWG para extender mis paneles solares?",
+      "a": "Los cables solares (10 AWG / 12 AWG con MC4) tienen doble aislamiento XLPE resistente a rayos UV para corriente continua, mientras que los alargadores AC usan clavijas NEMA y cubierta para corriente alterna. No deben intercambiarse."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Cuándo necesito 10 AWG en el lado AC de 120V?",
+      "a": "Para paneles solares a más de 5 metros y para tomas de 30A (NEMA TT-30 en RV) se recomienda 10 AWG. Para cargas estándar de 15A–20A en enchufes NEMA 5-15, el 12 AWG es suficiente."
     }
   ],
   "related": [
-    "/conectores-cables-inversores-y-voltaje/",
-    "/conectores-cables-inversores-y-voltaje/diferencia-conector-dc7909-y-dc8020-en-jackery-nevera-portatil-12v/",
-    "/conectores-cables-inversores-y-voltaje/diferencia-conector-dc7909-y-dc8020-en-jackery-router-y-laptop/",
-    "/conectores-cables-inversores-y-voltaje/diferencia-conector-dc7909-y-dc8020-en-jackery-carga-vehiculo/"
+    "/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-ecoflow/",
+    "/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-anker-solix/",
+    "/conectores-cables-inversores-y-voltaje/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-router-y-laptop/",
+    "/conectores-cables-inversores-y-voltaje/diferencia-frecuencia-50hz-vs-60hz-en-estaciones-portatiles-ecoflow/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/que-es-el-calibre-awg-10awg-vs-12awg-vs-14awg-solar-eeuu-120v.webp"
 }

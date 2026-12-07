@@ -4,144 +4,122 @@
   "path": "/compatibilidad-solar-mppt-y-carga/cargar-estacion-por-solar-y-corriente-ac-al-mismo-tiempo-verano-y-calor/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cargar estacion por solar y corriente ac al mismo tiempo verano y calor",
   "title": "Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Verano a +35 °C)",
-  "seoTitle": "Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Verano a +35 °C) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Verano a +35 °C): Análisis MPPT aplicado en verano a +35 °c. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Verano a +35 °C): Análisis MPPT aplicado en verano a +35 °c (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Verano a +35 °C), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado en verano a +35 °c). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
-  "readingMinutes": 6,
-  "amazonProducts": [
-    "jackery-explorer-1000-v2",
-    "jackery-solarsaga-200w",
-    "cable-mc4-dc7909-dc8020"
-  ],
+  "seoTitle": "Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Verano a +35 °C) | guiadeenergiaportatil.com",
+  "metaDescription": "Carga dual AC + Solar en verano a +35 °C: cómo evitar el sobrecalentamiento del BMS, ajustar la potencia AC en la app y proteger tus baterías LiFePO4.",
+  "excerpt": "Cómo evitar el sobrecalentamiento y el recorte de potencia (throttling) al usar carga dual AC + Solar en verano a +35 °C en estaciones EcoFlow, BLUETTI y Jackery.",
+  "quickAnswer": "A +35 °C, combinar carga rápida AC y solar puede llevar las celdas LiFePO4 sobre los 45 °C y activar recortes térmicos del BMS. Para evitarlo, mantén la estación a la sombra con cables largos y reduce la potencia de carga AC a 300W–400W en la aplicación.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Three-quarter editorial product angle on an outdoor timber table (50mm lens): portable LiFePO4 power station and foldable solar setup demonstrating cargar estacion por solar y corriente ac al mismo tiempo verano y calor highlighting cargar estacion por solar y corriente ac al mismo tiempo verano y calor, on a neat workshop bench beside a digital wattmeter and 10AWG MC4 cables, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Wide environmental domestic interior shot on 24mm lens: realistic scene illustrating 'Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Verano a +35 °C)' (cargar estacion por solar y corriente ac al mismo tiempo verano y calor) for guiadeenergiaportatil.com, featuring equipment in matte charcoal black with brushed aluminum accents, on a matte dark-gray technical mat with measuring tools nearby, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Verano a +35 °C)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Verano a +35 °C)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado en verano a +35 °c** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "Al mediodía en **verano a +35 °C** o más, el sol parece el aliado perfecto, pero el calor extremo es el mayor enemigo de la carga dual **AC + Solar**. Un rectificador **AC** metiendo **1200W** mientras el **MPPT** gestiona **500W** solares eleva la temperatura interna de las celdas **LiFePO4** hasta disparar reducciones de potencia (*thermal throttling*) o paradas de seguridad."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Verano a +35 °C)"
+      "text": "Doble estrés térmico: rectificador AC + controlador MPPT"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado en verano a +35 °c**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Cuando la temperatura ambiente supera los **35 °C**, el aire que absorben los ventiladores de una **EcoFlow DELTA 2**, **BLUETTI AC180** o **Jackery Explorer 1000 v2** ya llega caliente. Al mismo tiempo, la conversión **AC-DC** del cargador interno genera mucho más calor residual que la etapa solar. Si dejas la carga rápida de pared al máximo junto con **500W** solares, el **BMS** detectará que las celdas superan los **45 °C (113 °F)** y recortará la velocidad de carga de golpe o detendrá el sistema hasta enfriarse."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Verano a +35 °C)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Componente Afectado",
+        "Comportamiento a +35 °C / +40 °C",
+        "Consecuencia en Carga Dual",
+        "Solución Práctica"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Paneles Solares",
+          "El Vmp cae ~0.35 % por cada °C sobre 25 °C",
+          "Entregan 10 %–15 % menos vatios al mediodía",
+          "Elevar los paneles del suelo para que circule aire debajo"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Rectificador AC Interno",
+          "Genera calor adicional dentro del chasis",
+          "Dispara ventiladores al máximo y calienta celdas",
+          "Reducir carga AC en la app a 300W–500W durante el día"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Batería LiFePO4",
+          "Límite de carga segura entre 45 °C y 50 °C",
+          "Pausa automática de entrada AC y Solar por BMS",
+          "Colocar la estación siempre a la sombra y ventilada"
         ]
-      ]
+      ],
+      "caption": "Impacto del calor extremo (+35 °C) en la carga dual AC + Solar"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Verano a +35 °C)"
+      "text": "Por qué tus paneles rinden menos con calor extremo y cómo mitigarlo"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Mantén la estación a la sombra total",
+          "text": "Nunca dejes la estación portátil bajo el sol directo junto a los paneles; usa cables de extensión MC4 para mantenerla bajo techo, toldo o dentro del vehículo ventilado."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado en verano a +35 °c, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
+          "name": "Limita la potencia de carga AC en la app",
+          "text": "En EcoFlow o BLUETTI, baja la entrada AC a 300W–400W o activa el modo silencioso (<30 dB) durante las horas de más calor para reducir la carga térmica."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Deja espacio libre en las rejillas",
+          "text": "Asegura al menos 15 cm de separación alrededor de las tomas y salidas de aire para que los ventiladores disipen el calor del inversor y del MPPT. Para más detalle técnico, revisa qué pasa si superas amperios o voltios en verano a +35 °C."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Planificación de cargas en camper y terrazas soleadas"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "p",
+      "text": "Si utilizas la estación para alimentar una refrigeradora portátil **12V** en camping de verano o como respaldo en una furgoneta, la gestión térmica define cuántas horas de autonomía real obtendrás. Revisa nuestras guías sobre [qué pasa en verano a +35 °C](/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-verano-y-calor/), [conexión de paneles en camper](/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-camper-y-techo/) y el [hub de compatibilidad solar](/compatibilidad-solar-mppt-y-carga/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Dejar una estación LiFePO4 cargando al sol directo mientras recibe corriente AC puede superar los 45 °C internos en menos de 20 minutos, activando el corte térmico del BMS y acortando la vida útil de las celdas.",
+      "title": "Advertencia térmica en verano"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Explora las tarjetas de Amazon de esta página para encontrar cables de extensión solar y estaciones con gestión térmica avanzada, o pide consejo a nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cómo Funciona la Carga Dual AC + Solar en EcoFlow, BLUETTI y Jackery (en Verano a +35 °C)?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Por qué mi estación reduce la velocidad de carga en verano cuando uso AC y solar juntos?",
+      "a": "Porque al sumar el calor de la conversión AC-DC y del MPPT a una temperatura ambiente de +35 °C, las celdas LiFePO4 superan los 45 °C y el BMS reduce o detiene la carga por seguridad."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Qué ajuste evita que salte la protección por temperatura en días calurosos?",
+      "a": "Limitar la entrada AC a 300W–400W en la aplicación, colocar la estación a la sombra mediante un alargador solar y dejar despejadas las rejillas de ventilación."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Es normal que mis paneles entreguen menos vatios al mediodía en pleno verano?",
+      "a": "Sí, el calor extremo reduce el voltaje de operación de las células fotovoltaicas (alrededor de 0.35 % por cada grado sobre 25 °C), haciendo que un panel de 200W entregue unos 150W en lugar de 180W."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-paneles-100w/",
-    "/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-paneles-200w/",
-    "/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-paneles-400w/"
+    "/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-camper-y-techo/",
+    "/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-estaciones-limite-50v-60v/",
+    "/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-paneles-200w/",
+    "/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-verano-y-calor/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/cargar-estacion-por-solar-y-corriente-ac-al-mismo-tiempo-verano-y-calor.webp"
 }

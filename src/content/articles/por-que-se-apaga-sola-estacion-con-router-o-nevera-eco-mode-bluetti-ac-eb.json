@@ -4,144 +4,122 @@
   "path": "/mantenimiento-errores-y-seguridad-electrica/por-que-se-apaga-sola-estacion-con-router-o-nevera-eco-mode-bluetti-ac-eb/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "por que se apaga sola estacion con router o nevera eco mode bluetti ac eb",
   "title": "Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (en BLUETTI AC y EB)",
-  "seoTitle": "Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (en BLUETTI AC y EB) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (en BLUETTI AC y EB): Diagnóstico técnico paso a paso en bluetti ac y eb. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (en BLUETTI AC y EB): Diagnóstico técnico paso a paso en bluetti ac y eb (Recuperación rápida y operación segura sin riesgos).",
-  "quickAnswer": "Respecto a Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (en BLUETTI AC y EB), la clave práctica es Recuperación rápida y operación segura sin riesgos (Diagnóstico técnico paso a paso en bluetti ac y eb). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (en BLUETTI AC y EB) | guiadeenergiaportatil.com",
+  "metaDescription": "Soluciona el apagado a las 4 horas de tu BLUETTI AC180 o serie EB con router o nevera desactivando el ECO Mode de fábrica paso a paso.",
+  "excerpt": "Aprende por qué las estaciones BLUETTI AC180 y serie EB se apagan a las 4 horas con un router o nevera y cómo desactivar el ECO Mode desde la app o pantalla.",
+  "quickAnswer": "Las estaciones BLUETTI AC y EB traen el ECO Mode activado de fábrica, lo que apaga la salida AC tras 4 horas si el consumo es menor a 15W–20W (típico en routers o neveras en pausa). Para evitarlo, abre la app BLUETTI por Bluetooth y desactiva ECO Mode, o mantén pulsados AC y DC en modelos sin app.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "bluetti-ac180",
-    "bluetti-pv200-solar",
-    "cable-solar-mc4-xt60i"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Overhead flat-lay knolling composition showcasing power station, foldable panel and MC4/XT60i cables (35mm lens): portable LiFePO4 power station and foldable solar setup demonstrating por que se apaga sola estacion con router o nevera eco mode bluetti ac eb highlighting por que se apaga sola estacion con router o nevera eco mode bluetti ac eb, at a pine forest campsite beside an open dome tent, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (en BLUETTI AC y EB)' (por que se apaga sola estacion con router o nevera eco mode bluetti ac eb) for guiadeenergiaportatil.com, featuring equipment in matte charcoal black with brushed aluminum accents, in a well-organized domestic utility area with natural plants nearby, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (en BLUETTI AC y EB)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (en BLUETTI AC y EB)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Diagnóstico técnico paso a paso en bluetti ac y eb** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Recuperación rápida y operación segura sin riesgos**)."
+      "text": "Estrenas una **BLUETTI AC180** (**1152Wh / 1800W**) o una unidad de la serie **EB**, enchufas tu router de internet o una mini nevera y, exactamente **4 horas después**, la estación corta la corriente sin previo aviso. Este comportamiento es la causa número uno de consultas en soporte técnico y se debe a que **ECO Mode** viene activado por defecto de fábrica."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (en BLUETTI AC y EB)"
+      "text": "Qué hace el ECO Mode de fábrica en BLUETTI AC180 y serie EB"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Diagnóstico técnico paso a paso en bluetti ac y eb**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Recuperación rápida y operación segura sin riesgos",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "En las estaciones **BLUETTI AC y EB**, el **ECO Mode** está programado para apagar automáticamente la salida **AC** si el consumo permanece por debajo de **15W a 20W** (o la salida **DC** si baja de **5W a 10W**) durante **4 horas consecutivas**. Aunque resulta útil para evitar olvidos, desconecta sin remedio routers Wi-Fi domésticos, cámaras de seguridad o refrigeradoras cuyo compresor cicla y pasa largos ratos apagado. Puedes consultar otras soluciones de fallos en nuestro [hub de mantenimiento, errores y seguridad eléctrica](/mantenimiento-errores-y-seguridad-electrica/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (en BLUETTI AC y EB)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Parámetro BLUETTI",
+        "Valor de fábrica",
+        "Umbral de apagado",
+        "Ajuste para router / nevera"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "ECO Mode (AC)",
+          "Activado (ON)",
+          "< 15W – 20W por 4 h",
+          "Desactivar (OFF)"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "ECO Mode (DC)",
+          "Activado (ON)",
+          "< 5W – 10W por 4 h",
+          "Desactivar (OFF)"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Tiempo configurable en App",
+          "4 horas (1h–4h opciones)",
+          "Cuenta regresiva continua",
+          "Desactivar ECO por completo"
         ]
-      ]
+      ],
+      "caption": "Configuración del ECO Mode en estaciones BLUETTI AC y EB"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (en BLUETTI AC y EB)"
+      "text": "Cómo desactivar ECO Mode en BLUETTI paso a paso"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "En BLUETTI AC180 y modelos con App",
+          "text": "Conecta tu teléfono mediante **Bluetooth** en la aplicación **BLUETTI**, entra a **Settings (Ajustes)** y desliza el interruptor de **ECO Mode** a **OFF**."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Diagnóstico técnico paso a paso en bluetti ac y eb, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Recuperación rápida y operación segura sin riesgos)."
+          "name": "En pantallas con acceso por botones (serie EB)",
+          "text": "Mantén presionados simultáneamente los botones **AC** y **DC** durante **2 segundos** hasta ingresar al menú de configuración (donde parpadea `P01`/`ECO`), navega hasta **ECO** y cámbialo a **OFF**."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Confirma que el ícono ECO desaparezca",
+          "text": "Verifica en la pantalla LCD frontal de tu estación que las letras **ECO** ya no estén visibles antes de dejar la nevera o el router desatendidos."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "En la BLUETTI AC180, una vez que apagas el ECO Mode desde la aplicación, la estación funciona con respaldo UPS (<20 ms) continuo sin cortar cargas bajas, ideal para mantener un módem y una PC encendidos toda la noche.",
+      "title": "Ventaja de desactivar ECO en BLUETTI AC180"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "h2",
+      "text": "Cuidados adicionales en exteriores y comparación con otras marcas"
+    },
+    {
+      "type": "p",
+      "text": "Si vas a usar tu BLUETTI en campamentos donde las temperaturas nocturnas hacen que la nevera trabaje menos, revisa las recomendaciones de nuestra guía sobre [ECO Mode en camping y exteriores](/mantenimiento-errores-y-seguridad-electrica/por-que-se-apaga-sola-estacion-con-router-o-nevera-eco-mode-camping-exteriores/). Igualmente, si buscas comparar cómo gestiona el mismo escenario la competencia, consulta el artículo sobre [autoapagado en Jackery Explorer](/mantenimiento-errores-y-seguridad-electrica/por-que-se-apaga-sola-estacion-con-router-o-nevera-eco-mode-jackery-explorer/). Recuerda volver a activar **ECO Mode** cuando guardes la estación tras una emergencia."
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Evaluando la BLUETTI AC180 de 1152Wh / 1800W para respaldo en casa o viajes? Consulta al Asesor IA del sitio o revisa disponibilidad vigente en las tarjetas de Amazon integradas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (en BLUETTI AC y EB)?",
-      "a": "El parámetro clave de referencia es Recuperación rápida y operación segura sin riesgos, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Por qué mi BLUETTI AC180 se apaga sola a las 4 horas de uso?",
+      "a": "Porque BLUETTI activa de fábrica el ECO Mode, el cual apaga la salida AC tras 4 horas si la carga es inferior a 15W–20W, algo muy común en routers Wi-Fi y neveras entre ciclos de compresor."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Necesito internet para desactivar el ECO Mode en BLUETTI?",
+      "a": "No. En la BLUETTI AC180 y modelos recientes basta con entrar a la app BLUETTI por Bluetooth y desactivar ECO Mode; en modelos EB clásicos se hace presionando juntos los botones AC y DC."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿El puerto 12V DC de BLUETTI también se apaga con el ECO Mode?",
+      "a": "La salida 12V DC también tiene su propio umbral de ECO Mode (alrededor de 5W–10W). Si desactivas ECO Mode en la configuración, tanto AC como DC permanecerán encendidos de forma continua."
     }
   ],
   "related": [
-    "/mantenimiento-errores-y-seguridad-electrica/",
-    "/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-anker-solix/",
-    "/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-cortes-de-luz-hogar/",
-    "/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-camping-exteriores/"
+    "/mantenimiento-errores-y-seguridad-electrica/seguridad-electrica-nunca-abrir-baterias-litio-ni-mojar-ac-alta-temperatura/",
+    "/mantenimiento-errores-y-seguridad-electrica/por-que-se-apaga-sola-estacion-con-router-o-nevera-eco-mode-jackery-explorer/",
+    "/mantenimiento-errores-y-seguridad-electrica/por-que-se-apaga-sola-estacion-con-router-o-nevera-eco-mode-camping-exteriores/",
+    "/mantenimiento-errores-y-seguridad-electrica/por-que-se-apaga-sola-estacion-con-router-o-nevera-eco-mode-bajo-consumo-router/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/por-que-se-apaga-sola-estacion-con-router-o-nevera-eco-mode-bluetti-ac-eb.webp"
 }

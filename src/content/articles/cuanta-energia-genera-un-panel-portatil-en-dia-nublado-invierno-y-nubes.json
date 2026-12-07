@@ -4,144 +4,113 @@
   "path": "/compatibilidad-solar-mppt-y-carga/cuanta-energia-genera-un-panel-portatil-en-dia-nublado-invierno-y-nubes/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cuanta energia genera un panel portatil en dia nublado invierno y nubes",
   "title": "Cuántos Watts Da un Panel Plegable de 100W y 200W en Día Nublado o Lluvia (en Invierno y Días Nublados)",
-  "seoTitle": "Cuántos Watts Da un Panel Plegable de 100W y 200W en Día Nublado o Lluvia (en Invierno y Días Nublados) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cuántos Watts Da un Panel Plegable de 100W y 200W en Día Nublado o Lluvia (en Invierno y Días Nublados): Análisis MPPT aplicado en invierno y días nublados. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cuántos Watts Da un Panel Plegable de 100W y 200W en Día Nublado o Lluvia (en Invierno y Días Nublados): Análisis MPPT aplicado en invierno y días nublados (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Cuántos Watts Da un Panel Plegable de 100W y 200W en Día Nublado o Lluvia (en Invierno y Días Nublados), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado en invierno y días nublados). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Cuántos Watts Da un Panel Plegable de 100W y 200W en Día Nublado o Lluvia (en Invierno y Días Nublados) | guiadeenergiaportatil.com",
+  "metaDescription": "Watts reales de paneles de 100W y 200W en invierno y días nublados. Efecto del frío en el voltaje Voc, Wh diarios y cuidado de baterías LiFePO4.",
+  "excerpt": "Descubre cuántos watts y Wh diarios generan los paneles portátiles de 100W y 200W en invierno nublado, cómo afecta el frío al voltaje Voc y por qué debes cuidar la temperatura de tu batería.",
+  "quickAnswer": "En invierno nublado, un panel portátil de 100W genera entre 12W y 25W (~95Wh/día) y uno de 200W entrega entre 30W y 55W (~220Wh/día) por los días cortos y baja irradiancia. Aunque el frío eleva el voltaje Voc, no compensa la falta de fotones bajo nubes densas.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-220w-bifacial-solar",
-    "ecoflow-delta-2",
-    "cable-solar-mc4-xt60i"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Wide editorial interior view of an apartment living space powered silently during a blackout: portable LiFePO4 power station and foldable solar setup demonstrating cuanta energia genera un panel portatil en dia nublado invierno y nubes highlighting cuanta energia genera un panel portatil en dia nublado invierno y nubes, inside a warm birch-wood campervan conversion with 12V LED lights, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Over-the-shoulder hands-on demonstration perspective in natural light: realistic scene illustrating 'Cuántos Watts Da un Panel Plegable de 100W y 200W en Día Nublado o Lluvia (en Invierno y Días Nublados)' (cuanta energia genera un panel portatil en dia nublado invierno y nubes) for guiadeenergiaportatil.com, featuring equipment in graphite gray with subtle amber indicator details, inside a bright contemporary apartment with minimalist decor, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cuántos Watts Da un Panel Plegable de 100W y 200W en Día Nublado o Lluvia (en Invierno y Días Nublados)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cuántos Watts Da un Panel Plegable de 100W y 200W en Día Nublado o Lluvia (en Invierno y Días Nublados)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado en invierno y días nublados** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "El invierno combina tres factores que castigan cualquier sistema solar portátil: días cortos de apenas **5 a 6 horas** de luz aprovechable, un sol que apenas sube **25°–35°** sobre el horizonte y capas de nubes bajas persistentes. En este escenario, saber exactamente qué esperar de tus paneles de **100W y 200W** evita quedarte sin energía en ruta o durante cortes de luz invernales."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cuántos Watts Da un Panel Plegable de 100W y 200W en Día Nublado o Lluvia (en Invierno y Días Nublados)"
+      "text": "Por qué el frío sube el voltaje pero no compensa la falta de luz"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado en invierno y días nublados**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Existe el mito de que el frío hace rendir más a los paneles solares en invierno. Es cierto que el silicio monocristalino trabaja mejor en bajas temperaturas —el **Voc** sube alrededor de **0.3 % por cada grado** bajo los **25 °C**—, pero ese extra de voltaje no crea amperios donde no hay fotones. Con una irradiancia invernal nublada de **100–200 W/m²**, un panel de **100W** rinde **10W–25W** y uno de **200W** entrega **25W–55W**. Si quieres profundizar en las curvas de corriente y tensión, visita el [hub de compatibilidad solar MPPT y carga](/compatibilidad-solar-mppt-y-carga/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cuántos Watts Da un Panel Plegable de 100W y 200W en Día Nublado o Lluvia (en Invierno y Días Nublados)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Escenario invernal",
+        "Panel 100W (W / Wh día)",
+        "Panel 200W (W / Wh día)",
+        "Estación recomendada"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Invierno despejado (sol bajo)",
+          "65W – 80W / ~380Wh",
+          "135W – 165W / ~800Wh",
+          "Todas (28V a 150V)"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Invierno nublado estándar",
+          "12W – 25W / ~95Wh",
+          "30W – 55W / ~220Wh",
+          "50V–60V con 200W o 2×100W"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Lluvia fría / niebla espesa",
+          "2W – 8W / ~25Wh",
+          "6W – 18W / ~65Wh",
+          "Evitar drenaje por inversor AC"
         ]
-      ]
+      ],
+      "caption": "Producción diaria en invierno nublado (5.5 horas útiles) con paneles de 100W y 200W"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cuántos Watts Da un Panel Plegable de 100W y 200W en Día Nublado o Lluvia (en Invierno y Días Nublados)"
+      "text": "Estrategias de inclinación y conexión para exprimir el invierno gris"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado en invierno y días nublados, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
+      "type": "p",
+      "text": "Cuando aparece cualquier claro entre las nubes en invierno, el sol está muy bajo: inclinar el panel a **55°–65°** respecto al suelo capta mucha más energía que dejarlo casi plano. Sin embargo, si el cielo está totalmente encapotado y uniforme, vuelve a bajarlo a **15°–20°** para abarcar toda la bóveda celeste. Además, si usas estaciones pequeñas, recuerda que en frío el **Voc** sube: revisa [cómo conectar paneles en serie vs paralelo en invierno y días nublados](/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-invierno-y-nubes/) y evita superar el tope de voltaje como explicamos en [estaciones de límite 28V](/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-estaciones-limite-28v/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Nunca cargues una batería LiFePO4 congelada por debajo de 0 °C",
+      "title": "Protección térmica en invierno"
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Checklist invernal para mantener tu estación operativa bajo nubes"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "Guarda la estación portátil dentro de la carpa, cabaña o vehículo para que las celdas **LiFePO4** se mantengan por encima de **5 °C** y acepten carga solar desde primera hora.",
+        "Retira de inmediato la escarcha o nieve fina acumulada sobre el panel antes de desplegarlo; incluso una capa traslúcida bloquea más del **70 %** de la radiación.",
+        "Dimensiona tu kit pensando en **200W mínimos** si dependes del sol invernal para alimentar un **CPAP**, router o laptop durante varios días nublados."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Revisa disponibilidad de paneles de 200W y estaciones LiFePO4 en las tarjetas de Amazon integradas, o consulta al Asesor IA para estimar tu autonomía invernal exacta."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cuántos Watts Da un Panel Plegable de 100W y 200W en Día Nublado o Lluvia (en Invierno y Días Nublados)?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Cuánta energía diaria da un panel de 100W o 200W en invierno nublado?",
+      "a": "En invierno nublado (unos 100–200 W/m² y apenas 5–6 horas de luz), un panel de 100W rinde 12W–25W (unos 95Wh al día), mientras uno de 200W entrega 30W–55W (unos 220Wh al día). La producción total baja frente al verano por la menor duración del día."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Por qué mi panel rinde tan poco en invierno si hace frío?",
+      "a": "Aunque el frío aumenta ligeramente el voltaje de las celdas solares, la niebla espesa bloquea casi toda la radiación directa y difusa. En niebla densa la potencia cae a 5W–18W incluso con un panel de 200W."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Se puede dejar el panel conectado si hay heladas o temperaturas bajo cero?",
+      "a": "Sí, las celdas monocristalinas soportan temperaturas bajo cero sin problema. El límite está en la estación portátil: sus baterías LiFePO4 bloquean la carga por seguridad si están por debajo de 0 °C, por lo que conviene mantener la estación resguardada."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/perdida-de-carga-solar-en-cables-largos-como-elegir-calibre-estaciones-limite-150v/",
-    "/compatibilidad-solar-mppt-y-carga/perdida-de-carga-solar-en-cables-largos-como-elegir-calibre-paneles-100w/",
-    "/compatibilidad-solar-mppt-y-carga/perdida-de-carga-solar-en-cables-largos-como-elegir-calibre-paneles-200w/"
+    "/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-verano-y-calor/",
+    "/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-estaciones-limite-28v/",
+    "/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-paneles-100w/",
+    "/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-invierno-y-nubes/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/cuanta-energia-genera-un-panel-portatil-en-dia-nublado-invierno-y-nubes.webp"
 }

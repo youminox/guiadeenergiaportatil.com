@@ -4,144 +4,131 @@
   "path": "/compatibilidad-solar-mppt-y-carga/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-paneles-100w/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cuanto sube el voltaje voc de un panel en clima frio paneles 100w",
   "title": "Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (con Paneles de 100W)",
-  "seoTitle": "Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (con Paneles de 100W) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (con Paneles de 100W): Análisis MPPT aplicado con paneles de 100w. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (con Paneles de 100W): Análisis MPPT aplicado con paneles de 100w (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (con Paneles de 100W), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado con paneles de 100w). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
-  "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-220w-bifacial-solar",
-    "ecoflow-delta-2",
-    "cable-solar-mc4-xt60i"
-  ],
+  "seoTitle": "Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (con Paneles de 100W) | guiadeenergiaportatil.com",
+  "metaDescription": "Calcula cuánto sube el voltaje Voc de paneles de 100W en invierno y aprende si debes conectarlos en serie o en paralelo según tu estación portátil.",
+  "excerpt": "Tabla y guía práctica para calcular cuánto sube el voltaje Voc de paneles solares de 100W en mañanas bajo cero y elegir entre serie o paralelo sin riesgo.",
+  "quickAnswer": "Un panel solar de 100W (con Voc típico de 21.6V a 24.5V a 25 °C) sube entre 1.8V y 3.2V adicionales en madrugadas de 0 °C a -15 °C. Individualmente es seguro para casi cualquier estación, pero al conectar dos o tres en serie el Voc conjunto supera los 50V–75V en frío.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Over-the-shoulder lifestyle photograph connecting a portable fridge or Wi-Fi router: portable LiFePO4 power station and foldable solar setup demonstrating cuanto sube el voltaje voc de un panel en clima frio paneles 100w highlighting cuanto sube el voltaje voc de un panel en clima frio paneles 100w, in a cozy family living room next to a floor lamp and charging cables, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Close-up ergonomic grip and control panel perspective in crisp daylight: realistic scene illustrating 'Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (con Paneles de 100W)' (cuanto sube el voltaje voc de un panel en clima frio paneles 100w) for guiadeenergiaportatil.com, featuring equipment in arctic white with warm stone-gray details, on a solid oak workbench in a tidy modern home space, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (con Paneles de 100W)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (con Paneles de 100W)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado con paneles de 100w** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "Un panel plegable de **100W** parece inofensivo por su tamaño compacto, pero su voltaje de circuito abierto varía mucho más de lo que la gente cree entre marcas: algunos módulos de **36 celdas** declaran **21.6V Voc**, mientras otros de alta eficiencia suben a **24.8V** o **26V**. En una madrugada de invierno a **-10 °C**, esa diferencia de apenas **3V** en la etiqueta decide si dos paneles en serie arrancan sin problemas o bloquean tu estación de **50V**."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (con Paneles de 100W)"
+      "text": "Cuánto sube realmente un módulo de 100W en heladas"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado con paneles de 100w**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Los paneles portátiles de **100W** suelen emplear celdas monocristalinas con un coeficiente térmico de **-0.30 %/°C** a **-0.33 %/°C**. A **25 °C** (**STC**), un modelo estándar entrega **22.5V Voc**; cuando el termómetro cae a **0 °C**, ese mismo panel marca **24.3V**, y a **-15 °C** alcanza **25.4V**. Aunque individualmente es seguro para casi cualquier estación —incluso las de **28V**—, el escenario cambia si decides encadenar dos o tres unidades en serie. Consulta las reglas básicas de emparejamiento en el [hub de compatibilidad solar MPPT y carga](/compatibilidad-solar-mppt-y-carga/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (con Paneles de 100W)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Temperatura de celda",
+        "Variación térmica",
+        "1 panel 100W (Voc)",
+        "2 paneles en serie (Voc)",
+        "3 paneles en serie (Voc)"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "+25 °C (Estándar STC)",
+          "0 %",
+          "22.5V",
+          "45.0V",
+          "67.5V"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "+5 °C (Mañana fresca)",
+          "+6.4 %",
+          "23.9V",
+          "47.9V",
+          "71.8V"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "0 °C (Helada ligera)",
+          "+8.0 %",
+          "24.3V",
+          "48.6V",
+          "72.9V"
+        ],
+        [
+          "-10 °C (Invierno frío)",
+          "+11.2 %",
+          "25.0V",
+          "50.0V",
+          "75.1V"
+        ],
+        [
+          "-20 °C (Alta montaña)",
+          "+14.4 %",
+          "25.7V",
+          "51.5V",
+          "77.2V"
         ]
+      ],
+      "caption": "Subida de voltaje Voc en un panel típico de 100W (22.5V STC, coeficiente -0.32 %/°C) según configuración"
+    },
+    {
+      "type": "h2",
+      "text": "Errores frecuentes al combinar paneles de 100W en invierno"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Asumir que todo panel de 100W es \"de 12V\":** ese término comercial no refleja el **Voc** real, que siempre supera los **21V** y puede rozar los **26V** en modelos rígidos de **36/40 celdas**.",
+        "**Encadenar dos en serie en puertos de 50V:** a **-10 °C** dos placas de **22.5V** tocan exactamente **50.0V**, dejando cero margen ante ráfagas más frías.",
+        "**Mezclar marcas con distinto Voc:** en serie domina la corriente del panel menor, pero los **Voc** se siguen sumando íntegramente en frío."
       ]
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (con Paneles de 100W)"
+      "text": "Cuándo usar paralelo con paneles de 100W y qué esperar del rendimiento"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado con paneles de 100w, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
+      "type": "p",
+      "text": "Conectar dos paneles de **100W** en paralelo mediante un divisor **MC4 en Y** mantiene el **Voc** en **24V–25V** incluso a **-20 °C** y suma unos **10A–11A**, cifra que digieren sin problema la **EcoFlow DELTA 2** (**15A**) o la **BLUETTI AC180** (**10A**). Si montas estos paneles de forma permanente en vehículo, revisa nuestra guía de [carga simultánea en instalación fija de camper](/compatibilidad-solar-mppt-y-carga/carga-simultanea-pass-through-solar-mientras-usas-la-estacion-camper-y-techo/). También puedes comparar cómo rinden módulos mayores en el artículo sobre [paneles bifaciales de 200W–220W](/compatibilidad-solar-mppt-y-carga/como-funciona-panel-bifacial-en-arena-concreto-y-cesped-paneles-200w/)."
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "En paneles de 100W de lona plegable (ETFE), las celdas se enfrían más rápido por detrás que en un módulo rígido montado sobre techo cerrado, por lo que alcanzan su Voc máximo de invierno con mayor rapidez al amanecer.",
+      "title": "Dato técnico de construcción ETFE"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Quieres saber si tus paneles de 100W son seguros en serie para tu estación? Pregunta al Asesor IA del portal o compara modelos compatibles en las tarjetas de Amazon integradas abajo."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cuánto Sube el Voltaje Voc de un Panel Solar en Madrugadas Frías de Invierno (con Paneles de 100W)?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Un solo panel de 100W puede superar el límite de 28V de una estación pequeña?",
+      "a": "Un solo panel de 100W con Voc nominal de 21.6V a 24V suele ser seguro para puertos de 28V hasta -10 °C. Sin embargo, si tu panel de 100W declara 25V o 26V en etiqueta, en una madrugada bajo cero superará los 28V."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Cuántos voltios sube un panel de 100W si la temperatura baja a -15 °C?",
+      "a": "Alrededor de 2.5V a 3.2V adicionales respecto a su etiqueta de 25 °C. Por separado parece poco, pero al conectar tres o cuatro módulos en serie ese incremento se multiplica y suma entre 8V y 12V extras al conjunto."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Usar un cable más largo o grueso reduce el pico de Voc en frío?",
+      "a": "No afecta al Voc máximo, ya que el circuito abierto depende de la temperatura de la celda y de la luz solar, no de la longitud ni del grosor del cable. El cable más grueso solo reduce la caída de tensión cuando ya está pasando corriente de carga."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/inclinacion-y-orientacion-exacta-del-panel-plegable-por-hora-balcon-departamento/",
-    "/compatibilidad-solar-mppt-y-carga/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-estaciones-limite-28v/",
-    "/compatibilidad-solar-mppt-y-carga/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-estaciones-limite-50v-60v/"
+    "/compatibilidad-solar-mppt-y-carga/carga-simultanea-pass-through-solar-mientras-usas-la-estacion-paneles-400w/",
+    "/compatibilidad-solar-mppt-y-carga/carga-simultanea-pass-through-solar-mientras-usas-la-estacion-camper-y-techo/",
+    "/compatibilidad-solar-mppt-y-carga/como-funciona-panel-bifacial-en-arena-concreto-y-cesped-estaciones-limite-50v-60v/",
+    "/compatibilidad-solar-mppt-y-carga/como-funciona-panel-bifacial-en-arena-concreto-y-cesped-paneles-200w/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-paneles-100w.webp"
 }

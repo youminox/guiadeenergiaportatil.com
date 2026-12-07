@@ -4,144 +4,116 @@
   "path": "/cortes-de-luz-y-respaldo-en-casa/respaldo-internet-fibra-optica-router-teletrabajo-apagon-apagon-12-horas/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "respaldo internet fibra optica router teletrabajo apagon apagon 12 horas",
   "title": "Cómo Mantener Internet de Fibra y Teletrabajo Activos 48 Horas Durante un Apagón (en Cortes Nocturnos de 12 Horas)",
-  "seoTitle": "Cómo Mantener Internet de Fibra y Teletrabajo Activos 48 Horas Durante un Apagón (en Cortes Nocturnos de 12 Horas) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cómo Mantener Internet de Fibra y Teletrabajo Activos 48 Horas Durante un Apagón (en Cortes Nocturnos de 12 Horas): Protocolo técnico práctico para en cortes nocturnos de 12 horas. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cómo Mantener Internet de Fibra y Teletrabajo Activos 48 Horas Durante un Apagón (en Cortes Nocturnos de 12 Horas): Protocolo técnico práctico para en cortes nocturnos de 12 horas (Autonomía segura en interiores sin humos ni ruido).",
-  "quickAnswer": "Respecto a Cómo Mantener Internet de Fibra y Teletrabajo Activos 48 Horas Durante un Apagón (en Cortes Nocturnos de 12 Horas), la clave práctica es Autonomía segura en interiores sin humos ni ruido (Protocolo técnico práctico para en cortes nocturnos de 12 horas). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Cómo Mantener Internet de Fibra y Teletrabajo Activos 48 Horas Durante un Apagón (en Cortes Nocturnos de 12 Horas) | guiadeenergiaportatil.com",
+  "metaDescription": "Mantén tu fibra óptica y teletrabajo en cortes nocturnos de 12 horas con estaciones silenciosas (<30 dB), ahorro en salidas DC y autonomía hacia 48 horas.",
+  "excerpt": "Cómo sostener fibra óptica y teletrabajo en apagones nocturnos de 12 horas sin ruido de ventiladores ni pérdidas por inversor, con margen real hasta 48 horas.",
+  "quickAnswer": "En apagones nocturnos de 12 horas, el mayor enemigo de la autonomía es el consumo en reposo del inversor AC (~18W adicionales) y el ruido de ventilación. Usar estaciones silenciosas de **<30 dB** como **EcoFlow DELTA 3 Plus** o **Jackery Explorer 1000 v2** junto con puertos **USB-C PD 100W** y **12V DC** reduce casi a la mitad el gasto nocturno y deja reserva para extender el internet hasta 48 horas.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Three-quarter editorial product angle on an outdoor timber table (50mm lens): portable LiFePO4 power station and foldable solar setup demonstrating respaldo internet fibra optica router teletrabajo apagon apagon 12 horas highlighting respaldo internet fibra optica router teletrabajo apagon apagon 12 horas, on a neat workshop bench beside a digital wattmeter and 10AWG MC4 cables, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Top-down flat-lay knolling arrangement with accessories: realistic scene illustrating 'Cómo Mantener Internet de Fibra y Teletrabajo Activos 48 Horas Durante un Apagón (en Cortes Nocturnos de 12 Horas)' (respaldo internet fibra optica router teletrabajo apagon apagon 12 horas) for guiadeenergiaportatil.com, featuring equipment in warm sand beige with matte black hardware, on a warm walnut table beside a sunlit window, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Mantener Internet de Fibra y Teletrabajo Activos 48 Horas Durante un Apagón (en Cortes Nocturnos de 12 Horas)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cómo Mantener Internet de Fibra y Teletrabajo Activos 48 Horas Durante un Apagón (en Cortes Nocturnos de 12 Horas)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Protocolo técnico práctico para en cortes nocturnos de 12 horas** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Autonomía segura en interiores sin humos ni ruido**)."
+      "text": "Trabajar en horario nocturno o atender equipos en otros husos horarios durante un apagón de **12 horas** impone dos exigencias muy distintas a las de un corte diurno: silencio absoluto en el dormitorio o estudio y control estricto del consumo en reposo del inversor. Dentro de nuestra guía sobre [cortes de luz y respaldo en casa](/cortes-de-luz-y-respaldo-en-casa/), analizar cómo se comporta una estación portátil durante toda una noche evita que despiertes sin batería ni internet a mitad de la madrugada."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cómo Mantener Internet de Fibra y Teletrabajo Activos 48 Horas Durante un Apagón (en Cortes Nocturnos de 12 Horas)"
+      "text": "Ruido de ventiladores y consumo fantasma durante doce horas seguidas"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Protocolo técnico práctico para en cortes nocturnos de 12 horas**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Autonomía segura en interiores sin humos ni ruido",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Mantener encendido el inversor AC toda la noche para alimentar apenas **18W** de fibra óptica genera una tara interna de **15W a 25W** adicionales, duplicando el gasto real de batería. Por eso conviene elegir equipos con modo silencioso por debajo de **30 dB** hasta **600W**, como la **EcoFlow DELTA 3 Plus** o la **Jackery Explorer 1000 v2**, y prever protocolos de [emergencias de 48 a 72 horas](/cortes-de-luz-y-respaldo-en-casa/respaldo-internet-fibra-optica-router-teletrabajo-apagon-apagon-48-72-horas/) o setups de [home office y reuniones en vivo](/cortes-de-luz-y-respaldo-en-casa/respaldo-internet-fibra-optica-router-teletrabajo-apagon-oficina-remota/) si la noche se alarga."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cómo Mantener Internet de Fibra y Teletrabajo Activos 48 Horas Durante un Apagón (en Cortes Nocturnos de 12 Horas)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Escenario de conexión nocturna",
+        "Carga útil (W)",
+        "Pérdida estimada del inversor",
+        "Consumo total en 12 h"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Router + ONT por enchufe AC",
+          "18W",
+          "~18W – 22W continuos",
+          "~430Wh – 480Wh"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Router + ONT por salida 12V DC",
+          "18W",
+          "Mínima (<3W)",
+          "~240Wh – 250Wh"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Laptop 50W por USB-C PD + Router AC",
+          "68W",
+          "~18W – 22W continuos",
+          "~620Wh (6 h laptop + 12 h red)"
+        ],
+        [
+          "Modo ahorro: USB-C PD + 12V DC (sin AC)",
+          "68W",
+          "Mínima (<4W)",
+          "~490Wh (6 h laptop + 12 h red)"
         ]
-      ]
+      ],
+      "caption": "Comparativa de consumo nocturno (12 horas) usando inversor AC frente a salidas DC directas en estación de 1024Wh–1070Wh"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cómo Mantener Internet de Fibra y Teletrabajo Activos 48 Horas Durante un Apagón (en Cortes Nocturnos de 12 Horas)"
+      "text": "Dimensionamiento para pasar la noche y sostener internet hasta 48 horas"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Protocolo técnico práctico para en cortes nocturnos de 12 horas, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Autonomía segura en interiores sin humos ni ruido)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Las estaciones **LiFePO4** de **1024Wh a 1152Wh** integran un sistema de gestión (BMS) que puede apagarse automáticamente si detecta cargas muy bajas en AC durante la madrugada. Verifica en la aplicación del fabricante que el tiempo de espera (**AC Timeout**) esté configurado en \"Nunca\" para no perder la conexión de fibra óptica mientras duermes.",
+      "title": "Desactiva el autoapagado AC en la app antes de dormir"
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Checklist nocturno para teletrabajo silencioso y autónomo"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "**Prioriza salidas DC y USB-C PD:** carga tu laptop por el puerto de **100W** y reduce el brillo de pantalla al 50 % para bajar el consumo de 65W a unos **35W**.",
+        "**Controla el ruido en espacios cerrados:** ubica la **Jackery Explorer 1000 v2** (**30 dB**) o la **EcoFlow DELTA 3 Plus** (**<30 dB**) sobre una superficie rígida y ventilada, nunca dentro de un mueble cerrado.",
+        "**Prepara la recarga matutina:** si el corte supera las 12 horas, ten listos cables de panel solar o aprovecha la carga AC de **1 hora** en cuanto vuelva la red eléctrica.",
+        "**Separa el router de cargas pesadas:** no conectes calentadores, cafeteras ni microondas nocturnos a la misma estación que sostiene tu enlace de fibra."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Revisa las fichas técnicas y disponibilidad actual de estaciones silenciosas LiFePO4 en las tarjetas de Amazon de esta página, o consulta al Asesor IA para ajustar la autonomía a tu turno nocturno."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cómo Mantener Internet de Fibra y Teletrabajo Activos 48 Horas Durante un Apagón (en Cortes Nocturnos de 12 Horas)?",
-      "a": "El parámetro clave de referencia es Autonomía segura en interiores sin humos ni ruido, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Hace mucho ruido una estación de energía portátil durante la noche?",
+      "a": "Las estaciones modernas como Jackery Explorer 1000 v2 y EcoFlow DELTA 3 Plus operan por debajo de los 30 dB con cargas ligeras de router y laptop, un nivel similar a un susurro que permite dormir o trabajar sin molestias."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Cuánta batería se consume en 12 horas manteniendo solo el internet encendido?",
+      "a": "Con una estación de 1024Wh a 1152Wh alimentando solo router y ONT (18W promedio) en AC consumes cerca de 450Wh en 12 horas; si usas salida 12V DC directa, reduces ese gasto a unos 250Wh y conservas energía para el día siguiente."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿La fibra óptica funciona durante toda la noche si se va la luz en el barrio?",
+      "a": "Sí, las tarjetas de respaldo interno de las operadoras suelen tener baterías para varias horas, pero en cortes prolongados conviene comprobar que el nodo de tu zona siga activo antes de iniciar una jornada crítica."
     }
   ],
   "related": [
-    "/cortes-de-luz-y-respaldo-en-casa/",
-    "/cortes-de-luz-y-respaldo-en-casa/respaldo-internet-fibra-optica-router-teletrabajo-apagon-tormentas-huracanes/",
-    "/cortes-de-luz-y-respaldo-en-casa/respaldo-internet-fibra-optica-router-teletrabajo-apagon-zona-cortes-frecuentes/",
-    "/cortes-de-luz-y-respaldo-en-casa/como-recargar-estacion-durante-apagon-largo-sin-electricidad-apagon-4-horas/"
+    "/cortes-de-luz-y-respaldo-en-casa/respaldo-internet-fibra-optica-router-teletrabajo-apagon-apagon-48-72-horas/",
+    "/cortes-de-luz-y-respaldo-en-casa/respaldo-internet-fibra-optica-router-teletrabajo-apagon-oficina-remota/",
+    "/cortes-de-luz-y-respaldo-en-casa/como-recargar-estacion-durante-apagon-largo-sin-electricidad-apagon-4-horas/",
+    "/cortes-de-luz-y-respaldo-en-casa/como-recargar-estacion-durante-apagon-largo-sin-electricidad-apagon-48-72-horas/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/respaldo-internet-fibra-optica-router-teletrabajo-apagon-apagon-12-horas.webp"
 }

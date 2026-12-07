@@ -4,144 +4,132 @@
   "path": "/mantenimiento-errores-y-seguridad-electrica/por-que-se-apaga-sola-estacion-con-router-o-nevera-eco-mode-bajo-consumo-router/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "por que se apaga sola estacion con router o nevera eco mode bajo consumo router",
   "title": "Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (con Cargas Bajas (Router/Nevera))",
-  "seoTitle": "Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (con Cargas Bajas (Router/Nevera)) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (con Cargas Bajas (Router/Nevera)): Diagnóstico técnico paso a paso con cargas bajas (router/nevera). Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (con Cargas Bajas (Router/Nevera)): Diagnóstico técnico paso a paso con cargas bajas (router/nevera) (Recuperación rápida y operación segura sin riesgos).",
-  "quickAnswer": "Respecto a Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (con Cargas Bajas (Router/Nevera)), la clave práctica es Recuperación rápida y operación segura sin riesgos (Diagnóstico técnico paso a paso con cargas bajas (router/nevera)). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (con Cargas Bajas (Router/Nevera)) | guiadeenergiaportatil.com",
+  "metaDescription": "Soluciona los apagados de tu estación portátil con cargas bajas como routers o neveras. Aprende a desactivar el Modo Eco y usar puertos DC/USB-C sin cortes.",
+  "excerpt": "Por qué cargas bajas como un router (10W) o una nevera en reposo activan el Modo Eco de tu estación portátil y cómo pasar a DC 12V o USB-C PD para evitar cortes.",
+  "quickAnswer": "Las estaciones portátiles se apagan con un router (8W–15W) o una nevera en reposo (<2W) porque el Modo Eco interpreta ese bajo consumo como inactividad y desconecta el inversor tras unas horas. Desactiva el timeout en la app y conecta ambos equipos por puertos DC 12V o USB-C PD.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "refrigeradora-portatil-12v-compresor",
-    "ecoflow-delta-2",
-    "ecoflow-220w-bifacial-solar"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): portable LiFePO4 power station and foldable solar setup demonstrating por que se apaga sola estacion con router o nevera eco mode bajo consumo router highlighting por que se apaga sola estacion con router o nevera eco mode bajo consumo router, on a sunlit urban apartment balcony with a compact foldable solar panel, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Close-up ergonomic grip and control panel perspective in crisp daylight: realistic scene illustrating 'Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (con Cargas Bajas (Router/Nevera))' (por que se apaga sola estacion con router o nevera eco mode bajo consumo router) for guiadeenergiaportatil.com, featuring equipment in graphite gray with subtle amber indicator details, on a matte dark-gray technical mat with measuring tools nearby, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (con Cargas Bajas (Router/Nevera))"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (con Cargas Bajas (Router/Nevera))** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Diagnóstico técnico paso a paso con cargas bajas (router/nevera)** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Recuperación rápida y operación segura sin riesgos**)."
+      "text": "Un router de fibra óptica o módem 4G apenas consume entre **8W y 15W**, y una refrigeradora portátil de compresor cae por debajo de **2W** cada vez que alcanza su temperatura objetivo. Para una estación de **1000Wh**, esa demanda es tan pequeña que el sistema de ahorro cree que olvidaste el botón encendido y corta la corriente."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (con Cargas Bajas (Router/Nevera))"
+      "text": "El umbral de detección en cargas bajas y el consumo del inversor"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Diagnóstico técnico paso a paso con cargas bajas (router/nevera)**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
+      "text": "El inversor de corriente alterna (**AC**) de estaciones como la **BLUETTI AC180** (**1800W**) o la **Jackery Explorer 1000 Plus** (**2000W**) necesita entre **15W y 25W** internos solo para transformar corriente continua en **120V/230V**. Para no vaciar la batería en vacío, los fabricantes integran el **Modo Eco** o **Timeout**, que apaga el puerto **AC** si la carga permanece bajo un umbral (generalmente **10W a 20W**) durante cierto tiempo."
     },
     {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Recuperación rápida y operación segura sin riesgos",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "type": "p",
+      "text": "Con una nevera, el compresor arranca a **45W–60W** durante **10 minutos** y luego descansa **30 o 40 minutos** en casi **0W**; si el temporizador es corto, la estación se apagará justo durante el ciclo de descanso. Revisa también qué pasa en [apagados durante cortes de luz en casa](/mantenimiento-errores-y-seguridad-electrica/por-que-se-apaga-sola-estacion-con-router-o-nevera-eco-mode-cortes-de-luz-hogar/) y vuelve cuando quieras al [hub de mantenimiento y seguridad eléctrica](/mantenimiento-errores-y-seguridad-electrica/)."
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Comparativa: conectar el router por AC vs DC o USB-C PD"
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (con Cargas Bajas (Router/Nevera))",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Equipo conectado",
+        "Puerto recomendado",
+        "Consumo real estimado",
+        "Riesgo de corte por Modo Eco"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Router Wi-Fi (12V / 1.5A)",
+          "DC5521 12V o USB-C PD + cable trigger",
+          "8W – 14W sin pérdidas de inversor",
+          "Muy bajo (umbral DC es menor)"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Router Wi-Fi (enchufe pared)",
+          "Salida AC (120V/230V)",
+          "25W – 38W (incluye inversor)",
+          "Alto si Modo Eco está activo"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Nevera portátil 12V",
+          "Toma mechero 12V/10A regulada",
+          "35W – 55W en marcha / <2W reposo",
+          "Bajo en DC continuo; alto en AC"
+        ],
+        [
+          "Estación meteorológica / cámara",
+          "USB-A o USB-C estándar",
+          "2W – 5W",
+          "Medio (desactivar timeout DC/USB)"
         ]
-      ]
+      ],
+      "caption": "Eficiencia y riesgo de corte según el puerto utilizado para cargas bajas"
+    },
+    {
+      "type": "p",
+      "text": "Si además estás recargando en movimiento, consulta nuestra guía sobre [apagados con cargas bajas durante carga en vehículo](/mantenimiento-errores-y-seguridad-electrica/por-que-se-apaga-sola-estacion-con-router-o-nevera-eco-mode-carga-vehiculo/)."
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (con Cargas Bajas (Router/Nevera))"
+      "text": "Cómo configurar la estación para cargas de bajo consumo sin cortes"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Apaga el Modo Eco en el menú o aplicación",
+          "text": "En **EcoFlow DELTA 2**, **BLUETTI AC180** y **Anker SOLIX C1000**, entra a ajustes de energía y desactiva el apagado por inactividad tanto en **AC** como en **DC**."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Diagnóstico técnico paso a paso con cargas bajas (router/nevera), mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Recuperación rápida y operación segura sin riesgos)."
+          "name": "Elimina el transformador de pared del router",
+          "text": "Verifica la etiqueta del router (habitualmente **12V** o **9V**) y usa un cable **USB-C PD** con regulador o salida **DC5521** para duplicar la autonomía de ~25 h a ~50 h en baterías de **1 kWh**."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Usa la toma de 12V regulada para la nevera",
+          "text": "Evita el adaptador AC de la nevera portátil; el puerto de **12V/10A** entrega corriente directa y evita que el inversor entre en reposo."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "Muchos routers domésticos funcionan a **12V** con conector **5.5x2.1 mm** (centro positivo). Comprobar el voltaje exacto en la etiqueta del adaptador original te permite conectarlo directo al puerto **DC** de tu estación sin encender el inversor AC.",
+      "title": "Dato clave de la etiqueta del router"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "¿Quieres elegir una estación LiFePO4 que mantenga tu router o nevera encendidos decenas de horas sin apagarse? Consulta disponibilidad en las tarjetas de Amazon de esta página o pregunta a nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Por Qué se Apaga Sola la Estación con un Router o Nevera (Solución Modo Eco / Timeout) (con Cargas Bajas (Router/Nevera))?",
-      "a": "El parámetro clave de referencia es Recuperación rápida y operación segura sin riesgos, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Es normal que la estación se apague si solo tengo conectado un router de 10W?",
+      "a": "Sí, es completamente normal por diseño. El Modo Eco busca evitar que el inversor AC consuma 15W–25W internos de forma innecesaria cuando detecta menos de 10W–15W de demanda continua, pero afecta a routers y neveras en reposo."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Cuántas horas extra gano conectando el router por DC o USB-C en lugar de AC?",
+      "a": "En una estación de ~1024Wh como la EcoFlow DELTA 2, un router de 12W conectado por DC puede superar las 50 horas continuas, mientras que conectado al enchufe AC suele rendir alrededor de la mitad por el consumo propio del inversor."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Todas las estaciones portátiles tienen límite mínimo de consumo?",
+      "a": "No todas, pero sí la mayoría en su salida AC. Algunas ofrecen un umbral DC muy bajo (1W–3W) o permiten desactivar el apagado automático por completo desde la app oficial mediante Bluetooth o Wi-Fi."
     }
   ],
   "related": [
-    "/mantenimiento-errores-y-seguridad-electrica/",
-    "/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-alta-temperatura/",
-    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-ecoflow-delta-river/",
-    "/mantenimiento-errores-y-seguridad-electrica/error-overload-sobrecarga-como-reiniciar-y-evitarlo-jackery-explorer/"
+    "/mantenimiento-errores-y-seguridad-electrica/por-que-se-apaga-sola-estacion-con-router-o-nevera-eco-mode-cortes-de-luz-hogar/",
+    "/mantenimiento-errores-y-seguridad-electrica/por-que-se-apaga-sola-estacion-con-router-o-nevera-eco-mode-carga-vehiculo/",
+    "/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-jackery-explorer/",
+    "/mantenimiento-errores-y-seguridad-electrica/solucion-estacion-marca-0w-con-panel-solar-conectado-cortes-de-luz-hogar/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/por-que-se-apaga-sola-estacion-con-router-o-nevera-eco-mode-bajo-consumo-router.webp"
 }

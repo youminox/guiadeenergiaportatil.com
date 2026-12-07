@@ -4,144 +4,123 @@
   "path": "/baterias-lifepo4-ciclos-y-vida-util/profundidad-de-descarga-dod-por-que-no-bajar-siempre-a-0-calibracion-anual/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "profundidad de descarga dod por que no bajar siempre a 0 calibracion anual",
   "title": "Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Mantenimiento Anual)",
-  "seoTitle": "Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Mantenimiento Anual) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Mantenimiento Anual): Cuidado electroquímico y BMS aplicado en mantenimiento anual. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Mantenimiento Anual): Cuidado electroquímico y BMS aplicado en mantenimiento anual (Conservación de hasta 10 años y miles de ciclos útiles).",
-  "quickAnswer": "Respecto a Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Mantenimiento Anual), la clave práctica es Conservación de hasta 10 años y miles de ciclos útiles (Cuidado electroquímico y BMS aplicado en mantenimiento anual). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Mantenimiento Anual) | guiadeenergiaportatil.com",
+  "metaDescription": "Descubre por qué debes combinar el DoD diario 10 %–90 % con una calibración anual 0 %–100 % para mantener preciso el BMS de tu estación LiFePO4.",
+  "excerpt": "Por qué combinar la rutina diaria del 10 %–90 % con una calibración anual completa del 0 % al 100 % mantiene intactas tus celdas LiFePO4 y evita lecturas erróneas del BMS.",
+  "quickAnswer": "Limitar el uso diario al 10 %–90 % protege la química LiFePO4, pero impide que el BMS vea los voltajes extremos y acaba desajustando el porcentaje en pantalla. Realizar una única calibración anual completa (descarga suave al 0 % y carga continua al 100 %) sincroniza el medidor y equilibra las celdas sin afectar la vida útil.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): portable LiFePO4 power station and foldable solar setup demonstrating profundidad de descarga dod por que no bajar siempre a 0 calibracion anual highlighting profundidad de descarga dod por que no bajar siempre a 0 calibracion anual, on a minimalist home office desk powering a fiber Wi-Fi router and open laptop, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Top-down flat-lay knolling arrangement with accessories: realistic scene illustrating 'Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Mantenimiento Anual)' (profundidad de descarga dod por que no bajar siempre a 0 calibracion anual) for guiadeenergiaportatil.com, featuring equipment in terracotta copper accent with matte slate body, on a warm walnut table beside a sunlit window, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Mantenimiento Anual)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Mantenimiento Anual)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Cuidado electroquímico y BMS aplicado en mantenimiento anual** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conservación de hasta 10 años y miles de ciclos útiles**)."
+      "text": "Aplicar estrictamente la regla del **10 %–90 %** todo el año tiene un efecto secundario conocido entre usuarios avanzados de **EcoFlow**, **Jackery**, **BLUETTI** y **Anker SOLIX**: al no tocar nunca ni el **0 %** ni el **100 %**, el sistema de gestión (**BMS**) acumula pequeñas imprecisiones al calcular el porcentaje restante en pantalla. La solución no es abandonar el **80 % de DoD**, sino combinarlo con una **calibración anual** planificada. En nuestro [hub de baterías LiFePO4 y ciclos de vida](/baterias-lifepo4-ciclos-y-vida-util/) explicamos cómo conviven ambos hábitos."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Mantenimiento Anual)"
+      "text": "Por qué la curva plana del LiFePO4 confunde al BMS sin calibración anual"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Cuidado electroquímico y BMS aplicado en mantenimiento anual**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
+      "text": "Entre el **20 % y el 80 %**, el voltaje de una celda **LiFePO4** varía apenas unas décimas de voltio, por lo que el BMS depende de un contador de amperios-hora para estimar el porcentaje. Con decenas de ciclos parciales **10 %–90 %**, ese contador acumula un error del **5 % al 15 %**, haciendo que una estación pase de marcar **25 %** a apagarse de golpe. Realizar un ciclo completo **0 %–100 %** una o dos veces al año a **20 °C – 25 °C** —nunca en un [maletero caluroso de verano](/baterias-lifepo4-ciclos-y-vida-util/profundidad-de-descarga-dod-por-que-no-bajar-siempre-a-0-clima-calido-verano/)— sincroniza los puntos de referencia sin afectar los **3,000 a 4,000 ciclos**. Si usas una unidad de **1152Wh** como la **BLUETTI AC180**, recuerda consultar las particularidades de [DoD en modelos BLUETTI LiFePO4](/baterias-lifepo4-ciclos-y-vida-util/profundidad-de-descarga-dod-por-que-no-bajar-siempre-a-0-bluetti-ac-eb/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Aspecto técnico",
+        "Uso diario (10 %–90 %)",
+        "Calibración anual (0 %–100 %)"
+      ],
+      "rows": [
+        [
+          "Frecuencia recomendada",
+          "Cada ciclo de trabajo o solar",
+          "1 a 2 veces al año (o cada 3–6 meses si se usa mucho)"
+        ],
+        [
+          "Objetivo principal",
+          "Reducir desgaste químico en extremos de voltaje",
+          "Sincronizar contador del BMS y equilibrar celdas"
+        ],
+        [
+          "Potencia de carga ideal",
+          "Media / silenciosa en casa o solar MPPT",
+          "Carga continua hasta el 100 % sin desconectar antes"
+        ],
+        [
+          "Impacto en ciclos totales",
+          "Prolonga vida útil más allá del dato nominal",
+          "Despreciable al ocurrir solo 1–2 veces por año"
+        ]
+      ],
+      "caption": "Comparativa entre rutina diaria (10 %–90 %) y mantenimiento anual (0 %–100 %)"
+    },
+    {
+      "type": "h2",
+      "text": "Paciencia en el último 1 % de calibración"
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Dato clave verificado: Conservación de hasta 10 años y miles de ciclos útiles",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "Durante la fase final del **99 % al 100 %** de la calibración anual, la estación puede tardar entre **20 y 40 minutos** extra absorbiendo pocos vatios mientras balancea celdas. No la desconectes hasta que la pantalla indique carga completa y corte la entrada por sí sola.",
+      "title": "No interrumpas el balanceo pasivo al final"
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
-    },
-    {
-      "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Mantenimiento Anual)",
-      "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
-      ],
-      "rows": [
-        [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
-        ],
-        [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
-        ],
-        [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Mantenimiento Anual)"
+      "text": "Pasos exactos para tu calibración anual sin dañar las celdas"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Desactiva temporalmente los límites de SoC",
+          "text": "Quita el tope del 10 %–90 % en la app para permitir el recorrido completo en esta sesión."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Cuidado electroquímico y BMS aplicado en mantenimiento anual, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conservación de hasta 10 años y miles de ciclos útiles)."
+          "name": "Descarga con carga estable de 150W–400W hasta el 0 %",
+          "text": "Usa un ventilador, televisor o laptop hasta que la estación se apague por sí sola; evita cargas de 1800W al final."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Deja reposar 30 minutos y carga al 100 % sin pausas",
+          "text": "Permite que las celdas estabilicen su temperatura y luego recarga por pared AC hasta que la carga se detenga sola."
+        },
+        {
+          "name": "Restaura el rango 10 %–90 %",
+          "text": "Vuelve a activar tus límites diarios de protección una vez completada la sincronización."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
-    },
-    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Consulta las tarjetas de Amazon de esta página para comparar estaciones LiFePO4 con fácil gestión de límites desde app, o pregunta a nuestro Asesor IA cómo planificar el mantenimiento de tu equipo."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Profundidad de Descarga (DoD): Conviene Limitar la Descarga al 10 %–90 % (en Mantenimiento Anual)?",
-      "a": "El parámetro clave de referencia es Conservación de hasta 10 años y miles de ciclos útiles, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Hacer la calibración anual al 0 %–100 % arruina el ahorro de ciclos del 10 %–90 %?",
+      "a": "No, hacer uno o dos ciclos completos al año para calibrar tiene un impacto prácticamente nulo en baterías diseñadas para 3,000 a 4,000 ciclos. El daño proviene de repetir el 0 %–100 % todos los días."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Qué error comete la mayoría al calibrar su estación una vez al año?",
+      "a": "Es un error común desconectar en cuanto aparece 100 % en pantalla sin esperar a que el icono de entrada caiga a 0W, o hacer la descarga final con un electrodoméstico de 1800W que dispara el corte prematuro por caída de tensión."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Puedo usar cualquier aparato para descargar la batería en la calibración anual?",
+      "a": "Sí, en una estación de 1024Wh a 1264Wh una carga estable de 200W–300W tarda entre 3 y 5 horas en bajar al 0 %. Evita dejarla vacía al 0 % durante días: recárgalo tras un breve reposo de 30 minutos."
     }
   ],
   "related": [
-    "/baterias-lifepo4-ciclos-y-vida-util/",
-    "/baterias-lifepo4-ciclos-y-vida-util/como-interpretar-los-mah-de-celdas-3-2v-frente-a-wh-reales-ecoflow-delta-river/",
-    "/baterias-lifepo4-ciclos-y-vida-util/como-interpretar-los-mah-de-celdas-3-2v-frente-a-wh-reales-bluetti-ac-eb/",
-    "/baterias-lifepo4-ciclos-y-vida-util/como-interpretar-los-mah-de-celdas-3-2v-frente-a-wh-reales-anker-solix/"
+    "/baterias-lifepo4-ciclos-y-vida-util/profundidad-de-descarga-dod-por-que-no-bajar-siempre-a-0-camping-invierno/",
+    "/baterias-lifepo4-ciclos-y-vida-util/profundidad-de-descarga-dod-por-que-no-bajar-siempre-a-0-clima-calido-verano/",
+    "/baterias-lifepo4-ciclos-y-vida-util/profundidad-de-descarga-dod-por-que-no-bajar-siempre-a-0-bluetti-ac-eb/",
+    "/baterias-lifepo4-ciclos-y-vida-util/temperatura-ideal-de-trabajo-calor-extremo-y-sol-directo-camping-invierno/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/profundidad-de-descarga-dod-por-que-no-bajar-siempre-a-0-calibracion-anual.webp"
 }

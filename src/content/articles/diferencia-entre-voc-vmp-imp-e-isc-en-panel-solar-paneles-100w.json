@@ -4,144 +4,119 @@
   "path": "/compatibilidad-solar-mppt-y-carga/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-paneles-100w/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "diferencia entre voc vmp imp e isc en panel solar paneles 100w",
   "title": "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (con Paneles de 100W)",
-  "seoTitle": "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (con Paneles de 100W) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (con Paneles de 100W): Análisis MPPT aplicado con paneles de 100w. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (con Paneles de 100W): Análisis MPPT aplicado con paneles de 100w (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (con Paneles de 100W), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado con paneles de 100w). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (con Paneles de 100W) | guiadeenergiaportatil.com",
+  "metaDescription": "Qué significan Voc, Vmp, Imp e Isc en paneles solares de 100W: valores reales, conexión en serie o paralelo y compatibilidad con estaciones portátiles.",
+  "excerpt": "Descubre qué significan Voc, Vmp, Imp e Isc en paneles solares de 100W y cómo combinar uno o dos módulos sin superar los límites de voltaje o amperaje de tu estación.",
+  "quickAnswer": "Un panel solar de 100W suele tener un Voc de 21.6V–24.5V y un Vmp de 18V–19.8V, siendo compatible con casi cualquier estación portátil. Su Imp (~5.4A) define los amperios de carga real sin saturar puertos de 8A–15A, mientras el Isc (~5.9A) sirve de referencia de seguridad eléctrica.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-220w-bifacial-solar",
-    "ecoflow-delta-2",
-    "cable-solar-mc4-xt60i"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Over-the-shoulder lifestyle photograph connecting a portable fridge or Wi-Fi router: portable LiFePO4 power station and foldable solar setup demonstrating diferencia entre voc vmp imp e isc en panel solar paneles 100w highlighting diferencia entre voc vmp imp e isc en panel solar paneles 100w, in a modern kitchen beside a household refrigerator and espresso setup, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Eye-level 35mm editorial documentary photograph: realistic scene illustrating 'Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (con Paneles de 100W)' (diferencia entre voc vmp imp e isc en panel solar paneles 100w) for guiadeenergiaportatil.com, featuring equipment in matte charcoal black with brushed aluminum accents, on a clean stone countertop with neatly arranged accessories, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (con Paneles de 100W)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (con Paneles de 100W)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado con paneles de 100w** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "Un panel solar de **100W** —sea plegable para mochila o rígido monocristalino para camping— es el punto de partida más popular para alimentar estaciones portátiles. Sin embargo, al girar el módulo y leer su etiqueta STC, muchos usuarios descubren cifras como **Voc 22.8V**, **Vmp 18.6V**, **Imp 5.38A** e **Isc 5.75A** sin tener claro cuál determina la compatibilidad con su batería ni por qué la pantalla rara vez marca más de **82W**."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (con Paneles de 100W)"
+      "text": "Voc y Vmp en módulos de 100W: por qué encajan en casi cualquier estación"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado con paneles de 100w**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "La arquitectura estándar de **32 a 36 celdas** en los paneles de **100W** produce un **Voc** de entre **21.6V y 24.5V**. Esa tensión en circuito abierto es lo bastante baja como para entrar sin riesgo en estaciones pequeñas de **28V** (como la **BLUETTI EB3A**) y, al mismo tiempo, supera holgadamente el umbral mínimo de arranque de estaciones de **60V** (como la **EcoFlow DELTA 2** o la **Jackery Explorer 1000 v2**). Por su parte, el **Vmp** de **18V–19.8V** es el voltaje real al que el panel transfiere energía una vez que el controlador MPPT acopla la carga. Si planeas combinar dos módulos, revisa cómo varía el rendimiento en [instalación fija de camper](/compatibilidad-solar-mppt-y-carga/por-que-un-panel-de-200w-entrega-140w-a-165w-reales-camper-y-techo/)."
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Imp e Isc: qué ocurre al usar un panel de 100W solo o en pareja"
+    },
+    {
+      "type": "p",
+      "text": "Al dividir **100W** entre un **Vmp** de **18.6V**, obtienes un **Imp** de **5.38A**. Esta corriente moderada resulta sumamente cómoda: cabe por debajo de los puertos de **8A** de estaciones antiguas y deja margen en entradas de **10A** o **15A**. El **Isc** (~**5.7A–6.1A**) indica la corriente máxima de cortocircuito en pruebas de laboratorio y sirve de referencia para elegir fusibles de **10A** en instalaciones fijas. Si conectas dos paneles de **100W** en serie, mantienes el **Imp** en **5.38A** y duplicas el **Voc** a **~45V** (ideal para la **AC180**); si los pones en paralelo, duplicas el **Imp** a **10.76A**, superando ligeramente el tope de **10A** de algunos controladores. Compáralo con el comportamiento de [paneles de 350W–400W](/compatibilidad-solar-mppt-y-carga/por-que-un-panel-de-200w-entrega-140w-a-165w-reales-paneles-400w/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (con Paneles de 100W)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Especificación STC",
+        "Valor habitual (100W)",
+        "Función eléctrica",
+        "Comportamiento con 2 paneles en serie"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Voc",
+          "21.6V – 24.5V",
+          "Tope de seguridad sin carga",
+          "Se duplica (43.2V – 49V)"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Vmp",
+          "18.0V – 19.8V",
+          "Voltaje de trabajo óptimo",
+          "Se duplica (36.0V – 39.6V)"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Imp",
+          "5.05A – 5.56A",
+          "Amperaje útil de carga",
+          "Se mantiene igual (5.05A – 5.56A)"
+        ],
+        [
+          "Isc",
+          "5.40A – 6.10A",
+          "Corriente de cortocircuito",
+          "Se mantiene igual (5.40A – 6.10A)"
         ]
-      ]
+      ],
+      "caption": "Valores típicos en la etiqueta de un panel solar de 100W monocristalino"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (con Paneles de 100W)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado con paneles de 100w, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "text": "Tres errores frecuentes al leer la etiqueta de un panel de 100W"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
+        "**Multiplicar Voc × Isc esperando ver 130W:** esos dos valores nunca ocurren al mismo tiempo; la potencia nominal sale exclusivamente de **Vmp × Imp**.",
+        "**Asumir que todos los 100W tienen el mismo conector o Voc:** algunos modelos plegables con salida USB directa integrada tienen **Vmp** más bajo (**~16V**) o **Voc** distinto; verifica siempre el puerto DC/MC4.",
+        "**Ignorar la subida de Voc en invierno:** dos paneles de **100W** con **Voc 24.5V** en serie suman **49V**, pudiendo rebasar los **50V** en madrugadas heladas, como explicamos en [clima frío para estaciones de 50V–60V](/compatibilidad-solar-mppt-y-carga/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-estaciones-limite-50v-60v/)."
       ]
     },
     {
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "En la práctica, un panel de 100W entrega entre 70W y 85W al mediodía porque las condiciones STC (1000 W/m² y celda a 25 °C) casi nunca coinciden con el calor real del campo.",
+      "title": "Por qué tu panel de 100W marca 78W en pantalla"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Consulta las opciones de paneles plegables de **100W** disponibles en las tarjetas de Amazon de esta página, o calcula tu configuración de carga diaria en el [hub de compatibilidad solar](/compatibilidad-solar-mppt-y-carga/)."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Qué Significan Voc, Vmp, Imp e Isc en la Etiqueta Trasera de tu Panel Solar (con Paneles de 100W)?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Puedo conectar dos paneles de 100W en serie a cualquier estación portátil?",
+      "a": "En estaciones con tope de 50V–60V (DELTA 2, AC180, Jackery 1000 v2), sí puedes conectar dos paneles de 100W en serie siempre que el Voc sumado no pase de 50V. En estaciones con límite de 28V está prohibido porque duplicarías el voltaje hasta ~45V."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Qué diferencia práctica hay entre Imp e Isc en un panel de 100W?",
+      "a": "La diferencia es de apenas 0.4A a 0.6A. Si tu puerto solar es de 8A o 10A, el margen entre Imp (5.4A) e Isc (5.9A) sobra para operar seguro sin recortes ni calentamiento excesivo."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Un panel de 100W siempre entrega sus 5.4A de Imp?",
+      "a": "No. El Imp solo representa la capacidad máxima de corriente bajo sol pleno de 1000 W/m². La estación toma únicamente lo que el panel logra generar según la inclinación y la radiación de ese momento."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/conexion-paneles-en-serie-vs-paralelo-cual-usar-balcon-departamento/",
-    "/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-estaciones-limite-28v/",
-    "/compatibilidad-solar-mppt-y-carga/que-pasa-si-superas-los-amperios-vs-los-voltios-en-mppt-estaciones-limite-50v-60v/"
+    "/compatibilidad-solar-mppt-y-carga/por-que-un-panel-de-200w-entrega-140w-a-165w-reales-paneles-400w/",
+    "/compatibilidad-solar-mppt-y-carga/por-que-un-panel-de-200w-entrega-140w-a-165w-reales-camper-y-techo/",
+    "/compatibilidad-solar-mppt-y-carga/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-estaciones-limite-50v-60v/",
+    "/compatibilidad-solar-mppt-y-carga/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-paneles-200w/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/diferencia-entre-voc-vmp-imp-e-isc-en-panel-solar-paneles-100w.webp"
 }

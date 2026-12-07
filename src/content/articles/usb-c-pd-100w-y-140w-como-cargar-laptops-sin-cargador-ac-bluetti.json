@@ -4,144 +4,114 @@
   "path": "/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-bluetti/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "usb c pd 100w y 140w como cargar laptops sin cargador ac bluetti",
   "title": "USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en BLUETTI)",
-  "seoTitle": "USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en BLUETTI) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en BLUETTI): Compatibilidad eléctrica y de conectores en bluetti. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en BLUETTI): Compatibilidad eléctrica y de conectores en bluetti (Conexión limpia sin cuellos de botella ni pérdida térmica).",
-  "quickAnswer": "Respecto a USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en BLUETTI), la clave práctica es Conexión limpia sin cuellos de botella ni pérdida térmica (Compatibilidad eléctrica y de conectores en bluetti). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en BLUETTI) | guiadeenergiaportatil.com",
+  "metaDescription": "Carga tu laptop a 100W desde una BLUETTI AC180 sin desperdiciar batería en el inversor AC. Guía técnica de cables E-Marker 5A y configuración DC.",
+  "excerpt": "Evita el consumo fantasma del inversor de 1800W en tu BLUETTI AC180: usa su puerto USB-C PD de 100W con un cable E-Marker adecuado para cargar tu laptop en silencio.",
+  "quickAnswer": "Para cargar una laptop en una BLUETTI AC180 sin usar el cargador AC, activa solo el botón DC y conecta un cable USB-C con chip E-Marker de 5A al puerto USB-C PD de 100W. Así evitas los ~20W de autoconsumo del inversor de 1800W y obtienes 20V/5A silenciosos y directos.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "bluetti-ac180",
-    "bluetti-pv200-solar",
-    "cable-solar-mc4-xt60i"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Overhead flat-lay knolling composition showcasing power station, foldable panel and MC4/XT60i cables (35mm lens): portable LiFePO4 power station and foldable solar setup demonstrating usb c pd 100w y 140w como cargar laptops sin cargador ac bluetti highlighting usb c pd 100w y 140w como cargar laptops sin cargador ac bluetti, on a coastal beach camp table sheltered under a canvas awning, soft evening warm indoor lamp light during a residential power outage. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en BLUETTI)' (usb c pd 100w y 140w como cargar laptops sin cargador ac bluetti) for guiadeenergiaportatil.com, featuring equipment in matte charcoal black with brushed aluminum accents, on a warm walnut table beside a sunlit window, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en BLUETTI)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en BLUETTI)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Compatibilidad eléctrica y de conectores en bluetti** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conexión limpia sin cuellos de botella ni pérdida térmica**)."
+      "text": "Si tienes una **BLUETTI AC180** (**1152Wh / 1800W**) sobre el escritorio durante un apagón y conectas el cargador de pared de tu portátil a la toma de 120V, el inversor interno consumirá entre **18W y 25W** constantes solo por estar despierto. En una jornada de 10 horas, eso equivale a perder casi un cuarto de batería en aire caliente cuando el puerto **USB-C PD de 100W** de BLUETTI resuelve la carga en silencio absoluto."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en BLUETTI)"
+      "text": "Cómo opera la salida USB-C de 100W en BLUETTI AC180 y modelos compactos"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Compatibilidad eléctrica y de conectores en bluetti**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conexión limpia sin cuellos de botella ni pérdida térmica",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
+      "text": "La **BLUETTI AC180** entrega **1152Wh** reales con tecnología LiFePO4 y un puerto **USB-C PD 3.0 de 100W** (**5V/9V/12V/15V/20V hasta 5A**) que trabaja bajo el botón **DC**. Mientras mantengas desactivada la salida AC (y mejor aún, sin activar el modo *Power Lifting* de 2700W), la estación permanece por debajo de los **30 dB** y convierte el voltaje interno de la batería directamente a **20V DC** con pérdidas mínimas. Si buscas comparar cómo se comportan otras marcas en este mismo apartado, revisa nuestra guía de [USB-C PD en Anker SOLIX](/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-anker-solix/) o cómo proteger tu [router y laptop durante cortes eléctricos](/conectores-cables-inversores-y-voltaje/como-usar-estacion-110v-amazon-eeuu-en-red-220v-router-y-laptop/)."
     },
     {
       "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "El papel del chip E-Marker para pasar de 60W a 100W o 140W"
+    },
+    {
+      "type": "p",
+      "text": "El estándar USB Power Delivery prohíbe superar los **3A** si el cable no reporta su capacidad térmica mediante un chip **E-Marker**. Por eso, aunque la **BLUETTI AC180** esté lista para entregar **100W**, un cable económico de **60W** bloqueará la negociación en **20V / 3A**. Para exprimir la estación sin caídas de voltaje, utiliza un cable **E-Marker de 100W (5A)** o da el salto directo a un cable **PD 3.1 EPR de 240W (48V / 5A)**. Este último también cubre laptops modernas de **140W** (**28V / 5A**) cuando las conectas a cargadores compatibles, mientras en la BLUETTI negociará de forma limpia el techo de **100W**."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en BLUETTI)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Escenario de carga",
+        "Autoconsumo del inversor AC",
+        "Potencia entregada a la laptop",
+        "Autonomía aproximada (1152Wh)"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "USB-C 100W + cable E-Marker 5A",
+          "0W (botón AC apagado)",
+          "65W – 100W DC directo",
+          "14 a 18 horas en uso real"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "USB-C 100W + cable estándar 3A",
+          "0W (botón AC apagado)",
+          "Limitado a 60W",
+          "15 a 19 horas (carga lenta bajo carga)"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Cargador AC 120V en toma frontal",
+          "~20W continuos adicionales",
+          "65W – 140W AC-DC",
+          "10 a 13 horas por pérdidas térmicas"
         ]
-      ]
+      ],
+      "caption": "Consumo real en pantalla de BLUETTI AC180 según método de carga de laptop"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en BLUETTI)"
+      "text": "Ajustes clave en la app de BLUETTI y cuidado del puerto"
     },
     {
-      "type": "steps",
+      "type": "ol",
       "items": [
-        {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
-        },
-        {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Compatibilidad eléctrica y de conectores en bluetti, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conexión limpia sin cuellos de botella ni pérdida térmica)."
-        },
-        {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
-        }
+        "Activa únicamente el interruptor **DC** en el frontal de la **BLUETTI AC180** y verifica que el indicador **AC** esté apagado.",
+        "Si usas la app móvil de BLUETTI, mantén desactivado el modo **ECO** solo si tu laptop consume menos de **5W** en suspensión y no quieres que la estación corte el puerto tras 4 horas.",
+        "Elige cables **E-Marker** con conector metálico o carcasa reforzada de **1 m a 1.5 m**; los cables de 3 metros incrementan la resistencia y reducen el voltaje efectivo que llega a la placa base de tu portátil.",
+        "Si compraste tu equipo en Amazon Estados Unidos y te preocupa la compatibilidad eléctrica, consulta cómo operan las [redes de 110V–120V](/conectores-cables-inversores-y-voltaje/como-usar-estacion-110v-amazon-eeuu-en-red-220v-eeuu-120v/) frente a las tomas internacionales."
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "En la BLUETTI AC180, el puerto USB-C de 100W comparte la línea DC con la toma de mechero de 12V/10A. Si conectas una laptop a 100W y una nevera portátil al mismo tiempo, ambos funcionarán sin problemas porque el regulador DC soporta esa suma con margen, siempre sin activar el inversor AC.",
+      "title": "Uso simultáneo de USB-C y 12V en BLUETTI AC180"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Revisa el stock actual de la BLUETTI AC180 y cables USB-C E-Marker de 100W/240W en las tarjetas de Amazon integradas, o calcula las horas reales de respaldo para tu oficina en casa con el Asesor IA del portal."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor USB-C Power Delivery (100W/140W): Qué Cable E-Marker Exige tu Laptop (en BLUETTI)?",
-      "a": "El parámetro clave de referencia es Conexión limpia sin cuellos de botella ni pérdida térmica, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Puedo cargar mi laptop por USB-C en la BLUETTI AC180 sin encender el botón AC?",
+      "a": "Sí, es el método más eficiente. El puerto USB-C de la BLUETTI AC180 entrega hasta 100W (20V/5A) directamente desde la batería LiFePO4 sin encender el inversor AC, ahorrando unos 20W continuos de autoconsumo y manteniendo el equipo silencioso."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿La BLUETTI AC180 soporta USB-C PD 3.1 de 140W?",
+      "a": "No. Aunque el estándar PD 3.1 permite 140W (28V/5A), el puerto USB-C de la BLUETTI AC180 tiene un tope de hardware de 100W (20V/5A). Necesitarás un cable E-Marker de 5A para alcanzar esos 100W sin caer a 60W."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Por qué la BLUETTI AC180 apaga el puerto USB-C cuando mi laptop termina de cargar?",
+      "a": "Algunas estaciones tienen un modo ECO activado de fábrica que apaga los puertos si el consumo cae por debajo de cierto umbral durante varias horas. Desactiva el modo ECO desde la app de BLUETTI si dejas la laptop en reposo conectada."
     }
   ],
   "related": [
-    "/conectores-cables-inversores-y-voltaje/",
-    "/conectores-cables-inversores-y-voltaje/conectores-mc4-como-ensamblar-desconectar-y-verificar-polaridad-america-latina-220v/",
-    "/conectores-cables-inversores-y-voltaje/conectores-mc4-como-ensamblar-desconectar-y-verificar-polaridad-eeuu-120v/",
-    "/conectores-cables-inversores-y-voltaje/que-es-el-neutro-flotante-y-cuando-necesitas-grounding-plug-ecoflow/"
+    "/conectores-cables-inversores-y-voltaje/como-usar-estacion-110v-amazon-eeuu-en-red-220v-anker-solix/",
+    "/conectores-cables-inversores-y-voltaje/como-usar-estacion-110v-amazon-eeuu-en-red-220v-router-y-laptop/",
+    "/conectores-cables-inversores-y-voltaje/como-usar-estacion-110v-amazon-eeuu-en-red-220v-eeuu-120v/",
+    "/conectores-cables-inversores-y-voltaje/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-anker-solix/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/usb-c-pd-100w-y-140w-como-cargar-laptops-sin-cargador-ac-bluetti.webp"
 }

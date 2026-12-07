@@ -4,144 +4,116 @@
   "path": "/compatibilidad-solar-mppt-y-carga/por-que-un-panel-de-200w-entrega-140w-a-165w-reales-paneles-100w/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "por que un panel de 200w entrega 140w a 165w reales paneles 100w",
   "title": "Por Qué un Panel Solar de 200W Entrega entre 140W y 170W Reales en el Campo (con Paneles de 100W)",
-  "seoTitle": "Por Qué un Panel Solar de 200W Entrega entre 140W y 170W Reales en el Campo (con Paneles de 100W) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Por Qué un Panel Solar de 200W Entrega entre 140W y 170W Reales en el Campo (con Paneles de 100W): Análisis MPPT aplicado con paneles de 100w. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Por Qué un Panel Solar de 200W Entrega entre 140W y 170W Reales en el Campo (con Paneles de 100W): Análisis MPPT aplicado con paneles de 100w (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico).",
-  "quickAnswer": "Respecto a Por Qué un Panel Solar de 200W Entrega entre 140W y 170W Reales en el Campo (con Paneles de 100W), la clave práctica es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico (Análisis MPPT aplicado con paneles de 100w). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Por Qué un Panel Solar de 200W Entrega entre 140W y 170W Reales en el Campo (con Paneles de 100W) | guiadeenergiaportatil.com",
+  "metaDescription": "Descubre por qué dos paneles de 100W entregan 140W–165W reales en campo, el impacto del dato NMOT y cuándo usar serie o paralelo en tu estación.",
+  "excerpt": "Por qué dos paneles de 100W entregan entre 140W y 165W reales en el campo y cómo elegir entre conexión en serie o paralelo según tu estación portátil.",
+  "quickAnswer": "Dos paneles de **100W** (**200W** nominales) entregan entre **140W y 165W** reales debido a la menor irradiancia ambiental (**~800 W/m²**), el calentamiento de las celdas (**NMOT ~74W** por módulo), el desajuste entre ambos paneles (**mismatch**) y las pérdidas en conectores Y o puentes. En estaciones de **50V–60V**, cablearlos en **serie** reduce las pérdidas de corriente.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-220w-bifacial-solar",
-    "ecoflow-delta-2",
-    "cable-solar-mc4-xt60i"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Low-angle outdoor photograph looking across monocrystalline solar panels toward the station LCD: portable LiFePO4 power station and foldable solar setup demonstrating por que un panel de 200w entrega 140w a 165w reales paneles 100w highlighting por que un panel de 200w entrega 140w a 165w reales paneles 100w, on a neat workshop bench beside a digital wattmeter and 10AWG MC4 cables, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Low-angle dramatic hero perspective with soft background bokeh on 35mm lens: realistic scene illustrating 'Por Qué un Panel Solar de 200W Entrega entre 140W y 170W Reales en el Campo (con Paneles de 100W)' (por que un panel de 200w entrega 140w a 165w reales paneles 100w) for guiadeenergiaportatil.com, featuring equipment in terracotta copper accent with matte slate body, on a warm walnut table beside a sunlit window, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué un Panel Solar de 200W Entrega entre 140W y 170W Reales en el Campo (con Paneles de 100W)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Por Qué un Panel Solar de 200W Entrega entre 140W y 170W Reales en el Campo (con Paneles de 100W)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Análisis MPPT aplicado con paneles de 100w** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Seguridad electrónica MPPT y máximo rendimiento fotovoltaico**)."
+      "text": "Unir dos paneles portátiles de **100W** para sumar **200W** nominales es una de las configuraciones más flexibles para camping, pero al mirar la pantalla de tu estación de energía la cifra rara vez supera los **140W a 165W**. Al dividir la superficie en dos módulos independientes aparecen pérdidas adicionales que no figuran en la caja."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Por Qué un Panel Solar de 200W Entrega entre 140W y 170W Reales en el Campo (con Paneles de 100W)"
+      "text": "Desajuste entre módulos y resistencia en conectores adicionales"
     },
     {
       "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Análisis MPPT aplicado con paneles de 100w**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Seguridad electrónica MPPT y máximo rendimiento fotovoltaico",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Incluso si compras dos paneles de **100W** de la misma marca, existen tolerancias de fabricación (**±3 %**) y diferencias leves de temperatura o ángulo sobre el terreno. Al unirlos mediante un divisor en **Y (paralelo)** o un puente en **serie**, el arreglo se ve limitado por el panel más débil o peor orientado (**mismatch loss**), restando entre **5W y 12W** adicionales a la caída térmica habitual de **45–55 °C**. Aprende a dimensionar correctamente estos arreglos en nuestro [hub de compatibilidad solar MPPT y carga](/compatibilidad-solar-mppt-y-carga/)."
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Por Qué un Panel Solar de 200W Entrega entre 140W y 170W Reales en el Campo (con Paneles de 100W)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Tipo de conexión (2x100W)",
+        "Voltaje y corriente aprox.",
+        "Estaciones compatibles",
+        "Potencia real típica"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Paralelo (adaptador Y)",
+          "18V – 19V / 10A – 11A",
+          "Límite 28V (EB3A, Anker C300) y 50–60V",
+          "135W – 155W (más pérdida en cable)"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
-        ],
-        [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Serie (positivo a negativo)",
+          "36V – 39V / 5A – 5.5A",
+          "Solo 50V–60V+ (DELTA 2, AC180, Jackery 1000 v2)",
+          "150W – 168W (menor pérdida I²R)"
         ]
-      ]
+      ],
+      "caption": "Rendimiento real de 2 paneles de 100W (200W nominales) según el tipo de conexión"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Por Qué un Panel Solar de 200W Entrega entre 140W y 170W Reales en el Campo (con Paneles de 100W)"
+      "text": "Serie frente a paralelo en estaciones de 1 kWh"
+    },
+    {
+      "type": "p",
+      "text": "Si tienes una **EcoFlow DELTA 2**, una **BLUETTI AC180** o una **Jackery Explorer 1000 v2**, conectar tus **2x100W en serie** eleva el **Vmp** a **~38V** con solo **5.2A**, reduciendo a la mitad las pérdidas por calor en el cable frente al paralelo (**~10.5A**). Además, en la **AC180** (tope de **10A**), el paralelo desperdicia el pico de corriente, mientras que la serie lo aprovecha por completo. Ten presente que el encadenamiento en serie exige vigilar las sombras, tal como detallamos en [cómo afecta la sombra parcial en paneles de 350W–400W](/compatibilidad-solar-mppt-y-carga/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-paneles-400w/)."
+    },
+    {
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "Etiqueta STC vs NMOT: revisa la línea secundaria de la ficha técnica trasera de tus paneles de 100W. El valor NMOT (Nominal Module Operating Temperature) suele marcar entre 72W y 76W por panel, explicando por qué dos unidades suman ~150W reales.",
+      "title": "Busca el dato NMOT en la etiqueta trasera"
+    },
+    {
+      "type": "h2",
+      "text": "Cómo instalar dos paneles de 100W para alcanzar los 165W reales"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Alinea ambos paneles en el mismo plano",
+          "text": "Apóyalos con idéntica inclinación hacia el sol; si uno queda 15° más inclinado que el otro, arrastrará hacia abajo la producción del conjunto."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Análisis MPPT aplicado con paneles de 100w, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Seguridad electrónica MPPT y máximo rendimiento fotovoltaico)."
+          "name": "Elige serie si tu estación supera los 50V de entrada",
+          "text": "En EcoFlow DELTA 2, AC180 o Jackery 1000 v2, la conexión en serie minimiza la caída de tensión en el cable XT60i o DC8020."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Verifica la carga mientras consumes",
+          "text": "Si alimentas una refrigeradora 12V durante el día, consulta nuestra guía de [carga simultánea pass-through en estaciones de 50V–60V](/compatibilidad-solar-mppt-y-carga/carga-simultanea-pass-through-solar-mientras-usas-la-estacion-estaciones-limite-50v-60v/) para balancear entradas y salidas."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
-    },
-    {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Consulta los kits de paneles plegables de 100W y estaciones compatibles disponibles hoy en las tarjetas de Amazon integradas, o pide al Asesor IA del sitio que calcule tu tiempo de recarga."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Por Qué un Panel Solar de 200W Entrega entre 140W y 170W Reales en el Campo (con Paneles de 100W)?",
-      "a": "El parámetro clave de referencia es Seguridad electrónica MPPT y máximo rendimiento fotovoltaico, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Generan más energía dos paneles de 100W o un único panel plegable de 200W?",
+      "a": "Rinden prácticamente igual en campo (145W a 168W), aunque dos paneles de 100W en serie aprovechan mejor la entrada de 10A de estaciones como la BLUETTI AC180 y ofrecen mayor flexibilidad para esquivar sombras en campamentos estrechos."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Puedo conectar dos paneles de 100W en serie a una estación de límite 28V?",
+      "a": "No. Cada panel de 100W suele tener un Voc cercano a 21.6V–23V; en serie suman entre 43V y 46V, lo que excede el límite de 28V de la EB3A o Anker C300. En esas estaciones compactas solo puedes usarlos en paralelo."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Cuánta potencia se pierde al usar un conector en Y para paralelo?",
+      "a": "Un divisor en Y añade dos uniones MC4 extra y duplica la corriente que circula por el cable principal hacia la estación, generando entre 5W y 10W adicionales de pérdida por resistencia en comparación con un cableado en serie."
     }
   ],
   "related": [
-    "/compatibilidad-solar-mppt-y-carga/",
-    "/compatibilidad-solar-mppt-y-carga/cuanto-sube-el-voltaje-voc-de-un-panel-en-clima-frio-balcon-departamento/",
-    "/compatibilidad-solar-mppt-y-carga/inclinacion-y-orientacion-exacta-del-panel-plegable-por-hora-estaciones-limite-28v/",
-    "/compatibilidad-solar-mppt-y-carga/inclinacion-y-orientacion-exacta-del-panel-plegable-por-hora-estaciones-limite-50v-60v/"
+    "/compatibilidad-solar-mppt-y-carga/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-paneles-400w/",
+    "/compatibilidad-solar-mppt-y-carga/como-afecta-la-sombra-parcial-de-una-rama-al-panel-solar-camper-y-techo/",
+    "/compatibilidad-solar-mppt-y-carga/carga-simultanea-pass-through-solar-mientras-usas-la-estacion-estaciones-limite-50v-60v/",
+    "/compatibilidad-solar-mppt-y-carga/carga-simultanea-pass-through-solar-mientras-usas-la-estacion-paneles-200w/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/por-que-un-panel-de-200w-entrega-140w-a-165w-reales-paneles-100w.webp"
 }

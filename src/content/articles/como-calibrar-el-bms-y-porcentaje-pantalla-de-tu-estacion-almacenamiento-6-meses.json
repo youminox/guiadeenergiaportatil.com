@@ -4,144 +4,122 @@
   "path": "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-almacenamiento-6-meses/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como calibrar el bms y porcentaje pantalla de tu estacion almacenamiento 6 meses",
   "title": "Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Almacenamiento Semestral)",
-  "seoTitle": "Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Almacenamiento Semestral) | GuiaDeEnergiaPortatil.com",
-  "metaDescription": "Guía técnica sobre Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Almacenamiento Semestral): Cuidado electroquímico y BMS aplicado en almacenamiento semestral. Cálculos reales en Jackery, EcoFlow y BLUETTI.",
-  "excerpt": "Explicación técnica sobre Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Almacenamiento Semestral): Cuidado electroquímico y BMS aplicado en almacenamiento semestral (Conservación de hasta 10 años y miles de ciclos útiles).",
-  "quickAnswer": "Respecto a Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Almacenamiento Semestral), la clave práctica es Conservación de hasta 10 años y miles de ciclos útiles (Cuidado electroquímico y BMS aplicado en almacenamiento semestral). Conectar cargas ligeras por USB-C PD o 12V DC aprovecha el 91 % útil de tu estación Jackery, EcoFlow o BLUETTI, evitando el gasto en vacío del inversor AC y optimizando la recarga con paneles solares plegables.",
+  "seoTitle": "Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Almacenamiento Semestral) | guiadeenergiaportatil.com",
+  "metaDescription": "Cómo calibrar el BMS de tu estación portátil tras 6 meses de almacenamiento. Evita saltos del 30 % al 0 % y reactiva tus celdas LiFePO4 de forma segura.",
+  "excerpt": "Tras 6 meses guardada, tu estación LiFePO4 puede saltar del 30 % al 0 % por autoconsumo oculto del BMS. Sigue este protocolo de reactivación semestral paso a paso.",
+  "quickAnswer": "Tras 6 meses guardada, el autoconsumo de la placa BMS desajusta el porcentaje real respecto a la pantalla. Para reactivarla con precisión, aclimata la estación a 18 °C–25 °C, descárgala hasta el apagado con 200 W–400 W y recárgala al 100 % por AC más 60 minutos extra de balanceo.",
   "readingMinutes": 6,
-  "amazonProducts": [
-    "ecoflow-delta-2",
-    "jackery-explorer-1000-v2",
-    "bluetti-ac180"
-  ],
   "image": {
-    "prompt": "Realistic editorial outdoor and residential portable power photography, Low-angle outdoor photograph looking across monocrystalline solar panels toward the station LCD: portable LiFePO4 power station and foldable solar setup demonstrating como calibrar el bms y porcentaje pantalla de tu estacion almacenamiento 6 meses highlighting como calibrar el bms y porcentaje pantalla de tu estacion almacenamiento 6 meses, on a neat workshop bench beside a digital wattmeter and 10AWG MC4 cables, blue-hour campsite twilight beside a warm lantern glow. Photorealistic LiFePO4 station textures, solar glass and insulated cables, no text, no letters, no watermarks.",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Almacenamiento Semestral)' (como calibrar el bms y porcentaje pantalla de tu estacion almacenamiento 6 meses) for guiadeenergiaportatil.com, featuring equipment in matte charcoal black with brushed aluminum accents, on a solid oak workbench in a tidy modern home space, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Almacenamiento Semestral)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Entender **Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Almacenamiento Semestral)** marca la diferencia entre quedarte sin batería a mitad de la noche o contar con energía portátil predecible durante camping, viajes o cortes de luz en casa. En **GuiaDeEnergiaPortatil.com** desglosamos esta **Cuidado electroquímico y BMS aplicado en almacenamiento semestral** aplicable a estaciones **Jackery, EcoFlow y BLUETTI** con datos verificables (**Conservación de hasta 10 años y miles de ciclos útiles**)."
+      "text": "Guardar una estación portátil durante **6 meses** entre la temporada de camping de verano y la primavera siguiente es una práctica habitual, pero al encenderla de nuevo es frecuente ver cómo la pantalla marca **65 %**, baja rápido al **30 %** y se apaga de golpe en **0 %**. Esto ocurre porque, aunque las celdas LiFePO4 apenas pierden carga por sí solas, la placa del BMS consume energía en reposo sin actualizar el contador. Repasa los fundamentos en nuestro hub de [baterías LiFePO4, ciclos y vida útil](/baterias-lifepo4-ciclos-y-vida-util/)."
     },
     {
       "type": "h2",
-      "text": "Fundamento eléctrico y cálculo real: Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Almacenamiento Semestral)"
-    },
-    {
-      "type": "p",
-      "text": "Muchos usuarios cometen el error de dividir los **Wh nominales** entre los **Watts** de la etiqueta sin descontar las pérdidas reales de conversión. Al aplicar **Cuidado electroquímico y BMS aplicado en almacenamiento semestral**, recuerda que una estación portátil entrega ~**91 % útil** por sus puertos **USB-C PD y 12V DC**, mientras que encender el **inversor AC de 120V** baja la eficiencia útil al ~**85 %** más un consumo propio de reposo de **8 a 16 W por hora**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Dato clave verificado: Conservación de hasta 10 años y miles de ciclos útiles",
-      "text": "Puedes comprobar en segundos cómo cambia tu autonomía exacta según tus propios aparatos entrando a nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y alternando entre salida USB-C/12V directa o enchufe AC."
-    },
-    {
-      "type": "h2",
-      "text": "Referencia práctica en Jackery, EcoFlow y BLUETTI"
+      "text": "Por qué el almacenamiento de 6 meses desincroniza el porcentaje real"
     },
     {
       "type": "table",
-      "caption": "Guía técnica comparativa aplicada a Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Almacenamiento Semestral)",
       "headers": [
-        "Marca y Modelo Referente",
-        "Capacidad / Potencia",
-        "Comportamiento Técnico Clave",
-        "Panel Solar y Cable Compatible"
+        "Tiempo en almacenamiento",
+        "Lectura habitual en pantalla",
+        "Carga real estimada en celdas",
+        "Acción recomendada al despertar"
       ],
       "rows": [
         [
-          "**[EcoFlow DELTA 2](/resenas-estaciones-de-energia/ecoflow-delta-2-resena-capacidad-recarga-precio/) / [RIVER 2 Max](/resenas-estaciones-de-energia/ecoflow-river-2-max-resena-autonomia-y-recarga/)**",
-          "1024Wh (1800W) · 512Wh (500W)",
-          "Carga AC 50–60 min · EPS <30 ms (RIVER 3 UPS <10 ms) · App con ajuste de autoconsumo",
-          "MPPT XT60i (15A) · [Cable MC4 a XT60i](/cables-adaptadores-y-transferencia/cable-mc4-a-xt60-vs-xt60i-ecoflow-15a/)"
+          "Mes 0 (Guardada al 70 %)",
+          "70 %",
+          "70 % real",
+          "Apagado total en lugar fresco y seco"
         ],
         [
-          "**[Jackery Explorer 1000 v2](/resenas-estaciones-de-energia/jackery-explorer-1000-v2-resena-camping-y-casa/) / [300 Plus](/resenas-estaciones-de-energia/jackery-explorer-300-plus-resena-camping-y-viajes/)**",
-          "1070Wh (1500W) · 288Wh (300W)",
-          "4,000 ciclos LiFePO4 · Modo silencioso 30 dB · Peso líder ligero (10.8 kg / 3.75 kg)",
-          "Puertos DC8020 · [Adaptador MC4 a DC8020](/cables-adaptadores-y-transferencia/adaptador-mc4-a-dc7909-y-dc8020-jackery/)"
+          "Mes 3 (Sin revisar)",
+          "68 % – 70 % (congelado)",
+          "60 % – 64 % real",
+          "Comprobación rápida recomendable"
         ],
         [
-          "**[BLUETTI AC180](/resenas-estaciones-de-energia/bluetti-ac180-resena-autonomia-y-potencia/) / [EB3A](/resenas-estaciones-de-energia/bluetti-eb3a-resena-capacidad-recarga-precio/)**",
-          "1152Wh (1800W) · 268Wh (600W)",
-          "Mayor Wh por dólar · Power Lifting 2700W · Eco Mode configurable desde la app",
-          "MPPT hasta 60V (28V en EB3A) · Cable MC4 estándar"
+          "Mes 6 (Al sacar del armario)",
+          "62 % – 68 % aparente",
+          "45 % – 55 % real (deriva de 15 %)",
+          "Ejecutar ciclo completo 0 %–100 % antes de viajar"
         ]
-      ]
+      ],
+      "caption": "Evolución típica de una estación LiFePO4 tras 6 meses guardada sin recargas intermedias"
     },
     {
       "type": "h2",
-      "text": "Cómo aplicarlo paso a paso: Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Almacenamiento Semestral)"
+      "text": "Protocolo de reactivación y calibración tras medio año guardada"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mide o verifica el consumo real en Watts (W) y picos",
-          "text": "Comprueba la etiqueta del cargador o usa un vatímetro: un router promedia 15W, una laptop 55W y una refrigeradora portátil 12V cicla a ~18 Wh/h."
+          "name": "Enciende y revisa el voltaje o porcentaje inicial sin conectar cargas pesadas",
+          "text": "Saca la estación del armario, déjala aclimatar a temperatura ambiente (**18 °C–25 °C**) y enciéndela para observar el porcentaje que reporta la pantalla antes de enchufar nada."
         },
         {
-          "name": "Prioriza puertos DC 12V o USB-C siempre que sea posible",
-          "text": "Aplicando Cuidado electroquímico y BMS aplicado en almacenamiento semestral, mantén apagado el botón AC si solo cargas laptop, router o nevera 12V para estirar la batería al máximo (Conservación de hasta 10 años y miles de ciclos útiles)."
+          "name": "Descarga por completo hasta el apagado automático",
+          "text": "Conecta un electrodoméstico estable de **200 W a 400 W** (lámpara, ventilador o televisor) y permite que el equipo consuma toda la energía restante hasta apagarse por protección de bajo voltaje."
         },
         {
-          "name": "Verifica límites de voltaje solar (Voc) y modo Eco",
-          "text": "Si conectas paneles plegables, suma sus voltajes Voc en frío antes de enchufar, y desactiva el apagado automático (Eco Mode) si alimentas cargas bajas continuas como un router."
+          "name": "Recarga al 100 % por toma AC sin interrupciones",
+          "text": "Conecta el cable de pared y deja que suba del **0 % al 100 %** de un solo tirón. Cuando la entrada llegue a **0 W**, mantenla conectada **60 minutos adicionales** para que el BMS balancee las celdas tras medio año en reposo."
+        },
+        {
+          "name": "Decide el nivel final según tu próximo uso",
+          "text": "Si vas a salir de viaje esa misma semana, déjala al **100 %**; si volverás a guardarla otros 6 meses, descárgala hasta el **60 %–80 %** antes de apagarla."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar"
+      "type": "callout",
+      "variant": "tip",
+      "text": "Nunca guardes una estación de **1024Wh o 1264Wh** al **10 %** durante seis meses esperando calibrarla después: el autoconsumo de la placa electrónica podría llevar las celdas por debajo del voltaje mínimo de seguridad (**2.5 V por celda**) e impedir que el cargador la reconozca al volver a enchufarla.",
+      "title": "Riesgo de descarga profunda tras 6 meses guardada con poca carga"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar encendido el inversor AC en vacío toda la noche:** un inversor encendido sin carga útil consume entre 100Wh y 180Wh en 10 horas, desperdiciando autonomía valiosa.",
-        "**Mezclar paneles solares sobrepasando el límite Voc del MPPT:** revisa nuestra guía de **[cálculo Voc solar](/compatibilidad-solar-mppt-y-carga/como-calcular-voltaje-voc-paneles-solares-mppt-estacion/)** antes de conectar paneles en serie.",
-        "**No revisar si necesitas switch de transferencia en casa:** consulta cómo proteger tus electrodomésticos en **[respaldo ante cortes de luz](/cortes-de-luz-y-respaldo-en-casa/mantener-refrigeradora-encendida-corte-de-luz-estacion-portatil/)** o simula tu escenario en la **[Calculadora de Autonomía](/calculadora-de-autonomia/)**."
-      ]
+      "type": "h2",
+      "text": "Cómo prevenir el desajuste en tu próximo ciclo semestral"
+    },
+    {
+      "type": "p",
+      "text": "Si buscas evitar sorpresas antes de un apagón doméstico, te conviene revisar también [cómo calibrar el BMS de una estación guardada para emergencias en el hogar](/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-emergencia-hogar/). Para el resto de equipos que permanecen en pausa todo el año, consulta nuestro calendario de [mantenimiento y calibración anual](/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-calibracion-anual/) donde detallamos cómo alternar recargas parciales y ciclos completos."
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber exactamente qué modelo de Jackery, EcoFlow o BLUETTI y qué panel solar cumplen este escenario sin gastar de más? Consulta gratis a nuestro Asesor de Energía IA."
+      "text": "Consulta la disponibilidad actual, ciclos LiFePO4 y especificaciones de los modelos Jackery, EcoFlow y BLUETTI en las tarjetas de Amazon integradas, o pregúntale al Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué dato práctico resume mejor Cómo Calibrar el Medidor de Porcentaje (BMS) Cuando Salta del 30 % al 0 % (en Almacenamiento Semestral)?",
-      "a": "El parámetro clave de referencia es Conservación de hasta 10 años y miles de ciclos útiles, considerando las pérdidas reales del inversor AC (85 %) frente a salidas DC/USB-C (91 %)."
+      "q": "¿Debo calibrar la estación cada vez que pasa 6 meses guardada?",
+      "a": "Sí, es altamente recomendable completar un ciclo de 0 % a 100 % al sacarla del almacenamiento semestral, ya que garantiza que la autonomía mostrada en pantalla coincida con la energía real antes de salir de viaje."
     },
     {
-      "q": "¿Cómo afecta la eficiencia usar enchufe AC frente a USB-C o salida de auto 12V?",
-      "a": "Alimentar routers, laptops o refrigeradoras portátiles directo por USB-C PD o DC 12V evita el autoconsumo continuo del inversor (8–16 W), otorgando entre un 15 % y 30 % más de horas de uso."
+      "q": "¿Puedo dejarla al 100 % después de calibrar si la voy a volver a guardar?",
+      "a": "No conviene guardarla al 100 % porque acelera la degradación química del cátodo y el electrolito. Tras calibrarla al 100 % por mantenimiento, descárgala al 60 %–80 % si volverá al armario."
     },
     {
-      "q": "¿Dónde puedo simular mis propios equipos y ver precios en Amazon?",
-      "a": "En nuestra Calculadora de Autonomía en Horas (/calculadora-de-autonomia/) y en las tarjetas de productos Amazon de esta página tienes el cálculo al minuto y el enlace directo a Amazon EE. UU. y Amazon España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GuiaDeEnergiaPortatil.com – Calculadora de Autonomía en Horas",
-      "url": "https://guiadeenergiaportatil.com/calculadora-de-autonomia/"
-    },
-    {
-      "label": "FAA / TSA PackSafe Lithium Battery Air Travel Regulations",
-      "url": "https://www.faa.gov/hazmat/packsafe"
+      "q": "¿Qué pasa si tras 6 meses guardada la pantalla marca menos del 20 % al encenderla?",
+      "a": "Si estuvo guardada con suficiente carga inicial (60 %–80 %), en 6 meses no habrá sufrido descarga profunda. Bastará con enchufarla a la pared AC para despertarla y ejecutar el ciclo completo de calibración."
     }
   ],
   "related": [
-    "/baterias-lifepo4-ciclos-y-vida-util/",
-    "/baterias-lifepo4-ciclos-y-vida-util/por-que-mi-estacion-de-1024wh-entrega-860wh-reales-medidor-jackery-v2-plus/",
-    "/baterias-lifepo4-ciclos-y-vida-util/por-que-mi-estacion-de-1024wh-entrega-860wh-reales-medidor-ecoflow-delta-river/",
-    "/baterias-lifepo4-ciclos-y-vida-util/por-que-mi-estacion-de-1024wh-entrega-860wh-reales-medidor-bluetti-ac-eb/"
+    "/baterias-lifepo4-ciclos-y-vida-util/a-que-porcentaje-guardar-estacion-portatil-meses-sin-usar-calibracion-anual/",
+    "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-emergencia-hogar/",
+    "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-ecoflow-delta-river/",
+    "/baterias-lifepo4-ciclos-y-vida-util/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-calibracion-anual/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-calibrar-el-bms-y-porcentaje-pantalla-de-tu-estacion-almacenamiento-6-meses.webp"
 }
